@@ -4,9 +4,9 @@ Cập nhật 20/11/2026. Dữ liệu máy đọc nằm ở `san-pham.json`; file
 
 ## Nhà phân phối (nổi bật trên nhãn)
 - Tên trên nhãn (khung nhà phân phối): CÔNG TY TNHH THỦY SẢN TÍM (logo/thương hiệu vẫn ghi THỦY SẢN TÍM)
-- Địa chỉ: 295/32 Tân Kỳ Tân Quý, Tân Sơn Nhì, TP. Hồ Chí Minh, Việt Nam
+- Địa chỉ: 295/30 Tân Kỳ Tân Quý, Tân Sơn Nhì, TP. Hồ Chí Minh, Việt Nam
 - Website: thuysantim.com
-- Hotline: 1900 252 667 (anh xác nhận 27/11/2026; bỏ số 0869 739 679). Địa chỉ giữ 295/32 (không phải 295/30 như nhãn in cũ).
+- Hotline: 1900 252 667 (anh xác nhận 27/11/2026; bỏ số 0869 739 679). Địa chỉ 295/30 (theo giấy phép KD + thông báo tài khoản HDBank, anh chốt 29/11/2026).
 
 ## Nhà sản xuất — ghi "Sản phẩm của:" ở mặt phải
 - "Sản phẩm của: CÔNG TY TNHH NO BEN" → địa chỉ đầy đủ 228/9 … Việt Nam → "ĐT: 0934 246 420 · Website: thuysannoben.com" → "Sản xuất tại: 228/9 Nguyễn Thị Lắng, Ấp Phú Lợi A, Xã Củ Chi, TP. Hồ Chí Minh, Việt Nam".
@@ -65,3 +65,5 @@ Nguồn: file DM-NHUONG.xlsx (21/11/2026), 19 sản phẩm — đã thay danh m�
 - Nhãn NỀN TRẮNG (concept E) là bản cuối; bỏ concept F (nền tím) và các concept khác.
 - Chỉ làm đúng các sản phẩm có trong tờ báo giá "DANH MỤC 18 SP – NHƯỢNG" (19 dòng có giá, gồm cả VH-LIVER PRO); sản phẩm khác không làm.
 - Liều dùng: lấy từ sản phẩm Noben cùng công thức, nguyên liệu (xem mục trên).
+
+- Tài khoản nhận tiền: HDBank 087704070009940 – CONG TY TNHH THUY SAN TIM (PGD Lê Trọng Tấn). MST 0319805584.
