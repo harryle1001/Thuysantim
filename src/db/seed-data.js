@@ -474,9 +474,9 @@ const settings = {
     representative: '',
     bctUrl: '',
   },
-  bank: { bin: '', accountNo: '', accountName: '', bankName: '' }, // chưa có tài khoản công bố
+  bank: { bin: '970437', accountNo: '087704070009940', accountName: 'CONG TY TNHH THUY SAN TIM', bankName: 'HDBank – PGD Lê Trọng Tấn' }, // thông báo tài khoản HDBank 27/11/2026
   shipping: { fee: 35000, freeFrom: 2000000 },
-  payments: { cod: true, vietqr: false, vnpay: true, momo: true, callback: true },
+  payments: { cod: true, vietqr: true, vnpay: true, momo: true, callback: true },
 };
 
 const postFixes = require('./post-fixes');

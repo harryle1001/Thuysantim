@@ -228,6 +228,20 @@ async function syncAuthor() {
   await query("INSERT INTO settings (`key`, `value`) VALUES ('author_v2', ?)", [J(new Date().toISOString())]);
 }
 
+/** One-time sync (key `bank_v1`): HDBank company account (notice of 27/11/2026) → bật chuyển khoản VietQR. */
+async function syncBankV1() {
+  if (await one("SELECT `value` FROM settings WHERE `key` = 'bank_v1'")) return;
+  const put = (k, v) => query('INSERT INTO settings (`key`, `value`) VALUES (?, ?) ON DUPLICATE KEY UPDATE `value` = VALUES(`value`)', [k, J(v)]);
+  const r = await one("SELECT `value` FROM settings WHERE `key` = 'payments'");
+  let payments = {};
+  try { payments = r ? JSON.parse(r.value) : {}; } catch (e) { payments = {}; }
+  payments.vietqr = true;
+  await put('bank', data.settings.bank);
+  await put('payments', payments);
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('bank_v1', ?)", [J(new Date().toISOString())]);
+  console.log('[db] Đã gắn tài khoản HDBank và bật chuyển khoản VietQR.');
+}
+
 async function seed({ force = false } = {}) {
   await seedSettings();
   const existingPosts = await one('SELECT COUNT(*) AS n FROM posts');
@@ -245,6 +259,7 @@ async function seed({ force = false } = {}) {
     await syncCovers();
     await syncContactV6();
     await syncNewCovers();
+    await syncBankV1();
     return false;
   }
 
