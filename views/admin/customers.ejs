@@ -1,0 +1,47 @@
+<%- include('_head') %>
+<%
+  const qs = function (o) { const p = Object.assign({ stage: stage, type: type, q: q, due: due ? '1' : '' }, o); return '?' + Object.keys(p).filter(function (k) { return p[k]; }).map(function (k) { return k + '=' + encodeURIComponent(p[k]); }).join('&'); };
+  const d = function (v) { return v ? new Date(v).toLocaleDateString('vi-VN') : '—'; };
+  const todayStr = new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10);
+%>
+<div class="bar">
+  <nav class="pills">
+    <a href="/admin/customers<%= qs({ stage: '' }) %>" class="<%= !stage ? 'is-active' : '' %>">Tất cả</a>
+    <% Object.keys(STAGES).forEach(function (s) { %><a href="/admin/customers<%= qs({ stage: s }) %>" class="<%= stage === s ? 'is-active' : '' %>"><%= STAGES[s] %> <em><%= counts[s] || 0 %></em></a><% }) %>
+    <a href="/admin/customers<%= qs({ due: due ? '' : '1' }) %>" class="<%= due ? 'is-active' : '' %>">📞 Cần gọi lại <em><%= dueCount %></em></a>
+  </nav>
+  <form method="get" class="search">
+    <% if (stage) { %><input type="hidden" name="stage" value="<%= stage %>"><% } %>
+    <%- icon('search', '', 18) %><input name="q" value="<%= q %>" placeholder="Tên, SĐT, tỉnh, nhãn…">
+  </form>
+</div>
+<div class="bar" style="margin-top:-6px">
+  <nav class="pills">
+    <a href="/admin/customers<%= qs({ type: '' }) %>" class="<%= !type ? 'is-active' : '' %>">Mọi loại khách</a>
+    <% Object.keys(TYPES).forEach(function (t) { %><a href="/admin/customers<%= qs({ type: t }) %>" class="<%= type === t ? 'is-active' : '' %>"><%= TYPES[t] %></a><% }) %>
+  </nav>
+  <div class="actions">
+    <a class="btn btn--ghost btn--sm" href="/admin/customers.csv<%= qs({}) %>">Xuất Excel (CSV)</a>
+    <a class="btn btn--primary btn--sm" href="/admin/customers/new"><%- icon('plus', '', 16) %> Thêm khách</a>
+  </div>
+</div>
+<div class="panel">
+  <table class="tbl tbl--list">
+    <thead><tr><th>Khách hàng</th><th>Loại / Giai đoạn</th><th>Ao nuôi</th><th class="r">Số đơn</th><th class="r">Tổng mua</th><th>Đơn gần nhất</th><th>Gọi lại</th></tr></thead>
+    <tbody>
+      <% items.forEach(function (c) { const late = c.next_call && new Date(c.next_call).toISOString().slice(0, 10) <= todayStr; %>
+        <tr data-href="/admin/customers/<%= c.id %>">
+          <td><a class="strong" href="/admin/customers/<%= c.id %>"><%= c.name || '(chưa có tên)' %></a><br><small class="muted"><%= c.phone %><%= c.province ? ' · ' + c.province : '' %><%= c.company ? ' · ' + c.company : '' %></small><% if (c.tags) { %><br><small class="muted">#<%= c.tags.split(',').map(function (t) { return t.trim(); }).filter(Boolean).join(' #') %></small><% } %></td>
+          <td><%= TYPES[c.type] || c.type %><br><span class="tag tag--<%= c.stage === 'da-mua' || c.stage === 'than-thiet' ? 'completed' : c.stage === 'tam-dung' ? 'cancelled' : c.stage === 'moi' ? 'new' : 'confirmed' %>"><%= STAGES[c.stage] || c.stage %></span></td>
+          <td><small><%= c.species || '—' %><%= c.pond_area ? ' · ' + c.pond_area : '' %></small></td>
+          <td class="r"><%= c.st.n %></td>
+          <td class="r strong"><%= c.st.spent ? money(c.st.spent) : '—' %></td>
+          <td><small><%= d(c.st.last) %></small></td>
+          <td><% if (c.next_call) { %><span class="tag tag--<%= late ? 'unpaid' : 'shipping' %>"><%= d(c.next_call) %></span><% } else { %><small class="muted">—</small><% } %></td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+  <% if (!items.length) { %><p class="muted pad">Chưa có khách hàng. Khách sẽ tự xuất hiện khi có đơn hàng hoặc gửi form liên hệ, báo giá, đăng ký đại lý.</p><% } %>
+</div>
+<%- include('_foot') %>

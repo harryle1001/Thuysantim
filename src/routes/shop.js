@@ -7,6 +7,7 @@ const cart = require('../services/cart');
 const pay = require('../services/payments');
 const { query, one } = require('../config/db');
 const { notifyNewOrder } = require('../services/mailer');
+const crm = require('../services/crm');
 const config = require('../config');
 
 const router = express.Router({ mergeParams: true });
@@ -144,6 +145,7 @@ router.post('/checkout', orderLimiter, async (req, res, next) => {
   req.session.cart = [];
   req.session.myOrders = [...(req.session.myOrders || []), code].slice(-20);
   notifyNewOrder(order, items);
+  crm.touch({ phone: order.phone, name: order.customer_name, email: order.email, province: order.province, address: order.address, source: 'don-hang' }).catch((e) => console.error('[crm]', e.message));
 
   try {
     if (form.method === 'vnpay') {

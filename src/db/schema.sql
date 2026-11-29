@@ -145,3 +145,37 @@ CREATE TABLE IF NOT EXISTS sessions (
   data MEDIUMTEXT COLLATE utf8mb4_bin,
   PRIMARY KEY (session_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+-- CRM: one row per customer (keyed by normalised phone), built from orders + inquiries and edited in /admin/customers
+CREATE TABLE IF NOT EXISTS customers (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  phone VARCHAR(20) NOT NULL UNIQUE,
+  name VARCHAR(160) NOT NULL DEFAULT '',
+  email VARCHAR(190) NULL,
+  company VARCHAR(190) NULL,
+  province VARCHAR(120) NULL,
+  address VARCHAR(255) NULL,
+  type VARCHAR(20) NOT NULL DEFAULT 'ho-nuoi',
+  stage VARCHAR(20) NOT NULL DEFAULT 'moi',
+  tags VARCHAR(255) NULL,
+  species VARCHAR(120) NULL,
+  pond_area VARCHAR(80) NULL,
+  stock_date DATE NULL,
+  next_call DATE NULL,
+  note TEXT NULL,
+  source VARCHAR(40) NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  KEY idx_cus_stage (stage),
+  KEY idx_cus_call (next_call)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS customer_notes (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  customer_id INT UNSIGNED NOT NULL,
+  kind VARCHAR(20) NOT NULL DEFAULT 'note',
+  body TEXT NOT NULL,
+  author VARCHAR(120) NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  KEY idx_cn_customer (customer_id, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

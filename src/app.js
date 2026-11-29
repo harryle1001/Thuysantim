@@ -209,7 +209,7 @@ function createApp() {
     delete req.session.flash;
     res.locals.user = req.session.user || null;
     if (req.session.user) {
-      const r = await one("SELECT (SELECT COUNT(*) FROM orders WHERE status = 'new') AS o, (SELECT COUNT(*) FROM inquiries WHERE is_read = 0) AS i");
+      const r = await one("SELECT (SELECT COUNT(*) FROM orders WHERE status = 'new') AS o, (SELECT COUNT(*) FROM inquiries WHERE is_read = 0) AS i, (SELECT COUNT(*) FROM customers WHERE next_call IS NOT NULL AND next_call <= DATE(CONVERT_TZ(UTC_TIMESTAMP(), '+00:00', '+07:00'))) AS c");
       res.locals.badges = r;
     }
     next();

@@ -372,6 +372,105 @@ router.post('/inquiries/:id/delete', csrfProtect, async (req, res) => {
   res.redirect('/admin/inquiries');
 });
 
+/* ======================= CRM — Khách hàng ======================= */
+const crm = require('../services/crm');
+const today = () => new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10); // giờ Việt Nam
+const dateOrNull = (v) => (/^\d{4}-\d{2}-\d{2}$/.test(String(v || '')) ? v : null);
+
+async function customerList(req) {
+  const stage = Object.keys(crm.STAGES).includes(req.query.stage) ? req.query.stage : '';
+  const type = Object.keys(crm.TYPES).includes(req.query.type) ? req.query.type : '';
+  const q = str(req.query.q, 60);
+  const due = req.query.due === '1';
+  const where = [];
+  const params = [];
+  if (stage) { where.push('stage = ?'); params.push(stage); }
+  if (type) { where.push('type = ?'); params.push(type); }
+  if (due) { where.push('next_call IS NOT NULL AND next_call <= ?'); params.push(today()); }
+  if (q) { where.push('(name LIKE ? OR phone LIKE ? OR province LIKE ? OR company LIKE ? OR tags LIKE ?)'); const k = `%${q}%`; params.push(k, `%${crm.normPhone(q) || q}%`, k, k, k); }
+  const items = await query(`SELECT * FROM customers ${where.length ? `WHERE ${where.join(' AND ')}` : ''} ORDER BY (next_call IS NULL), next_call, updated_at DESC LIMIT 1000`, params);
+  const stats = await crm.orderStats();
+  for (const c of items) c.st = stats[c.phone] || { n: 0, spent: 0, last: null };
+  return { items, stage, type, q, due };
+}
+
+router.get('/customers', async (req, res) => {
+  await crm.sync();
+  const data = await customerList(req);
+  const counts = Object.fromEntries((await query('SELECT stage, COUNT(*) AS n FROM customers GROUP BY stage')).map((c) => [c.stage, c.n]));
+  const dueCount = (await one('SELECT COUNT(*) AS n FROM customers WHERE next_call IS NOT NULL AND next_call <= ?', [today()])).n;
+  res.render('admin/customers', { title: 'Khách hàng (CRM)', ...data, counts, dueCount, TYPES: crm.TYPES, STAGES: crm.STAGES });
+});
+
+router.get('/customers.csv', async (req, res) => {
+  const { items } = await customerList(req);
+  const cols = ['Họ tên', 'Điện thoại', 'Email', 'Công ty', 'Tỉnh/TP', 'Địa chỉ', 'Loại khách', 'Giai đoạn', 'Nhãn', 'Đối tượng nuôi', 'Diện tích ao', 'Ngày thả', 'Gọi lại', 'Số đơn', 'Tổng mua', 'Đơn gần nhất', 'Nguồn', 'Ghi chú'];
+  const esc = (v) => `"${String(v == null ? '' : v).replace(/"/g, '""')}"`;
+  const d = (v) => (v ? new Date(v).toISOString().slice(0, 10) : '');
+  const lines = [cols.map(esc).join(',')].concat(items.map((c) => [c.name, `'${c.phone}`, c.email, c.company, c.province, c.address, crm.TYPES[c.type], crm.STAGES[c.stage], c.tags, c.species, c.pond_area, d(c.stock_date), d(c.next_call), c.st.n, c.st.spent, d(c.st.last), c.source, c.note].map(esc).join(',')));
+  res.set('Content-Type', 'text/csv; charset=utf-8');
+  res.set('Content-Disposition', `attachment; filename="khach-hang-${today()}.csv"`);
+  res.send(`﻿${lines.join('\r\n')}`);
+});
+
+router.get('/customers/new', (req, res) => {
+  res.render('admin/customer', { title: 'Thêm khách hàng', c: { id: 'new', type: 'ho-nuoi', stage: 'moi' }, orders: [], inquiries: [], notes: [], st: { n: 0, spent: 0 }, TYPES: crm.TYPES, STAGES: crm.STAGES, NOTE_KINDS: crm.NOTE_KINDS });
+});
+
+router.get('/customers/:id', async (req, res, next) => {
+  const c = await one('SELECT * FROM customers WHERE id = ?', [req.params.id]);
+  if (!c) return next();
+  const orders = (await query('SELECT id, code, total, status, payment_status, payment_method, items, created_at, phone FROM orders ORDER BY id DESC LIMIT 500')).filter((o) => crm.normPhone(o.phone) === c.phone);
+  const inquiries = (await query('SELECT * FROM inquiries ORDER BY id DESC LIMIT 1000')).filter((i) => crm.normPhone(i.phone) === c.phone);
+  const notes = await query('SELECT * FROM customer_notes WHERE customer_id = ? ORDER BY id DESC', [c.id]);
+  const st = (await crm.orderStats())[c.phone] || { n: 0, spent: 0, last: null };
+  res.render('admin/customer', { title: c.name || c.phone, c, orders, inquiries, notes, st, TYPES: crm.TYPES, STAGES: crm.STAGES, NOTE_KINDS: crm.NOTE_KINDS });
+});
+
+router.post('/customers/:id', csrfProtect, async (req, res) => {
+  const b = req.body;
+  const phone = crm.normPhone(b.phone);
+  const f = {
+    name: str(b.name, 160), email: str(b.email, 190) || null, company: str(b.company, 190) || null, province: str(b.province, 120) || null,
+    address: str(b.address, 255) || null, type: Object.keys(crm.TYPES).includes(b.type) ? b.type : 'khac', stage: Object.keys(crm.STAGES).includes(b.stage) ? b.stage : 'moi',
+    tags: str(b.tags, 255) || null, species: str(b.species, 120) || null, pond_area: str(b.pond_area, 80) || null,
+    stock_date: dateOrNull(b.stock_date), next_call: dateOrNull(b.next_call), note: str(b.note, 4000) || null,
+  };
+  if (phone.length < 8) { flash(req, 'error', 'Số điện thoại không hợp lệ.'); return res.redirect(`/admin/customers/${req.params.id}`); }
+  let id = req.params.id;
+  try {
+    if (id === 'new') {
+      const r = await query('INSERT INTO customers SET ?', [{ ...f, phone, source: 'nhap-tay' }]);
+      id = r.insertId;
+    } else {
+      await query('UPDATE customers SET ? WHERE id = ?', [{ ...f, phone }, id]);
+    }
+  } catch (e) {
+    flash(req, 'error', e.code === 'ER_DUP_ENTRY' ? 'Số điện thoại này đã có khách hàng khác.' : 'Không lưu được.');
+    return res.redirect(`/admin/customers/${req.params.id === 'new' ? 'new' : id}`);
+  }
+  flash(req, 'success', 'Đã lưu khách hàng.');
+  res.redirect(`/admin/customers/${id}`);
+});
+
+router.post('/customers/:id/notes', csrfProtect, async (req, res) => {
+  const body = str(req.body.body, 4000);
+  const kind = Object.keys(crm.NOTE_KINDS).includes(req.body.kind) ? req.body.kind : 'note';
+  if (body) await query('INSERT INTO customer_notes (customer_id, kind, body, author) VALUES (?, ?, ?, ?)', [req.params.id, kind, body, (req.session.user && req.session.user.name) || null]);
+  const nc = dateOrNull(req.body.next_call);
+  if (nc || req.body.clear_call === '1') await query('UPDATE customers SET next_call = ? WHERE id = ?', [nc, req.params.id]);
+  else if (kind === 'call' || kind === 'zalo' || kind === 'visit') await query('UPDATE customers SET next_call = NULL WHERE id = ? AND next_call <= ?', [req.params.id, today()]);
+  flash(req, 'success', 'Đã ghi nhận chăm sóc.');
+  res.redirect(`/admin/customers/${req.params.id}`);
+});
+
+router.post('/customers/:id/delete', csrfProtect, async (req, res) => {
+  await query('DELETE FROM customer_notes WHERE customer_id = ?', [req.params.id]);
+  await query('DELETE FROM customers WHERE id = ?', [req.params.id]);
+  flash(req, 'success', 'Đã xóa khách hàng (đơn hàng vẫn giữ nguyên).');
+  res.redirect('/admin/customers');
+});
+
 /* ======================= Settings ======================= */
 router.get('/settings', async (req, res) => {
   const pay = require('../services/payments');

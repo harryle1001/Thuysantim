@@ -5,6 +5,7 @@ const M = require('../models');
 const H = require('../utils/helpers');
 const { query } = require('../config/db');
 const { notifyInquiry } = require('../services/mailer');
+const crm = require('../services/crm');
 const { analyzeArticle } = require('../services/article');
 const policies = require('../content/policies');
 const { insertFigures } = require('../services/illustrations');
@@ -267,6 +268,7 @@ router.post('/inquiry', formLimiter, async (req, res) => {
     inq.kind, inq.name, inq.phone, inq.email || null, inq.company || null, inq.province || null, inq.product || null, inq.quantity || null, inq.message || null, req.locale,
   ]);
   notifyInquiry(inq);
+  if (inq.kind !== 'newsletter') crm.touch({ phone: inq.phone, name: inq.name, email: inq.email, province: inq.province, company: inq.company, source: `form-${inq.kind}`, dealer: inq.kind === 'dealer' }).catch((e) => console.error('[crm]', e.message));
   if (wantsJson) return res.json({ ok: true, message: t('form.success') });
   req.session.flash = { type: 'success', message: t('form.success') };
   res.redirect(back);

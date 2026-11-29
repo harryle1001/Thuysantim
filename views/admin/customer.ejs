@@ -1,0 +1,82 @@
+<%- include('_head') %>
+<%
+  const d = function (v) { return v ? new Date(v).toISOString().slice(0, 10) : ''; };
+  const isNew = c.id === 'new';
+%>
+<a class="link" href="/admin/customers">← Danh sách khách hàng</a>
+<div class="form" style="margin-top:16px">
+  <div class="form__main">
+    <form class="panel pad" method="post" action="/admin/customers/<%= c.id %>">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <div class="panel__head" style="padding:0 0 12px"><h2>Hồ sơ khách hàng</h2><% if (!isNew) { %><span class="muted">Nguồn: <%= c.source || '—' %> · tạo <%= dt(c.created_at) %></span><% } %></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 16px">
+        <div class="fld"><label>Họ tên</label><input name="name" value="<%= c.name || '' %>" required></div>
+        <div class="fld"><label>Điện thoại</label><input name="phone" value="<%= c.phone || '' %>" required inputmode="tel"></div>
+        <div class="fld"><label>Email</label><input name="email" type="email" value="<%= c.email || '' %>"></div>
+        <div class="fld"><label>Công ty / Trại / Đại lý</label><input name="company" value="<%= c.company || '' %>"></div>
+        <div class="fld"><label>Tỉnh / TP</label><input name="province" value="<%= c.province || '' %>"></div>
+        <div class="fld"><label>Địa chỉ</label><input name="address" value="<%= c.address || '' %>"></div>
+        <div class="fld"><label>Loại khách</label><select name="type"><% Object.keys(TYPES).forEach(function (t) { %><option value="<%= t %>" <%= c.type === t ? 'selected' : '' %>><%= TYPES[t] %></option><% }) %></select></div>
+        <div class="fld"><label>Giai đoạn chăm sóc</label><select name="stage"><% Object.keys(STAGES).forEach(function (s) { %><option value="<%= s %>" <%= c.stage === s ? 'selected' : '' %>><%= STAGES[s] %></option><% }) %></select></div>
+        <div class="fld"><label>Nhãn <small>(cách nhau dấu phẩy)</small></label><input name="tags" value="<%= c.tags || '' %>" placeholder="VD: ao bạt, Sóc Trăng, mua sỉ"></div>
+        <div class="fld"><label>Đối tượng nuôi</label><input name="species" value="<%= c.species || '' %>" placeholder="Tôm thẻ, tôm sú, cá tra…"></div>
+        <div class="fld"><label>Diện tích / số ao</label><input name="pond_area" value="<%= c.pond_area || '' %>" placeholder="VD: 3 ao × 2.000 m²"></div>
+        <div class="fld"><label>Ngày thả giống</label><input name="stock_date" type="date" value="<%= d(c.stock_date) %>"></div>
+        <div class="fld"><label>Hẹn gọi lại</label><input name="next_call" type="date" value="<%= d(c.next_call) %>"></div>
+      </div>
+      <div class="fld"><label>Ghi chú chung</label><textarea name="note" rows="3"><%= c.note || '' %></textarea></div>
+      <button class="btn btn--primary" type="submit">Lưu hồ sơ</button>
+    </form>
+
+    <% if (!isNew) { %>
+    <div class="panel">
+      <div class="panel__head"><h2>Đơn hàng (<%= orders.length %>)</h2><span class="muted">Tổng mua: <b><%= money(st.spent) %></b></span></div>
+      <table class="tbl tbl--list">
+        <thead><tr><th>Mã</th><th>Sản phẩm</th><th>Thanh toán</th><th>Trạng thái</th><th class="r">Tổng</th><th>Ngày</th></tr></thead>
+        <tbody>
+          <% orders.forEach(function (o) { const its = H.parseJSON(o.items, []); %>
+            <tr data-href="/admin/orders/<%= o.id %>"><td><a class="strong" href="/admin/orders/<%= o.id %>"><%= o.code %></a></td>
+              <td><small><%= its.map(function (i) { return i.name.split('—')[0].trim() + ' ×' + i.qty; }).join(', ') %></small></td>
+              <td><%= METHOD_LABEL[o.payment_method] %><br><span class="tag tag--<%= o.payment_status %>"><%= PAY_LABEL[o.payment_status] %></span></td>
+              <td><span class="tag tag--<%= o.status %>"><%= STATUS_LABEL[o.status] %></span></td><td class="r strong"><%= money(o.total) %></td><td><small><%= dt(o.created_at) %></small></td></tr>
+          <% }) %>
+        </tbody>
+      </table>
+      <% if (!orders.length) { %><p class="muted pad">Chưa có đơn hàng.</p><% } %>
+    </div>
+    <% if (inquiries.length) { %>
+    <div class="panel pad">
+      <h2 class="h2">Liên hệ / báo giá đã gửi (<%= inquiries.length %>)</h2>
+      <% inquiries.forEach(function (i) { %><p><span class="tag"><%= KIND_LABEL[i.kind] || i.kind %></span> <small class="muted"><%= dt(i.created_at) %></small><br><%= [i.product, i.quantity, i.message].filter(Boolean).join(' · ') || '—' %></p><% }) %>
+    </div>
+    <% } %>
+    <% } %>
+  </div>
+
+  <% if (!isNew) { %>
+  <aside class="form__side">
+    <div class="panel pad">
+      <h2 class="h2">Liên hệ nhanh</h2>
+      <p><a class="btn btn--primary btn--block" href="tel:<%= c.phone %>"><%- icon('phone', '', 16) %> Gọi <%= c.phone %></a></p>
+      <p><a class="btn btn--ghost btn--block" href="https://zalo.me/<%= c.phone %>" target="_blank" rel="noopener">Nhắn Zalo</a></p>
+    </div>
+    <form class="panel pad" method="post" action="/admin/customers/<%= c.id %>/notes">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <h2 class="h2">Ghi nhận chăm sóc</h2>
+      <div class="fld"><label>Hình thức</label><select name="kind"><% Object.keys(NOTE_KINDS).filter(function (k) { return k !== 'order'; }).forEach(function (k) { %><option value="<%= k %>"><%= NOTE_KINDS[k] %></option><% }) %></select></div>
+      <div class="fld"><label>Nội dung</label><textarea name="body" rows="4" placeholder="VD: Ao 2 tảo dày, tư vấn ROVAZYME 454 g/3.000 m³; hẹn gọi lại sau 5 ngày."></textarea></div>
+      <div class="fld"><label>Hẹn gọi lại</label><input type="date" name="next_call"></div>
+      <button class="btn btn--primary btn--block" type="submit">Lưu ghi chú</button>
+    </form>
+    <div class="panel pad">
+      <h2 class="h2">Lịch sử chăm sóc</h2>
+      <% notes.forEach(function (n) { %><p><span class="tag"><%= NOTE_KINDS[n.kind] || n.kind %></span> <small class="muted"><%= dt(n.created_at) %><%= n.author ? ' · ' + n.author : '' %></small><br><%= n.body %></p><% }) %>
+      <% if (!notes.length) { %><p class="muted">Chưa có ghi chú.</p><% } %>
+    </div>
+    <form class="panel pad danger-zone" method="post" action="/admin/customers/<%= c.id %>/delete" data-confirm="Xóa khách hàng này? Đơn hàng vẫn được giữ.">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>"><button class="btn btn--danger btn--sm" type="submit">Xóa khách hàng</button>
+    </form>
+  </aside>
+  <% } %>
+</div>
+<%- include('_foot') %>
