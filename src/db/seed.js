@@ -242,6 +242,18 @@ async function syncBankV1() {
   console.log('[db] Đã gắn tài khoản HDBank và bật chuyển khoản VietQR.');
 }
 
+/** One-time sync (key `gsc_v1`): Google Search Console verification token (29/11/2026). */
+async function syncGscV1() {
+  if (await one("SELECT `value` FROM settings WHERE `key` = 'gsc_v1'")) return;
+  const r = await one("SELECT `value` FROM settings WHERE `key` = 'company'");
+  let company = {};
+  try { company = r ? JSON.parse(r.value) : {}; } catch (e) { company = {}; }
+  company.gsc = 'cVtDj0vvtu4UeOyoA37LvIHJDbOowNMtnbBu-uJXZwQ';
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('company', ?) ON DUPLICATE KEY UPDATE `value` = VALUES(`value`)", [J(company)]);
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('gsc_v1', ?)", [J(new Date().toISOString())]);
+  console.log('[db] Đã gắn mã xác minh Google Search Console.');
+}
+
 async function seed({ force = false } = {}) {
   await seedSettings();
   const existingPosts = await one('SELECT COUNT(*) AS n FROM posts');
@@ -260,6 +272,7 @@ async function seed({ force = false } = {}) {
     await syncContactV6();
     await syncNewCovers();
     await syncBankV1();
+    await syncGscV1();
     return false;
   }
 
