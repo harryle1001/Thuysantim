@@ -11,7 +11,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const { pathToFileURL } = require('url');
-const { pick, AI, AI_INLINE, aiFile } = require('./map');
+const { pick, AI, AI_INLINE, aiFile, PHOTO_INLINE } = require('./map');
 const ROOT = path.join(__dirname, '..', '..');
 const SRC = process.argv[2] && !process.argv[2].startsWith('--') ? path.resolve(process.argv[2]) : '';
 const only = process.argv.includes('--ai') ? Object.keys(AI) : (process.argv.indexOf('--chi') > -1 ? process.argv[process.argv.indexOf('--chi') + 1].split(',') : null);
@@ -31,7 +31,7 @@ function shortTitle(t) {
   return s;
 }
 const face = (fam, file, w, range) => `@font-face{font-family:'${fam}';src:url(data:font/woff2;base64,${fs.readFileSync(path.join(FONTS, file)).toString('base64')}) format('woff2');font-weight:${w};unicode-range:${range}}`;
-const FLIP = new Set([11784965, 16521533]);
+const FLIP = new Set([11784965, 16521533, 16582780, 7509423]);
 function html(p, ph) {
   const t = shortTitle(p.title.vi);
   const fs0 = t.length <= 34 ? 190 : t.length <= 52 ? 158 : 132;
@@ -86,6 +86,13 @@ h1{margin-top:60px;font:700 ${fs0}px/1.06 'C',serif;letter-spacing:.005em;color:
       fs.mkdirSync(dir, { recursive: true });
       py(`from PIL import Image, ImageOps;im=Image.open(r'${src}').convert('RGB');im=ImageOps.fit(im,(1600,900),Image.LANCZOS);im.save(r'${path.join(dir, p.slug + '-' + key)}.webp','WEBP',quality=80,method=6)`);
       console.log('  ok', p.slug + '-' + key);
+    }
+    // ảnh thật trong bài (lô H, I): <SRC>/<id>.jpg -> photos/<id>.webp 1600×900, bỏ qua nếu đã có
+    for (const [id] of (SRC && PHOTO_INLINE[p.slug]) || []) {
+      const out = path.join(OUT, 'photos', id + '.webp');
+      if (fs.existsSync(out)) continue;
+      py(`from PIL import Image, ImageOps;im=Image.open(r'${path.join(SRC, id + '.jpg')}').convert('RGB');im=ImageOps.fit(im,(1600,900),Image.LANCZOS);im.save(r'${out}','WEBP',quality=80,method=6)`);
+      console.log('  ok ảnh trong bài', id);
     }
     console.log('ok', p.slug, map[p.slug].id || map[p.slug].local);
   }

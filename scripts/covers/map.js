@@ -5,8 +5,17 @@ const PHOTO = {
   harvest: 32230041, hand: 16521533, small: 11784965, pile: 5273798, shrimpwater: 8351657,
   pondA: 5786581, pondB: 5795822, pondC: 5806533, dike: 12220818, farm: 6872322, farm2: 6872324, farmland: 4220575, canal: 9210283,
   cyl: 38409888, beaker: 36515391, tube: 38093935, pipette: 39926423, rack: 7722793, flask: 7722652,
+  // lô H, I (29/11/2026): ảnh thật Pexels, ảnh gốc ≥3840 px (xem CREDITS.md)
+  aerator: 14024725, aerator2: 14024728, aeratorHouse: 6416344, scope: 4033019, slide: 8325939,
+  vannamei: 16521538, vannamei2: 16582780, aerialPonds: 15712332, raceway: 7509423, dikes: 29994589,
+  phutho: 39043216, algae: 28451983, mekongFields: 35383540,
 };
 const RULES = [
+  // lô H, I (29/11/2026): khớp đúng slug
+  [/^khi-doc-no2-trong-ao/, 'aerator', 60, 50], [/^kiem-soat-vibrio/, 'slide', 55, 50], [/^benh-ehp-vi-bao-tu/, 'vannamei', 50, 50],
+  [/^phong-benh-dom-trang/, 'aeratorHouse', 60, 55], [/^xet-nghiem-pcr-tom-giong/, 'scope', 50, 45], [/^tom-cong-than-duc-co/, 'vannamei2', 50, 50],
+  [/^nuoi-tom-2-giai-doan/, 'raceway', 50, 50], [/^cac-loai-tao-trong-ao/, 'algae', 50, 50], [/^xu-ly-phen-ao/, 'phutho', 50, 50],
+  [/^thiet-ke-trai-nuoi-tom/, 'aerialPonds', 50, 50], [/^mo-hinh-nuoi-tom-lua/, 'mekongFields', 50, 50], [/^ky-thuat-nuoi-ca-tra/, 'dikes', 50, 50],
   // lô F, G (26/11/2026)
   [/mat-do-tha/, 'farm2', 40, 50], [/do-man/, 'cyl', 60, 50], [/dung-voi/, 'pondC', 55, 50], [/nhat-ky/, 'dike', 40, 50],
   [/chet-rai-rac/, 'pile', 50, 50], [/do-than-do-duoi/, 'shrimpwater', 60, 50], [/cai-tao-ao-sau/, 'farmland', 50, 50],
@@ -54,6 +63,21 @@ const AI_INLINE = {
   'ky-thuat-nuoi-tom-cang-xanh-ao-dat': { a1: 'Tôm càng xanh trong khay nước (ảnh minh họa AI)', a2: 'Ao đất nuôi tôm càng xanh có giá thể (ảnh minh họa AI)', fallback: 'pond' },
   'thay-nuoc-ao-nuoi-ca-khi-nao-bao-nhieu': { fallback: 'pond' },
 };
+// Lô H, I: 2 ảnh thật (Pexels) trong thân bài, chọn đúng đề tài: public/img/blog/photos/<id>.webp (1600×900, build.js tạo từ <id>.jpg).
+const PHOTO_INLINE = {
+  'khi-doc-no2-trong-ao-nuoi-tom': [[4033019, 'Kiểm tra mẫu nước trong phòng thí nghiệm (ảnh minh họa)'], [6416344, 'Ao nuôi tôm với dàn quạt nước (ảnh minh họa)']],
+  'kiem-soat-vibrio-trong-ao-nuoi-tom': [[14024728, 'Quạt nước tạo dòng chảy, cấp oxy cho ao nuôi tôm (ảnh minh họa)'], [16521538, 'Tôm thẻ chân trắng (ảnh minh họa)']],
+  'benh-ehp-vi-bao-tu-trung-tren-tom-the': [[4033019, 'Xét nghiệm mẫu trong phòng thí nghiệm (ảnh minh họa)'], [14024725, 'Ao nuôi tôm có quạt nước (ảnh minh họa)']],
+  'phong-benh-dom-trang-tom-the-an-toan-sinh-hoc': [[15712332, 'Khu ao nuôi và kênh cấp nước nhìn từ trên cao (ảnh minh họa)'], [16582780, 'Tôm thẻ chân trắng (ảnh minh họa)']],
+  'xet-nghiem-pcr-tom-giong-xet-benh-gi': [[8325939, 'Chuẩn bị mẫu soi dưới kính hiển vi (ảnh minh họa)'], [16521538, 'Tôm thẻ chân trắng (ảnh minh họa)']],
+  'tom-cong-than-duc-co-nguyen-nhan-cach-xu-ly': [[14024725, 'Ao nuôi tôm có quạt nước (ảnh minh họa)'], [16521538, 'Tôm thẻ chân trắng (ảnh minh họa)']],
+  'nuoi-tom-2-giai-doan-uong-tom-giong': [[39930943, 'Cụm ao, bể nuôi tròn nhìn từ trên cao ở Việt Nam (ảnh minh họa)'], [16582780, 'Tôm thẻ chân trắng (ảnh minh họa)']],
+  'cac-loai-tao-trong-ao-nuoi-tom': [[22214709, 'Tảo phát triển dày trên mặt nước (ảnh minh họa)'], [14024728, 'Ao nuôi tôm có quạt nước (ảnh minh họa)']],
+  'xu-ly-phen-ao-nuoi-tom': [[35383563, 'Kênh rạch vùng nông thôn Việt Nam (ảnh minh họa)'], [29994589, 'Bờ ao đất nuôi thủy sản (ảnh minh họa)']],
+  'thiet-ke-trai-nuoi-tom-ao-lang-ao-xu-ly': [[39930943, 'Cụm ao, bể nuôi tròn nhìn từ trên cao ở Việt Nam (ảnh minh họa)'], [6416344, 'Ao nuôi tôm với dàn quạt nước (ảnh minh họa)']],
+  'mo-hinh-nuoi-tom-lua': [[35245556, 'Ruộng lúa ở Cần Thơ (ảnh minh họa)'], [17091518, 'Tôm càng xanh trên tay người nuôi (ảnh minh họa)']],
+  'ky-thuat-nuoi-ca-tra-thuong-pham-ao-dat': [[7509417, 'Cá ăn mạnh trong bể nuôi (ảnh minh họa)'], [39043216, 'Khu ao nuôi thủy sản ở Phú Thọ (ảnh minh họa)']],
+};
 function pick(slug, i) {
   if (AI[slug]) return { id: null, local: aiFile(slug, 'cover'), x: AI[slug][0], y: AI[slug][1] };
   for (const [re, key, x, y] of RULES) if (re.test(slug)) return { id: PHOTO[key], x, y };
@@ -66,4 +90,4 @@ const INLINE = {
   shrimp: [16521533, 11784965, 5273798, 8351657],
   lab: [38409888, 36515391, 38093935, 39926423, 7722793],
 };
-module.exports = { PHOTO, pick, INLINE, AI, AI_DIR, AI_INLINE, aiFile };
+module.exports = { PHOTO, pick, INLINE, AI, AI_DIR, AI_INLINE, aiFile, PHOTO_INLINE };

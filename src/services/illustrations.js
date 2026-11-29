@@ -24,7 +24,7 @@ function hash(s) { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) 
 // Posts from batch E: own AI illustrations (scripts/covers/map.js AI_INLINE), used once the files are built.
 const fs = require('fs');
 const path = require('path');
-const { AI_INLINE } = require('../../scripts/covers/map');
+const { AI_INLINE, PHOTO_INLINE } = require('../../scripts/covers/map');
 const AI_PHOTOS = path.join(__dirname, '..', '..', 'public', 'img', 'blog', 'photos', 'ai');
 const aiCache = new Map();
 function aiFigures(slug) {
@@ -36,11 +36,22 @@ function aiFigures(slug) {
   aiCache.set(slug, out);
   return out;
 }
+// Posts from batch H, I: two real Pexels photos chosen for the topic (scripts/covers/map.js PHOTO_INLINE), used once built.
+const PHOTOS = path.join(__dirname, '..', '..', 'public', 'img', 'blog', 'photos');
+const realCache = new Map();
+function realFigures(slug) {
+  if (realCache.has(slug)) return realCache.get(slug);
+  const list = PHOTO_INLINE[slug].filter(([id]) => fs.existsSync(path.join(PHOTOS, `${id}.webp`)));
+  const out = list.length ? list.map(([id, caption]) => ({ src: `/img/blog/photos/${id}.webp`, caption })) : null;
+  realCache.set(slug, out);
+  return out;
+}
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
 function insertFigures(html, slug, coverPhotoId) {
   let g = group(slug);
-  let figs = null;
+  let figs = PHOTO_INLINE[slug] ? realFigures(slug) : null;
+  if (PHOTO_INLINE[slug] && !figs) return html; // photos not built yet: no picture rather than an off-topic one
   if (AI_INLINE[slug]) {
     figs = aiFigures(slug);
     if (!figs) {

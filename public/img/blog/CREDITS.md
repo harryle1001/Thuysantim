@@ -41,3 +41,29 @@
 | benh-xuat-huyet-dom-do-tren-ca-nguyen-nhan-cach-phong | AI (ComfyUI Z-Image Turbo) | AI: a1, a2 |
 | ky-thuat-nuoi-tom-cang-xanh-ao-dat | AI (ComfyUI Z-Image Turbo) | AI: a1, a2 (khi chưa có: ảnh Pexels nhóm ao nuôi ở trên) |
 | thay-nuoc-ao-nuoi-ca-khi-nao-bao-nhieu | AI (ComfyUI Z-Image Turbo) | Ảnh Pexels nhóm ao nuôi ở trên |
+
+## Ảnh thật Pexels, lô H và I (bài viết 29/11/2026)
+
+12 bài dưới đây dùng **ảnh chụp thật** (không phải ảnh AI) từ Pexels, giấy phép [Pexels License](https://www.pexels.com/license/) (dùng thương mại miễn phí, không bắt buộc ghi nguồn; vẫn ghi tên tác giả để minh bạch). Ảnh gốc tải bản lớn nhất (cỡ gốc ghi trong bảng); bìa 4K 3840×2160 và các bản 1920/1280/640 do `scripts/covers/build.js <thư-mục-ảnh-gốc> --chi <slug>` dựng; ảnh trong bài `photos/<id>.webp` 1600×900 (chọn theo đề tài ở `PHOTO_INLINE`, `scripts/covers/map.js`). Ảnh chỉ để minh họa, không phải ao nuôi hay sản phẩm của Thủy Sản Tím.
+
+| Mã ảnh Pexels | Tác giả (Pexels) | Nội dung | Cỡ gốc (px) | Dùng cho | Trang ảnh |
+|---|---|---|---|---|---|
+| 14024725 | Quang Nguyen Vinh | Ao nuôi tôm có dàn quạt nước | 7324×4885 | Bìa khi-doc-no2-trong-ao-nuoi-tom; trong bài EHP, cong thân | https://www.pexels.com/photo/14024725/ |
+| 14024728 | Quang Nguyen Vinh | Ao nuôi tôm có quạt nước | 7952×5304 | Trong bài Vibrio, các loại tảo | https://www.pexels.com/photo/14024728/ |
+| 6416344 | Quang Nguyen Vinh | Ao nuôi có dàn quạt nước, nhà ven ao | 9504×6336 | Bìa phong-benh-dom-trang-tom-the-an-toan-sinh-hoc; trong bài NO2, thiết kế trại | https://www.pexels.com/photo/6416344/ |
+| 8325939 | Kindel Media | Chuẩn bị mẫu soi kính hiển vi | 4801×3601 | Bìa kiem-soat-vibrio-trong-ao-nuoi-tom; trong bài PCR | https://www.pexels.com/photo/8325939/ |
+| 4033019 | Edward Jenner | Kỹ thuật viên dùng kính hiển vi | 5000×3333 | Bìa xet-nghiem-pcr-tom-giong-xet-benh-gi; trong bài NO2, EHP | https://www.pexels.com/photo/4033019/ |
+| 16521538 | Viet Chi Go | Tôm thẻ chân trắng trên tay | 4608×3072 | Bìa benh-ehp-vi-bao-tu-trung-tren-tom-the; trong bài Vibrio, PCR, cong thân | https://www.pexels.com/photo/16521538/ |
+| 16582780 | Viet Chi Go | Tôm thẻ chân trắng trên tay | 4608×3072 | Bìa tom-cong-than-duc-co-nguyen-nhan-cach-xu-ly (lật ngang); trong bài đốm trắng, 2 giai đoạn | https://www.pexels.com/photo/16582780/ |
+| 7509423 | NC Farm Bureau (Mark) | Người nuôi vệ sinh bể nuôi | 4155×2775 | Bìa nuoi-tom-2-giai-doan-uong-tom-giong (lật ngang) | https://www.pexels.com/photo/7509423/ |
+| 39930943 | Thai Hoang | Cụm ao, bể tròn nhìn từ trên cao (Việt Nam) | 2914×2186 | Trong bài 2 giai đoạn, thiết kế trại | https://www.pexels.com/photo/39930943/ |
+| 28451983 | Victor Moragriega | Tảo nở hoa trên kênh nước | 7360×4912 | Bìa cac-loai-tao-trong-ao-nuoi-tom | https://www.pexels.com/photo/28451983/ |
+| 22214709 | Alfo Medeiros | Tảo dày trên mặt nước, chụp từ trên cao | 6048×4024 | Trong bài các loại tảo | https://www.pexels.com/photo/22214709/ |
+| 39043216 | Thanh Van | Khu nuôi thủy sản ở Phú Thọ | 4096×3072 | Bìa xu-ly-phen-ao-nuoi-tom; trong bài cá tra | https://www.pexels.com/photo/39043216/ |
+| 35383563 | An Aussie in Vietnam | Kênh rạch vùng nông thôn Việt Nam | 4032×3024 | Trong bài phèn | https://www.pexels.com/photo/35383563/ |
+| 15712332 | Huahin Pilot (Land Real Estate Droner) | Khu ao nuôi, kênh cấp nhìn từ trên cao | 5472×3648 | Bìa thiet-ke-trai-nuoi-tom-ao-lang-ao-xu-ly; trong bài đốm trắng | https://www.pexels.com/photo/15712332/ |
+| 35383540 | An Aussie in Vietnam | Đồng ruộng, mương vườn vùng ĐBSCL từ trên cao | 4032×3024 | Bìa mo-hinh-nuoi-tom-lua | https://www.pexels.com/photo/35383540/ |
+| 35245556 | Ca Sim | Ruộng lúa ở Cần Thơ | 1707×2560 | Trong bài tôm – lúa | https://www.pexels.com/photo/35245556/ |
+| 17091518 | Stuti | Tôm càng xanh trên tay | 6000×4000 | Trong bài tôm – lúa | https://www.pexels.com/photo/17091518/ |
+| 29994589 | Jubayer WH | Ao đất nuôi cá, bờ ao | 4032×3024 | Bìa ky-thuat-nuoi-ca-tra-thuong-pham-ao-dat; trong bài phèn | https://www.pexels.com/photo/29994589/ |
+| 7509417 | NC Farm Bureau (Mark) | Cá ăn mạnh trong bể nuôi | 4240×2832 | Trong bài cá tra | https://www.pexels.com/photo/7509417/ |
