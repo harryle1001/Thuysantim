@@ -53,6 +53,15 @@
       <div class="fld"><label>Chủ tài khoản</label><input name="bank[accountName]" value="<%= bk.accountName %>"></div>
       <div class="fld"><label>Tên ngân hàng hiển thị</label><input name="bank[bankName]" value="<%= bk.bankName %>"></div>
     </div>
+    <% const ml = s.mail || {}; %>
+    <div class="panel pad">
+      <h2 class="h2">Email thông báo đơn hàng</h2>
+      <p class="muted small">Đơn hàng mới và form liên hệ luôn được gửi về <b>thuysantim@gmail.com</b>. Thêm email khác nếu cần.</p>
+      <div class="fld"><label>Gửi thêm tới <small>(cách nhau dấu phẩy)</small></label><input name="mail[notify]" value="<%= ml.notify || '' %>" placeholder="vd: sale@thuysantim.com"></div>
+      <div class="fld"><label>Gmail dùng để gửi</label><input name="mail[gmailUser]" type="email" value="<%= ml.gmailUser || 'thuysantim@gmail.com' %>"></div>
+      <div class="fld"><label>Mật khẩu ứng dụng Gmail <small>(16 ký tự, tạo tại myaccount.google.com/apppasswords — không phải mật khẩu Gmail)</small></label><input name="mail[gmailPass]" type="password" autocomplete="new-password" placeholder="<%= ml.gmailPass ? '•••• đã lưu — để trống nếu giữ nguyên' : 'xxxx xxxx xxxx xxxx' %>"></div>
+      <label class="switch"><input type="checkbox" name="mail[test]" value="1"><span></span> Gửi email thử sau khi lưu</label>
+    </div>
     <div class="panel pad">
       <h2 class="h2">Vận chuyển</h2>
       <div class="fld"><label>Phí vận chuyển (₫)</label><input name="shipping[fee]" inputmode="numeric" value="<%= sh.fee %>"></div>

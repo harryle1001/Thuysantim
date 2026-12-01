@@ -3,26 +3,48 @@ const nodemailer = require('nodemailer');
 const config = require('../config');
 const { money, escapeHtml } = require('../utils/helpers');
 
-let transporter = null;
-function getTransport() {
-  if (!config.mail.host || !config.mail.user) return null;
-  if (!transporter) {
-    transporter = nodemailer.createTransport({
-      host: config.mail.host,
-      port: config.mail.port,
-      secure: config.mail.secure,
-      auth: { user: config.mail.user, pass: config.mail.pass },
-    });
+const COMPANY_INBOX = 'thuysantim@gmail.com';
+
+/**
+ * Mail account: SMTP_* env vars on the host, or — if those are empty — the Gmail address + app password
+ * saved in Quản trị → Cài đặt → Email thông báo (settings key `mail`).
+ */
+async function mailSettings() {
+  try {
+    const { one } = require('../config/db');
+    const r = await one("SELECT `value` FROM settings WHERE `key` = 'mail'");
+    return r ? JSON.parse(r.value || '{}') || {} : {};
+  } catch (e) {
+    return {};
   }
-  return transporter;
+}
+
+let cached = { key: '', t: null };
+async function getTransport(ms) {
+  const env = config.mail.host && config.mail.user;
+  const opts = env
+    ? { host: config.mail.host, port: config.mail.port, secure: config.mail.secure, auth: { user: config.mail.user, pass: config.mail.pass } }
+    : ms.gmailUser && ms.gmailPass ? { host: 'smtp.gmail.com', port: 465, secure: true, auth: { user: ms.gmailUser, pass: ms.gmailPass } } : null;
+  if (!opts) return null;
+  const key = `${opts.host}|${opts.auth.user}|${opts.auth.pass}`;
+  if (cached.key !== key) cached = { key, t: nodemailer.createTransport(opts), from: env ? config.mail.from : ms.gmailUser };
+  return cached;
+}
+
+/** Recipients of shop notifications: company Gmail + MAIL_NOTIFY + addresses saved in the admin. */
+function notifyList(ms) {
+  const all = [COMPANY_INBOX, config.mail.notify, ms.notify].join(',').split(/[,;\s]+/).map((x) => x.trim().toLowerCase()).filter((x) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(x));
+  return [...new Set(all)].join(', ');
 }
 
 /** Fire-and-forget email; never throws into the request cycle. */
 async function send({ to, subject, html }) {
-  const t = getTransport();
-  if (!t || !to) return false;
+  const ms = await mailSettings();
+  const c = await getTransport(ms);
+  if (to === 'NOTIFY') to = notifyList(ms);
+  if (!c || !to) return false;
   try {
-    await t.sendMail({ from: `"Thủy Sản Tím" <${config.mail.from}>`, to, subject, html });
+    await c.t.sendMail({ from: `"Thủy Sản Tím" <${c.from}>`, to, subject, html });
     return true;
   } catch (err) {
     console.error('[mail] gửi thất bại:', err.message);
@@ -47,7 +69,7 @@ function orderHtml(order, items) {
 
 function notifyNewOrder(order, items) {
   const html = wrap('Đơn hàng mới', orderHtml(order, items));
-  send({ to: config.mail.notify, subject: `[Đơn hàng mới] ${order.code} — ${money(order.total)}`, html });
+  send({ to: 'NOTIFY', subject: `[Đơn hàng mới] ${order.code} — ${money(order.total)}`, html });
   if (order.email) send({ to: order.email, subject: `Xác nhận đơn hàng ${order.code} — Thủy Sản Tím`, html: wrap('Xác nhận đơn hàng', `<p>Cảm ơn quý khách đã đặt hàng. Chúng tôi sẽ liên hệ xác nhận trong thời gian sớm nhất.</p>${orderHtml(order, items)}`) });
 }
 
@@ -56,7 +78,7 @@ function notifyInquiry(inq) {
     'Yêu cầu mới',
     `<p><b>Loại:</b> ${escapeHtml(inq.kind)}<br><b>Họ tên:</b> ${escapeHtml(inq.name)}<br><b>Điện thoại:</b> ${escapeHtml(inq.phone)}<br><b>Email:</b> ${escapeHtml(inq.email || '')}<br><b>Đơn vị:</b> ${escapeHtml(inq.company || '')}<br><b>Tỉnh:</b> ${escapeHtml(inq.province || '')}<br><b>Sản phẩm:</b> ${escapeHtml(inq.product || '')} ${escapeHtml(inq.quantity || '')}</p><p>${escapeHtml(inq.message || '').replace(/\n/g, '<br>')}</p>`
   );
-  send({ to: config.mail.notify, subject: `[${inq.kind}] ${inq.name} — ${inq.phone}`, html });
+  send({ to: 'NOTIFY', subject: `[${inq.kind}] ${inq.name} — ${inq.phone}`, html });
 }
 
-module.exports = { send, notifyNewOrder, notifyInquiry };
+module.exports = { send, notifyList, mailSettings, notifyNewOrder, notifyInquiry };

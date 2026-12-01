@@ -279,7 +279,8 @@ function createApp() {
       seo: { title: `${status === 404 ? t('common.notFound') : t('common.error')} — Thủy Sản Tím`, description: '', noindex: true },
     });
     try {
-      res.locals.settings = await M.getSettings();
+      const { mail, ...pub } = await M.getSettings(); // never hand the mail password to page templates
+      res.locals.settings = pub;
     } catch {
       res.locals.settings = { company: { name: 'THỦY SẢN TÍM' } };
     }

@@ -508,9 +508,21 @@ router.post('/settings', csrfProtect, async (req, res) => {
   await M.saveSetting('bank', { bin: str(bk.bin, 20), accountNo: str(bk.accountNo, 40).replace(/\s/g, ''), accountName: str(bk.accountName, 120).toUpperCase(), bankName: str(bk.bankName, 120) });
   const sh = b.shipping || {};
   await M.saveSetting('shipping', { fee: H.clampInt(String(sh.fee || '').replace(/\D/g, ''), 0, 1e9, 0), freeFrom: H.clampInt(String(sh.freeFrom || '').replace(/\D/g, ''), 0, 1e12, 0) });
+  const mb = b.mail || {};
+  const oldMail = (await M.getSettings()).mail || {};
+  const newPass = str(mb.gmailPass, 64).replace(/\s/g, '');
+  await M.saveSetting('mail', { notify: str(mb.notify, 500), gmailUser: str(mb.gmailUser, 190).toLowerCase(), gmailPass: newPass || oldMail.gmailPass || '' });
+  if (chk(mb.test)) {
+    const mailer = require('../services/mailer');
+    const ok = await mailer.send({ to: 'NOTIFY', subject: 'Thủy Sản Tím — email thử', html: '<p>Email thông báo đơn hàng đã hoạt động. Đơn hàng mới sẽ gửi về địa chỉ này.</p>' });
+    req.session.mailTest = ok ? 'ok' : 'fail';
+  }
   const p = b.payments || {};
   await M.saveSetting('payments', { cod: chk(p.cod) === 1, vietqr: chk(p.vietqr) === 1, vnpay: chk(p.vnpay) === 1, momo: chk(p.momo) === 1, callback: chk(p.callback) === 1 });
-  flash(req, 'success', 'Đã lưu cài đặt.');
+  const mt = req.session.mailTest;
+  delete req.session.mailTest;
+  if (mt === 'fail') flash(req, 'error', 'Đã lưu, nhưng gửi email thử thất bại — kiểm tra Gmail và mật khẩu ứng dụng.');
+  else flash(req, 'success', mt === 'ok' ? 'Đã lưu cài đặt và gửi email thử.' : 'Đã lưu cài đặt.');
   res.redirect('/admin/settings');
 });
 
