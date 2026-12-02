@@ -56,3 +56,6 @@ Mỗi kiểu có đủ: `1-nhan-dien` (ảnh đại diện 1200×1200, ảnh bì
 Khác bộ gốc: sản phẩm đã tách nền (BiRefNet trong ComfyUI, `spt/`), đứng trên sàn có bóng thay vì nằm trong thẻ trắng. Không ghi hotline/web/Zalo trên ảnh vì Shopee cấm dẫn khách ra ngoài sàn, thay bằng "Chat với shop".
 
 Ảnh nền (`bg/`): khung hình 4K cắt từ video Pexels (giấy phép Pexels, dùng thương mại được): 35295049, 35295070, 35295069, 35295054, 35295043 (ao nuôi miền Tây, flycam), 5844662 (ao có quạt), 8351681, 8351680 (tôm trong rổ), 32921494.
+
+## Banner thêm kiểu C (02/12/2026) — `xuat-kieu-moi/c-tinh-khoi/6-banner-them/`
+`node shopee/build-kieu-moi.mjs c bt-` dựng lại 20 ảnh `bt-*`: mã giảm giá (bt-01…07), nhiều hình/combo (bt-08…11), tổng hợp (bt-12 ngang, bt-13 dọc 1200×2400), 4 ô 800×800 `bt-o-*`, 2 banner nhóm `bt-nhom-*`, banner 35% (bt-14, chỉ đăng khi đã tạo chương trình thật). Ảnh tách nền mới: `spt/edta-99.png`, `spt/vh-canci-milk.png`.

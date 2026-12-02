@@ -299,6 +299,196 @@ for (const s of Object.keys(SP)) {
   });
 }
 
+// 7. Banner thêm (bt-*): ưu đãi/chiết khấu, nhiều hình ảnh, tổng hợp — chỉ SP được bán trên Shopee.
+// Theo chính sách sàn: không ghi mã số công bố, hotline, "thuốc/trị"; LIVER-MAX ghi "hỗ trợ chức năng gan tụy".
+// BEN COPPER 500 không đưa vào (nhóm hóa chất không được lên sàn/quảng cáo).
+const S5 = ['clear-12h', 'mix-79', 'liver-max', 'biotic-99', 'amin-care'];
+const PD = { 'liver-max': 'Bổ sung sorbitol, methionine, betaine, hỗ trợ chức năng gan tụy' };
+const pd = (s) => PD[s] || SP[s].phu_de;
+const HSD = 'Hạn dùng đến 31/12/2026';
+const V = {
+  g10: { top: 'GIẢM', big: '10%', cond: 'Đơn từ 300K', sub: 'Giảm tối đa 50K', code: 'THUYG10' },
+  g40: { top: 'GIẢM', big: '40K', cond: 'Đơn từ 600K', sub: 'Cho đơn hàng lớn', code: 'THUYG40K' },
+  moi: { top: 'KHÁCH MỚI', big: '20K', cond: 'Đơn từ 150K', sub: 'Đơn đầu tiên tại shop', code: 'THUYMOI20' },
+  lai: { top: 'MUA LẠI', big: '30K', cond: 'Đơn từ 300K', sub: 'Dành cho khách quen', code: 'THUYLAI30' },
+  fol: { top: 'THEO DÕI', big: '20K', cond: 'Đơn từ 150K', sub: 'Bấm Theo dõi shop để nhận' },
+  live: { top: 'XEM LIVE', big: '12%', cond: 'Đơn từ 200K', sub: 'Giảm tối đa 60K' },
+};
+const grad = 'linear-gradient(135deg,#86198f,#4a044e)';
+const tk = (v, w, h, big = 52) => `<div style="position:relative;flex:none;width:${w}px;height:${h}px;display:flex;border-radius:16px;background:#fff;border:1.5px solid rgba(74,4,78,.16);box-shadow:0 10px 26px rgba(74,4,78,.12)">
+  <div style="width:38.2%;border-radius:15px 0 0 15px;background:${grad};color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px">
+    <div style="font-size:16px;font-weight:600;letter-spacing:.12em">${v.top}</div><div style="font-weight:700;font-size:${big}px;line-height:1">${v.big}</div></div>
+  <div style="position:absolute;left:calc(38.2% - 10px);top:-11px;width:20px;height:20px;border-radius:50%;background:#f5eff9;border-bottom:1.5px solid rgba(74,4,78,.16)"></div>
+  <div style="position:absolute;left:calc(38.2% - 10px);bottom:-11px;width:20px;height:20px;border-radius:50%;background:#f5eff9;border-top:1.5px solid rgba(74,4,78,.16)"></div>
+  <div style="flex:1;padding:10px 16px 10px 26px;display:flex;flex-direction:column;justify-content:center;gap:6px;border-left:2px dashed rgba(74,4,78,.25)">
+    <div style="font-weight:700;font-size:24px;line-height:1.2">${v.cond}</div>
+    <div style="font-size:16px;line-height:1.4;color:var(--fg2)">${v.sub}</div>
+    ${v.code ? `<div style="font-weight:700;font-size:16px;letter-spacing:.08em;color:var(--acc)">MÃ: ${v.code}</div>` : ''}</div></div>`;
+const plus = (x, y) => `<div style="position:absolute;left:${x - 26}px;top:${y - 26}px;width:52px;height:52px;border-radius:50%;background:${grad};color:#fff;display:grid;place-items:center;font-weight:700;font-size:42px;line-height:1;box-shadow:0 10px 26px rgba(74,4,78,.3)"><span style="margin-top:-6px">+</span></div>`;
+const tag = (x, y, s) => `<div style="position:absolute;left:${x - 130}px;top:${y}px;width:260px;text-align:center"><div style="font-weight:700;font-size:24px;letter-spacing:.02em">${SP[s].ten}</div><div style="font-size:16px;line-height:1.5;color:var(--fg2)">${SP[s].dang === 'goi' ? 'Gói ' : 'Chai '}${SP[s].the_tich}</div></div>`;
+
+// 7a. Ưu đãi tổng hợp: 4 mã trong một banner
+add('6-banner-them', 'bt-01-uu-dai-tong-hop', 1200, 600, 2000, (t) => `${baseSq(t)}
+  <div class="ring" style="width:742px;height:742px;right:-371px;bottom:-371px;border-width:42px;border-color:rgba(122,31,134,.10)"></div>
+  <div style="position:absolute;left:68px;top:52px;width:378px;display:flex;flex-direction:column;gap:16px">
+    <img src="${LOGO.c}" style="width:68px;height:68px">
+    <div class="kick">Ưu đãi tháng 12</div>
+    <div class="h1" style="font-size:58px">Săn mã<br><span class="serif" style="font-size:68px">giảm đến 50K</span></div>
+    <div class="p" style="font-size:21px">${HSD}. Lưu mã trước khi đặt hàng.</div>
+  </div>
+  <div style="position:absolute;left:68px;bottom:42px"><span class="cta">Lưu mã ngay</span></div>
+  <div style="position:absolute;left:478px;top:68px;display:grid;grid-template-columns:330px 330px;gap:26px 16px">
+    ${tk(V.g10, 330, 210, 58)}${tk(V.g40, 330, 210, 58)}${tk(V.moi, 330, 210, 58)}${tk(V.lai, 330, 210, 58)}</div>`);
+
+// 7b. Banner từng mã (chữ số lớn + sản phẩm)
+const HERO = [
+  ['bt-02-giam-10', V.g10, 'Mã giảm giá shop', 'GIẢM', '10%', 'Tối đa 50K cho đơn từ 300K', ['liver-max', 'clear-12h', 'biotic-99']],
+  ['bt-03-giam-40k', V.g40, 'Đơn lớn · tiết kiệm lớn', 'GIẢM', '40K', 'Cho đơn hàng từ 600K', ['mix-79', 'clear-12h', 'amin-care']],
+  ['bt-04-khach-moi', V.moi, 'Quà chào khách mới', 'GIẢM', '20K', 'Đơn đầu tiên tại shop, từ 150K', ['biotic-99', 'clear-12h', 'liver-max']],
+  ['bt-05-mua-lai', V.lai, 'Tri ân khách quen', 'GIẢM', '30K', 'Khách mua lại, đơn từ 300K', ['amin-care', 'mix-79', 'liver-max']],
+  ['bt-06-theo-doi-shop', V.fol, 'Theo dõi shop', 'NHẬN', '20K', 'Bấm Theo dõi, nhận mã cho đơn từ 150K', ['clear-12h', 'biotic-99', 'amin-care']],
+  ['bt-07-xem-live-video', V.live, 'Xem Live & Video của shop', 'GIẢM', '12%', 'Tối đa 60K cho đơn từ 200K', ['liver-max', 'mix-79', 'biotic-99']],
+];
+for (const [file, v, kick, lead, big, desc, ps] of HERO) add('6-banner-them', file, 1200, 600, 2000, (t) => {
+  const [l, c, r] = ps, h = (s, k) => (SP[s].dang === 'goi' ? k * 0.88 : k);
+  return `${base(t, '35295069')}
+  <div style="position:absolute;left:68px;top:42px;width:660px;display:flex;flex-direction:column;gap:10px">
+    <div class="kick">${kick}</div>
+    <div style="display:flex;align-items:flex-end;gap:16px">
+      <div style="font-weight:700;font-size:42px;line-height:1;padding-bottom:26px">${lead}</div>
+      <div style="font-weight:700;font-size:178px;line-height:.92;letter-spacing:-.03em;background:${grad};-webkit-background-clip:text;background-clip:text;color:transparent">${big}</div>
+    </div>
+    <div class="p" style="font-size:26px;font-weight:600;color:var(--fg)">${desc}</div>
+    <div style="display:flex;gap:16px;align-items:center;margin-top:10px">
+      ${v.code ? `<div style="height:52px;padding:0 26px;border:2px dashed var(--acc);border-radius:16px;display:flex;align-items:center;gap:10px;background:#fff"><span style="font-size:16px;color:var(--fg2);font-weight:600">MÃ</span><span style="font-weight:700;font-size:26px;letter-spacing:.08em;color:var(--acc)">${v.code}</span></div>` : ''}
+      <span class="chip">${HSD}</span></div>
+  </div>
+  <div style="position:absolute;left:68px;bottom:42px"><span class="cta">${v.code ? 'Lưu mã ngay' : file.includes('theo-doi') ? 'Theo dõi shop' : 'Xem Live ngay'}</span></div>
+  ${floor(955, 548, 560)}${prod(l, 805, 488, h(l, 226))}${prod(r, 1100, 488, h(r, 226))}${prod(c, 955, 566, h(c, 262))}`;
+});
+
+// 7c. Nhiều hình ảnh: bộ 5 sản phẩm, combo, ảnh ao
+add('6-banner-them', 'bt-08-tron-bo-5-san-pham', 1200, 600, 2000, (t) => {
+  const xs = [178, 389, 600, 811, 1022];
+  return `${baseSq(t)}<div class="ring" style="width:1100px;height:1100px;left:50px;top:300px;border-width:42px;border-color:rgba(95,196,180,.16)"></div>
+  <div style="position:absolute;left:0;right:0;top:42px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center">
+    <div class="kick">Trọn bộ chăm ao</div>
+    <div class="h2" style="font-size:46px">Từ đáy ao <span class="serif" style="font-size:56px">đến gan ruột tôm</span></div></div>
+  ${floor(600, 440, 1060)}${S5.map((s, i) => prod(s, xs[i], 440, SP[s].dang === 'goi' ? 196 : 226)).join('')}
+  ${S5.map((s, i) => `<div style="position:absolute;left:${xs[i] - 105}px;top:466px;width:210px;text-align:center"><div style="font-weight:700;font-size:21px">${SP[s].ten}</div><div style="font-size:16px;line-height:1.4;color:var(--fg2)">${['Đáy sạch', 'Khoáng · vỏ', 'Gan tụy', 'Lợi khuẩn', 'Đạm cá'][i]}</div></div>`).join('')}`;
+});
+
+add('6-banner-them', 'bt-09-combo-day-sach-vo-cung', 1200, 600, 2000, (t) => `${baseSq(t)}
+  <div style="position:absolute;left:68px;top:68px;width:410px;display:flex;flex-direction:column;gap:16px">
+    <div class="kick">Combo môi trường</div>
+    <div class="h1" style="font-size:56px">Đáy sạch<br><span class="serif" style="font-size:64px">vỏ cứng chắc</span></div>
+    <div class="p" style="font-size:21px">CLEAR 12H xử lý mùn bã, nhớt bạt. MIX 79 bổ sung khoáng, hỗ trợ lột xác và tạo vỏ.</div>
+  </div>
+  <div style="position:absolute;left:68px;bottom:42px"><span class="cta">Mua combo</span></div>
+  ${floor(640, 430, 340)}${floor(1000, 430, 340)}${prod('clear-12h', 640, 430, 262)}${prod('mix-79', 1000, 430, 262)}${plus(820, 300)}
+  ${tag(640, 446, 'clear-12h')}${tag(1000, 446, 'mix-79')}`);
+
+add('6-banner-them', 'bt-10-combo-gan-ruot', 1200, 600, 2000, (t) => `${baseSq(t)}
+  <div style="position:absolute;left:0;right:0;top:42px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center">
+    <div class="kick">Combo bổ sung thức ăn</div>
+    <div class="h2" style="font-size:46px">Gan tụy khỏe, ruột khỏe <span class="serif" style="font-size:56px">tôm ăn mạnh</span></div></div>
+  ${[[300, 'liver-max'], [600, 'biotic-99'], [900, 'amin-care']].map(([x, s]) => floor(x, 440, 300) + prod(s, x, 440, 262) + tag(x, 456, s)).join('')}
+  ${plus(450, 330)}${plus(750, 330)}`);
+
+add('6-banner-them', 'bt-11-ao-nuoi-nhieu-anh', 1200, 600, 2000, (t) => {
+  const tile = (x, y, w, h, id) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;border-radius:26px;background:url(${BG(id)}) center/cover;box-shadow:0 16px 42px rgba(40,30,60,.18);border:6px solid #fff"></div>`;
+  return `${baseSq(t)}
+  ${tile(42, 42, 420, 516, '35295070')}${tile(478, 42, 262, 250, '35295049')}${tile(478, 308, 262, 250, '8351681')}
+  <div style="position:absolute;left:782px;top:52px;width:376px;display:flex;flex-direction:column;gap:16px">
+    <img src="${LOGO.c}" style="width:68px;height:68px">
+    <div class="kick">Ao nuôi Việt Nam</div>
+    <div class="h2" style="font-size:42px;line-height:1.2">Đồng hành<br><span class="serif" style="font-size:52px">trên từng ao</span></div>
+    <div class="p" style="font-size:20px">Ao bạt, ao đất, tôm hay cá: chat với shop để được tính liều.</div>
+  </div>
+  ${floor(970, 566, 340)}${prod('biotic-99', 905, 556, 140)}${prod('clear-12h', 1050, 566, 126)}`;
+});
+
+// 7d. Tổng hợp: banner ngang + ảnh dọc dài (sản phẩm + ưu đãi + cam kết)
+add('6-banner-them', 'bt-12-tong-hop-ngang', 1200, 600, 2000, (t) => `${base(t)}
+  <div style="position:absolute;left:68px;top:42px">${brand(t, 68)}</div>
+  <div style="position:absolute;left:68px;top:150px;width:560px;display:flex;flex-direction:column;gap:16px">
+    <div class="h1" style="font-size:54px">Mọi thứ cho ao nuôi<br><span class="serif" style="font-size:64px">trong một shop</span></div>
+    <div style="display:flex;flex-direction:column;gap:10px">${li('Chính hãng, sản xuất tại Việt Nam')}${li('Kiểm tra hàng rồi mới trả tiền')}${li('Kỹ thuật viên tư vấn liều theo ao')}</div>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:0;height:68px;background:${grad};color:#fff;display:flex;align-items:center;justify-content:center;gap:42px;font-weight:600;font-size:21px">
+    <span>Mã giảm 10% · tối đa 50K</span><span style="opacity:.5">|</span><span>Khách mới giảm 20K</span><span style="opacity:.5">|</span><span>Khách quen giảm 30K</span></div>
+  ${floor(940, 520, 560)}${prod('mix-79', 760, 440, 176)}${prod('amin-care', 1110, 440, 214)}${prod('liver-max', 860, 500, 236)}${prod('biotic-99', 1030, 500, 236)}${prod('clear-12h', 945, 532, 236)}`);
+
+add('6-banner-them', 'bt-13-tong-hop-doc', 1200, 2400, 1200, (t) => {
+  const W = 519, H = 400, X0 = 68, Y0 = 940, G = 26;
+  const card = (s, x, y, w) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${H}px;border-radius:42px;background:#fff;border:1.5px solid var(--line);box-shadow:0 16px 42px rgba(40,30,60,.10);overflow:hidden">
+    ${floor(w / 2, 246, 360)}${prod(s, w / 2, 246, SP[s].dang === 'goi' ? 186 : 210)}
+    <div style="position:absolute;left:26px;right:26px;top:262px;text-align:center"><div style="font-weight:700;font-size:30px">${SP[s].ten}</div>
+    <div style="font-size:18px;line-height:1.5;color:var(--fg2);margin-top:6px">${pd(s)}</div></div></div>`;
+  const cards = S5.slice(0, 4).map((s, i) => card(s, X0 + (i % 2) * (W + G), Y0 + Math.floor(i / 2) * (H + G), W)).join('') + card(S5[4], X0, Y0 + 2 * (H + G), 1064);
+  const trust = (i, a) => `<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center"><div style="width:68px;height:68px">${i}</div><div style="font-weight:600;font-size:21px;line-height:1.4">${a}</div></div>`;
+  return `<div class="bgC"></div><div class="ring" style="width:1100px;height:1100px;left:400px;top:-660px;border-width:42px;border-color:rgba(95,196,180,.18)"></div>
+    <div style="position:absolute;left:0;right:0;top:68px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center">
+      <img src="${LOGO.c}" style="width:110px;height:110px">
+      <div class="kick">Thủy Sản Tím trên Shopee</div>
+      <div class="h1" style="font-size:62px">Ưu đãi & sản phẩm <span class="serif" style="font-size:74px">tháng 12</span></div>
+      <div class="p" style="font-size:24px">${HSD}</div></div>
+    <div style="position:absolute;left:68px;top:440px;display:grid;grid-template-columns:519px 519px;gap:26px">
+      ${tk(V.g10, 519, 200, 68)}${tk(V.g40, 519, 200, 68)}${tk(V.moi, 519, 200, 68)}${tk(V.lai, 519, 200, 68)}</div>
+    <div style="position:absolute;left:68px;right:68px;top:888px;height:2px;background:rgba(74,4,78,.10)"></div>${cards}
+    <div style="position:absolute;left:68px;right:68px;top:2238px;display:flex;gap:26px">${trust(ICON.shield('#86198f'), 'Chính hãng 100%')}${trust(ICON.cash('#86198f'), 'Kiểm hàng rồi trả tiền')}${trust(ICON.chat('#86198f'), 'Chat kỹ thuật viên')}</div>`;
+});
+
+// 7e. Ô "Nhiều ảnh" 1:1 (800×800) — 4 nhóm để khách bấm vào. Ảnh EDTA 99, VH-CANCI MILK tách nền 02/12 (spt/).
+const hp = (s, k) => (SP[s].dang === 'goi' ? k * 0.9 : k);
+const TILES = [
+  ['bt-o-xu-ly-moi-truong', 'Xử lý môi trường', 'Đáy sạch · nước trong', ['clear-12h', 'edta-99']],
+  ['bt-o-bo-sung-thuc-an', 'Bổ sung thức ăn', 'Gan tụy · tiêu hóa · đạm', ['liver-max', 'biotic-99', 'amin-care']],
+  ['bt-o-khoang-vitamin', 'Khoáng – vitamin', 'Lột xác · cứng vỏ', ['mix-79', 'vh-canci-milk']],
+  ['bt-o-sat-trung-xu-ly-tao', 'Sát trùng – xử lý tảo', 'Ổn định màu nước', ['ben-bkc', 'ben-copper-500']],
+];
+for (const [file, name, sub, list] of TILES) add('6-banner-them', file, 600, 600, 800, (t) => {
+  const n = list.length, span = n === 2 ? 190 : 150;
+  return `${baseSq(t)}<div class="ring" style="width:420px;height:420px;left:90px;top:42px;border-width:26px;border-color:rgba(134,25,143,.08)"></div>
+    ${floor(300, 400, 470)}${list.map((s, i) => prod(s, 300 + (i - (n - 1) / 2) * span, 400 + (n === 3 && i === 1 ? 16 : 0), hp(s, n === 3 ? 210 : 236))).join('')}
+    <div style="position:absolute;left:0;right:0;bottom:42px;text-align:center"><div style="font-weight:700;font-size:42px;line-height:1.25">${name}</div>
+    <div style="font-size:21px;color:var(--acc);font-weight:600;margin-top:6px">${sub} ›</div></div>`;
+});
+
+// 7f. 2 banner nhóm còn thiếu (2:1)
+const NHOM = [
+  ['nhom-khoang-lot-xac', 'Khoáng – lột xác', 'Vỏ cứng, tôm lớn đều', ['mix-79', 'vh-canci-milk'], 'MIX 79 khoáng tạt ao · VH-CANCI MILK bổ sung canxi, kali trộn ăn'],
+  ['nhom-sat-trung-xu-ly-tao', 'Sát trùng – xử lý tảo', 'Nguồn nước sạch, màu nước ổn định', ['ben-bkc', 'ben-copper-500', 'edta-99'], 'Sát trùng nguồn nước, xử lý tảo, xử lý phèn và làm mềm nước'],
+];
+for (const [file, title, tg, row, note] of NHOM) add('6-banner-them', `bt-${file}`, 1200, 600, 2000, (t) => `${base(t)}
+  <div style="position:absolute;left:68px;top:68px;width:600px;display:flex;flex-direction:column;gap:16px">
+    <div class="kick">Danh mục</div>
+    <div class="h1" style="font-size:60px">${title}</div>
+    <div class="serif" style="font-size:40px">${tg}</div>
+    <div class="p" style="font-size:22px">${note}</div>
+  </div>
+  <div style="position:absolute;left:68px;bottom:42px"><span class="cta">Xem danh mục</span></div>
+  ${floor(965, 550, 540)}${row.length === 2
+    ? prod(row[0], 870, 540, hp(row[0], 286)) + prod(row[1], 1070, 556, hp(row[1], 300))
+    : prod(row[0], 805, 548, 226) + prod(row[1], 960, 556, 236) + prod(row[2], 1110, 552, hp(row[2], 236))}`);
+
+// 7g. Ưu đãi / Freeship / Mã giảm giá — CHỈ đăng khi shop đã tạo chương trình giảm đến 35% thật
+add('6-banner-them', 'bt-14-uu-dai-35-freeship-ma-giam', 1200, 600, 2000, (t) => {
+  const col = (h, b, s) => `<div style="flex:1;padding:16px 26px;border-radius:26px;background:#fff;border:1.5px solid var(--line);box-shadow:0 10px 26px rgba(74,4,78,.08)">
+    <div style="font-size:16px;font-weight:600;letter-spacing:.16em;color:var(--acc)">${h}</div><div style="font-weight:700;font-size:26px;line-height:1.3;margin-top:6px">${b}</div><div style="font-size:16px;line-height:1.5;color:var(--fg2)">${s}</div></div>`;
+  return `${base(t)}
+  <div style="position:absolute;left:68px;top:42px;width:700px;display:flex;flex-direction:column;gap:10px">
+    <div class="kick">Siêu ưu đãi tại shop</div>
+    <div style="display:flex;align-items:flex-end;gap:16px">
+      <div style="font-weight:700;font-size:42px;line-height:1.1;padding-bottom:26px">GIẢM<br>ĐẾN</div>
+      <div style="font-weight:700;font-size:178px;line-height:.92;letter-spacing:-.03em;background:${grad};-webkit-background-clip:text;background-clip:text;color:transparent">35%</div>
+    </div>
+    <div style="display:flex;gap:16px;margin-top:10px">${col('ƯU ĐÃI', 'Giảm đến 35%', 'Sản phẩm chọn lọc')}${col('FREESHIP', 'Miễn phí ship', 'Theo mã Freeship Shopee')}${col('MÃ GIẢM GIÁ', 'Thêm đến 50K', 'Mã shop THUYG10')}</div>
+  </div>
+  <div style="position:absolute;left:68px;bottom:42px;display:flex;align-items:center;gap:26px"><span class="cta">Mua ngay</span><span class="chip">${HSD}</span></div>
+  ${floor(1000, 548, 380)}${prod('liver-max', 930, 500, 214)}${prod('biotic-99', 1080, 500, 214)}${prod('clear-12h', 1005, 566, 230)}`;
+});
+
 // ───────── xuất ảnh ─────────
 const pick = process.argv[2] && process.argv[2] !== 'all' ? [process.argv[2]] : Object.keys(THEMES);
 const only = process.argv[3];
