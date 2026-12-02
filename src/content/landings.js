@@ -18,7 +18,7 @@ const pages = {
   'xu-ly-khi-doc-day-ao': {
     vi: {
       title: 'Xử lý khí độc NH₃, H₂S & đáy ao nuôi tôm | Thủy Sản Tím',
-      description: 'Tôm nổi đầu, đáy ao bùn đen, nước hôi? Bộ 3 SUPER YUCCA, CLEAR 12H, ROVAZYME hấp thu khí độc, phân hủy mùn bã đáy ao. Kỹ thuật viên tư vấn liều miễn phí, giao tận ao.',
+      description: 'Tôm nổi đầu, đáy ao bùn đen, nước hôi? Bộ 3 VH-YUCCA C, CLEAR 12H, ROVAZYME hấp thu khí độc, phân hủy mùn bã đáy ao. Kỹ thuật viên tư vấn liều miễn phí, giao tận ao.',
       campaign: 'Khí độc & đáy ao',
       theme: 'hoang-hon',
       hero: {
@@ -67,9 +67,9 @@ const pages = {
         kicker: 'Cách dùng theo nhãn',
         title: 'Phác đồ khi ao có khí độc',
         steps: [
-          { when: 'Khí độc cao · Cấp cứu', what: 'SUPER YUCCA 1 lít/3.000 m³ nước. Hòa nước sạch, tạt đều khắp ao lúc sáng sớm hoặc chiều mát, mở quạt nước.' },
+          { when: 'Khí độc cao · Cấp cứu', what: 'VH-YUCCA C 1 lít/3.000–4.000 m³ nước. Pha loãng với 20 lít nước rồi tạt đều khắp ao, mở quạt nước.' },
           { when: 'Xử lý đáy', what: 'CLEAR 12H: ủ 1 gói + 3 kg đường cát + 50 lít nước, sục khí 12–24 giờ. Ao bạt 15–20 lít/1.000 m³, 3 ngày/lần; ao đất 10–15 lít/1.000 m³, 5 ngày/lần.' },
-          { when: 'Định kỳ · Phòng ngừa', what: 'ROVAZYME 454 g/3.000 m³ nước, 5 ngày/lần (tảo dày dùng liên tục 2 ngày) · SUPER YUCCA 1 lít/5.000 m³, 7 ngày/lần.' },
+          { when: 'Định kỳ · Phòng ngừa', what: 'ROVAZYME 454 g/3.000 m³ nước, 5 ngày/lần (tảo dày dùng liên tục 2 ngày) · VH-YUCCA C 1 lít/4.000–6.000 m³, 7 ngày/lần.' },
         ],
         tips: [
           'Dùng vi sinh khi trời có nắng, không dùng khi trời mưa; mở quạt hoặc sục khí liên tục.',
@@ -92,7 +92,7 @@ const pages = {
   'gan-khoe-ruot-day-vo-cung': {
     vi: {
       title: 'Bổ gan, men tiêu hóa, khoáng cho tôm: gan khỏe, ruột đầy | Thủy Sản Tím',
-      description: 'Gan tụy nhạt màu, phân lỏng, tôm mềm vỏ? Bộ 3 HEPALIVER-FS, US LACTO, MIX 79 bồi bổ gan, bổ sung lợi khuẩn, khoáng tạt ao. Kỹ thuật viên tư vấn liều miễn phí, giao tận ao.',
+      description: 'Gan tụy nhạt màu, phân lỏng, tôm mềm vỏ? Bộ 3 LIVER - MAX, BIOTIC 99, MIX 79 bồi bổ gan, bổ sung lợi khuẩn, khoáng tạt ao. Kỹ thuật viên tư vấn liều miễn phí, giao tận ao.',
       campaign: 'Gan ruột & vỏ',
       theme: 'hoang-hon',
       hero: {
@@ -141,8 +141,8 @@ const pages = {
         kicker: 'Cách dùng theo nhãn',
         title: 'Lịch bổ sung hằng ngày',
         steps: [
-          { when: 'Mỗi ngày · Trộn ăn', what: 'HEPALIVER-FS 5 ml/kg thức ăn, cho ăn 2 lần/ngày · US LACTO 5 g/kg thức ăn, cho ăn 2–3 lần/ngày. Hòa nước sạch, trộn đều, để yên 15 phút rồi cho ăn.' },
-          { when: 'Khi tôm có dấu hiệu', what: 'Phân lỏng, phân trắng, đứt khúc: US LACTO 10–15 g/kg thức ăn · Gan yếu: HEPALIVER-FS 10 ml/kg thức ăn, 3–4 lần/ngày, liên tục 5 ngày.' },
+          { when: 'Mỗi ngày · Trộn ăn', what: 'LIVER - MAX 10 ml/kg thức ăn, cho ăn 3–4 lần/ngày · BIOTIC 99 3 ml/kg thức ăn, trộn 3–4 lần/ngày. Hòa nước sạch, trộn đều, để yên 15 phút rồi cho ăn.' },
+          { when: 'Khi tôm có dấu hiệu', what: 'Dấu hiệu bệnh đường ruột (phân lỏng, phân trắng, đứt khúc): BIOTIC 99 5–10 ml/kg thức ăn, 3–4 lần/ngày, liên tục 5 ngày · Gan yếu: LIVER - MAX 20 ml/kg thức ăn, 2–3 lần/ngày.' },
           { when: 'Định kỳ · Tạt ao', what: 'MIX 79 5 kg/3.000 m³ nước, 2 ngày/lần; tôm cứng vỏ chậm: 3 kg/2.000 m³, liên tục 2 ngày. Tạt vào chiều tối.' },
         ],
         tips: [
@@ -152,7 +152,7 @@ const pages = {
         ],
       },
       faq: [
-        { q: 'Dùng suốt vụ có sao không?', a: 'Theo nhãn, HEPALIVER-FS và US LACTO có liều dùng hằng ngày suốt vụ nuôi. Bà con dùng đúng liều in trên nhãn hoặc theo tư vấn của kỹ thuật viên Thủy Sản Tím.' },
+        { q: 'Dùng suốt vụ có sao không?', a: 'Theo nhãn, LIVER - MAX và BIOTIC 99 có liều dùng hằng ngày suốt vụ nuôi. Bà con dùng đúng liều in trên nhãn hoặc theo tư vấn của kỹ thuật viên Thủy Sản Tím.' },
         { q: 'Đây có phải thuốc chữa bệnh gan tụy không?', a: 'Không. Đây là sản phẩm bổ sung giúp hỗ trợ bồi bổ gan và tiêu hóa. Tôm có dấu hiệu bệnh nên được xét nghiệm (PCR, soi gan tụy) và hỏi bác sĩ thú y hoặc cán bộ kỹ thuật.' },
         { q: 'Trộn chung 2 sản phẩm vào một bữa được không?', a: 'Được trộn cùng bữa. Hòa từng sản phẩm với nước sạch theo đúng liều, trộn đều lên thức ăn, để yên 15 phút rồi cho ăn.' },
         { q: 'Khoáng tạt ao khác khoáng trộn ăn thế nào?', a: 'Khoáng tạt ao như MIX 79 bổ sung khoáng vào nước, tôm hấp thu qua mang và vỏ khi lột xác; khoáng trộn ăn đi qua đường tiêu hóa. Ao độ mặn thấp thường cần cả hai.' },

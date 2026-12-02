@@ -68,7 +68,7 @@ Ba chất này bổ trợ cho nhau, vì vậy sản phẩm phối hợp cả ba 
 Không cần đợi gan xấu mới bổ. Có thể chia làm hai chế độ:
 
 ### Bổ gan định kỳ (phòng)
-- Từ khi tôm bắt đầu ăn mạnh (khoảng tuần thứ 2–3 sau thả) đến cuối vụ, trộn liều thấp mỗi ngày 1–2 cữ.
+- Từ khi tôm bắt đầu ăn mạnh (khoảng tuần thứ 2–3 sau thả) đến cuối vụ, trộn liều định kỳ theo nhãn sản phẩm (ví dụ 10 ml/kg thức ăn, 3–4 lần/ngày với **VH-LIVER PRO** hoặc **LIVER - MAX**).
 - Tăng cường trước và sau các đợt dùng hóa chất sát trùng, diệt tảo, hoặc sau khi xử lý bệnh.
 - Tăng cường lúc giao mùa, mưa nhiều, nắng nóng kéo dài, khi tôm dễ stress.
 
@@ -78,13 +78,13 @@ Không cần đợi gan xấu mới bổ. Có thể chia làm hai chế độ:
 - Dùng liều cao hơn trong 5–7 ngày rồi quay lại liều định kỳ, đồng thời tìm và xử lý nguyên nhân gốc.
 
 ## Gợi ý sản phẩm bổ gan của Thủy Sản Tím
-**HEPALIVER-FS** là dạng nước bổ sung sorbitol, methionine, betaine vào thức ăn hằng ngày, giúp tôm bồi bổ gan, tiêu hóa tốt và hỗ trợ phục hồi, chuyển màu gan. Theo hướng dẫn trên nhãn:
+**VH-LIVER PRO** là dạng nước bổ sung sorbitol, methionine, betaine vào thức ăn hằng ngày, giúp tôm bồi bổ gan, tiêu hóa tốt và hỗ trợ phục hồi, chuyển màu gan. Theo hướng dẫn trên nhãn:
 
-- Dùng định kỳ: trộn 5 ml/kg thức ăn, cho ăn 2 lần/ngày, liên tục suốt vụ.
-- Khi cần hỗ trợ: trộn 10 ml/kg thức ăn, cho ăn 3–4 lần/ngày, liên tục 5 ngày.
+- Dùng định kỳ: trộn 10 ml/kg thức ăn, cho ăn 3–4 lần/ngày, liên tục suốt vụ.
+- Gan yếu, có dấu hiệu dịch bệnh: trộn 20 ml/kg thức ăn, cho ăn 2–3 lần/ngày; hoặc tạt 1 lít/1.000 m³ nước, tạt liên tục 2 ngày (tạt định kỳ 1 lít/1.500 m³, 5 ngày/lần).
 - Hòa với nước sạch một lượng vừa đủ, trộn đều lên thức ăn, để yên 15 phút rồi cho tôm ăn.
 
-**LIVER - MAX** cũng bổ sung sorbitol, methionine, betaine nhưng có thể vừa trộn ăn vừa tạt trực tiếp xuống ao, tiện khi tôm giảm ăn mà bà con vẫn muốn hỗ trợ gan. Theo nhãn:
+**LIVER - MAX** có cùng thành phần (sorbitol, methionine, betaine) và cùng liều với VH-LIVER PRO; cả hai đều có thể vừa trộn ăn vừa tạt trực tiếp xuống ao, tiện khi tôm giảm ăn mà bà con vẫn muốn hỗ trợ gan. Theo nhãn:
 
 | Cách dùng | Định kỳ | Gan yếu, có dấu hiệu dịch bệnh |
 |---|---|---|
@@ -149,7 +149,7 @@ Có khoảng 20 loại axit amin, trong đó khoảng 10 loại tôm **không t�
 ## Vai trò của một số axit amin quan trọng
 | Axit amin | Vai trò chính đối với tôm |
 |---|---|
-| Lysine | Tổng hợp cơ thịt, thường là axit amin "thiếu trước tiên" khi thức ăn dùng nhiều đạm thực vật |
+| Lysine | Tổng hợp cơ thịt; cùng với methionine thường là axit amin "thiếu trước tiên" khi thức ăn dùng nhiều đạm thực vật |
 | Methionine | Tổng hợp đạm, hỗ trợ chuyển hóa chất béo ở gan |
 | Arginine | Tham gia chuyển hóa năng lượng, liên quan đến quá trình lột xác |
 | Threonine | Cấu tạo chất nhầy bảo vệ niêm mạc ruột |
@@ -264,9 +264,9 @@ Phần lớn men trộn ăn cho tôm ở Việt Nam dùng nhóm *Bacillus* vì d
 
 Thủy Sản Tím có cả hai dạng:
 
-**US LACTO** (dạng bột) bổ sung lợi khuẩn *Bacillus* (licheniformis, megaterium, subtilis) vào thức ăn, giúp tôm tiêu hóa và hấp thụ thức ăn tốt, cải thiện đường ruột, hỗ trợ giảm FCR. Theo nhãn:
-- Dùng hằng ngày: trộn 5 g/kg thức ăn, cho ăn 2–3 lần/ngày, suốt vụ nuôi.
-- Khi có dấu hiệu phân trắng, phân lỏng, phân đứt khúc: trộn 10–15 g/kg thức ăn, 2–3 lần/ngày.
+**NB BIOBEST** (dạng bột) bổ sung 4 chủng lợi khuẩn *Bacillus* (subtilis, licheniformis, megaterium, mesentericus) vào thức ăn, hỗ trợ tiêu hóa và hấp thu thức ăn, hỗ trợ ngăn ngừa bệnh đường ruột, phân trắng, trống đường ruột. Theo nhãn:
+- Dùng hằng ngày: trộn 10 g/kg thức ăn, cho ăn 2–3 lần/ngày, suốt vụ nuôi.
+- Khi có dấu hiệu phân trắng, phân lỏng, phân đứt khúc: trộn 15 g/kg thức ăn, 2–3 lần/ngày.
 - Hòa tan với nước sạch, trộn đều lên thức ăn, để yên 15 phút rồi cho tôm ăn.
 
 **BIOTIC 99** (dạng nước) bổ sung lợi khuẩn *Bacillus* vào thức ăn với cùng mục đích. Theo nhãn:
@@ -278,7 +278,7 @@ Bà con chọn một trong hai tùy thói quen, không cần dùng chồng.
 
 ## Cách trộn men tiêu hóa vào thức ăn từng bước
 1. **Cân thức ăn cho đúng cữ**. Chỉ trộn lượng cho 1 cữ hoặc tối đa cho các cữ trong buổi.
-2. **Tính liều men theo kg thức ăn**, không theo diện tích ao. Ví dụ cữ 20 kg thức ăn, men bột dùng 5 g/kg thì cần 100 g.
+2. **Tính liều men theo kg thức ăn**, không theo diện tích ao. Ví dụ cữ 20 kg thức ăn, men bột dùng 10 g/kg thì cần 200 g.
 3. **Hòa men với nước sạch** (nước giếng, nước máy để lắng, không dùng nước có chlorine dư). Lượng nước vừa đủ thấm đều thức ăn, thường khoảng 30–50 ml/kg thức ăn.
 4. **Rưới hoặc phun đều** lên thức ăn trải mỏng trên bạt sạch, đảo nhẹ.
 5. **Để yên 15 phút** ở chỗ mát để men thấm vào viên.
@@ -328,7 +328,7 @@ Phần lớn men trộn ăn chỉ cần hòa nước, trộn đều và để y�
 Không nên. Kháng sinh và các chất sát khuẩn làm chết lợi khuẩn. Nếu đang dùng thuốc theo chỉ định của cán bộ thú y, hãy trộn men ở cữ khác và tiếp tục dùng men sau khi kết thúc đợt thuốc.
 
 ### Nên trộn men vào mấy cữ mỗi ngày?
-Tùy sản phẩm. Ví dụ US LACTO hướng dẫn cho ăn 2–3 lần/ngày, BIOTIC 99 hướng dẫn 3–4 lần/ngày. Bà con làm theo nhãn của sản phẩm đang dùng.
+Tùy sản phẩm. Ví dụ **NB BIOBEST** hướng dẫn cho ăn 2–3 lần/ngày, BIOTIC 99 hướng dẫn 3–4 lần/ngày. Bà con làm theo nhãn của sản phẩm đang dùng.
 
 ### Men dạng bột bị vón cục còn dùng được không?
 Men vón cục thường là do bị ẩm, chất lượng có thể đã giảm. Nếu có mùi lạ hoặc đổi màu thì không nên dùng.
@@ -457,8 +457,8 @@ Nên tạt vào chiều tối vì tôm thường lột xác về đêm, lúc đ�
 ### Tôm cong thân có phải luôn do thiếu khoáng?
 Không. Cong thân, đục cơ còn có thể do nhiệt độ cao, oxy thấp, sốc môi trường hay bệnh. Cần kiểm tra các chỉ tiêu nước trước rồi mới tăng khoáng.
 
-### Liều PREMIX ORA là bao nhiêu?
-Bà con dùng theo hướng dẫn in trên nhãn sản phẩm hoặc liên hệ kỹ thuật viên Thủy Sản Tím để được tư vấn theo giai đoạn nuôi.`),
+### Liều VH-CANCI MILK là bao nhiêu?
+Theo nhãn, trộn 3–5 ml/kg thức ăn, cho ăn 3 lần/ngày suốt vụ nuôi; khi tôm mềm vỏ, khó lột, chậm cứng vỏ, cong thân đục cơ thì trộn liều gấp đôi. Cần tư vấn thêm, bà con liên hệ kỹ thuật viên Thủy Sản Tím.`),
   },
 
   /* ------------------------------------------------------------------ */
@@ -528,7 +528,7 @@ Nếu nhiều con cùng có ruột rỗng, gan nhạt, phân trắng, tôm giả
 ### Bổ sung lợi khuẩn đường ruột
 Trộn men tiêu hóa hằng ngày giúp duy trì hệ vi sinh có lợi, cạnh tranh với vi khuẩn có hại.
 
-**US LACTO** bổ sung lợi khuẩn *Bacillus*, giúp cải thiện đường ruột, cải thiện hiện tượng phân lỏng, phân trắng, phân nát, đứt khúc. Theo nhãn: dùng hằng ngày 5 g/kg thức ăn, 2–3 lần/ngày suốt vụ; khi có dấu hiệu phân trắng, phân lỏng, đứt khúc, trộn 10–15 g/kg thức ăn, 2–3 lần/ngày.
+**NB BIOBEST** bổ sung 4 chủng lợi khuẩn *Bacillus*, hỗ trợ tiêu hóa và hấp thu thức ăn, hỗ trợ ngăn ngừa bệnh đường ruột, phân trắng, trống đường ruột. Theo nhãn: dùng hằng ngày 10 g/kg thức ăn, 2–3 lần/ngày suốt vụ; khi có dấu hiệu phân trắng, phân lỏng, phân đứt khúc, trộn 15 g/kg thức ăn, 2–3 lần/ngày.
 
 **BIOTIC 99** dạng nước, theo nhãn: dùng hằng ngày 3 ml/kg thức ăn, 3–4 lần/ngày; khi có dấu hiệu bệnh đường ruột, 5–10 ml/kg thức ăn, 3–4 lần/ngày, liên tục 5 ngày. Không dùng chung với axit hữu cơ và kháng sinh.
 
@@ -595,7 +595,7 @@ Các nguyên nhân này có biểu hiện bên ngoài khá giống nhau nên **k
 AHPND do một số chủng vi khuẩn *Vibrio*, phổ biến nhất là *Vibrio parahaemolyticus*, mang một plasmid chứa gen sinh độc tố (thường gọi là độc tố PirA/PirB). Độc tố này phá hủy tế bào gan tụy. Không phải mọi *Vibrio parahaemolyticus* đều gây bệnh, chỉ những chủng mang gen độc tố.
 
 ### Thời điểm hay xảy ra
-Bệnh thường xuất hiện sớm, trong khoảng 10–45 ngày đầu sau thả giống, nhưng cũng có thể gặp ở giai đoạn muộn hơn.
+Bệnh thường xuất hiện sớm, trong khoảng 35 ngày đầu sau thả giống (WOAH), nhưng cũng có thể gặp ở giai đoạn muộn hơn.
 
 ### Dấu hiệu thường gặp
 - Tôm giảm ăn hoặc bỏ ăn đột ngột.
@@ -659,7 +659,7 @@ Duy trì gan tụy khỏe giúp tôm có "nền" tốt hơn khi gặp bất lợ
 
 **LIVER - MAX** giúp bồi bổ gan, hỗ trợ giải độc gan và phục hồi, chuyển màu gan; có thể trộn ăn hoặc tạt xuống ao. Theo nhãn: tạt định kỳ 1 lít/1.500 m³ nước, 5 ngày/lần, hoặc trộn 10 ml/kg thức ăn; trường hợp gan yếu, có dấu hiệu dịch bệnh, tạt 1 lít/1.000 m³ nước liên tục 2 ngày hoặc trộn 20 ml/kg thức ăn, 2–3 lần/ngày.
 
-**HEPALIVER-FS** dạng trộn ăn, theo nhãn dùng 5 ml/kg thức ăn, 2 lần/ngày suốt vụ; khi cần hỗ trợ, 10 ml/kg thức ăn, 3–4 lần/ngày, liên tục 5 ngày.
+**VH-LIVER PRO** có cùng thành phần và liều với LIVER - MAX: trộn 10 ml/kg thức ăn, 3–4 lần/ngày suốt vụ; gan yếu, có dấu hiệu dịch bệnh trộn 20 ml/kg thức ăn, 2–3 lần/ngày, hoặc tạt 1 lít/1.000 m³ nước liên tục 2 ngày.
 
 Cần nhấn mạnh: đây là **thức ăn bổ sung giúp hỗ trợ gan**, không phải thuốc điều trị AHPND hay bất kỳ bệnh nào. Khi tôm đã bệnh, việc xử lý phải dựa trên kết quả xét nghiệm và hướng dẫn của cán bộ thú y.
 
@@ -752,12 +752,12 @@ NH₃, NO₂ ở mức cao kéo dài dù chưa làm tôm chết vẫn gây stres
 ## Nguyên nhân 7: Thiếu khoáng, lột xác không đều
 Tôm chỉ tăng kích thước sau mỗi lần lột xác. Thiếu khoáng làm tôm lột khó, lột không đúng chu kỳ, vỏ lâu cứng, dẫn đến lớn chậm và lớn không đều. Ao độ mặn thấp đặc biệt dễ thiếu kali, magie.
 
-**Khắc phục:** bổ sung khoáng cả qua nước và qua thức ăn. **PREMIX ORA** là khoáng trộn thức ăn bổ sung kali, magie, hỗ trợ lột xác, tạo vỏ, giúp tôm lột xác đúng chu kỳ; dùng theo hướng dẫn trên nhãn. Phân biệt khoáng tạt và khoáng trộn trong bài [khoáng trộn thức ăn và khoáng tạt ao khác nhau thế nào](/vi/blog/khoang-tron-thuc-an-va-khoang-tat-ao-khac-nhau-the-nao).
+**Khắc phục:** bổ sung khoáng cả qua nước và qua thức ăn. **VH-CANCI MILK** là khoáng trộn thức ăn bổ sung canxi, kali, hỗ trợ quá trình lột xác và tạo vỏ; theo nhãn trộn 3–5 ml/kg thức ăn, 3 lần/ngày, trộn gấp đôi khi tôm mềm vỏ, chậm cứng vỏ, cong thân đục cơ. Phân biệt khoáng tạt và khoáng trộn trong bài [khoáng trộn thức ăn và khoáng tạt ao khác nhau thế nào](/vi/blog/khoang-tron-thuc-an-va-khoang-tat-ao-khac-nhau-the-nao).
 
 ## Nguyên nhân 8: Gan tụy và đường ruột yếu
 Gan tụy tiết men tiêu hóa, đường ruột hấp thu dinh dưỡng. Khi một trong hai bị tổn thương (do vi khuẩn, độc tố, thức ăn kém), tôm ăn vào bao nhiêu cũng không chuyển hóa được thành thịt. Biểu hiện: gan nhạt, teo; ruột lỏng, đứt khúc; FCR tăng.
 
-**Khắc phục:** kiểm tra gan, ruột 2 lần/tuần; bổ sung men tiêu hóa hằng ngày như **US LACTO** (theo nhãn 5 g/kg thức ăn, 2–3 lần/ngày); hỗ trợ gan bằng các chế phẩm bổ sung sorbitol, methionine, betaine. Xem [bổ gan cho tôm: khi nào cần](/vi/blog/bo-gan-cho-tom-khi-nao-can-dau-hieu-gan-tuy-yeu) và [tôm bị đường ruột: nguyên nhân, cách phòng](/vi/blog/tom-bi-duong-ruot-ruot-long-dut-khuc-nguyen-nhan-cach-phong).
+**Khắc phục:** kiểm tra gan, ruột 2 lần/tuần; bổ sung men tiêu hóa hằng ngày như **NB BIOBEST** (theo nhãn 10 g/kg thức ăn, 2–3 lần/ngày); hỗ trợ gan bằng các chế phẩm bổ sung sorbitol, methionine, betaine. Xem [bổ gan cho tôm: khi nào cần](/vi/blog/bo-gan-cho-tom-khi-nao-can-dau-hieu-gan-tuy-yeu) và [tôm bị đường ruột: nguyên nhân, cách phòng](/vi/blog/tom-bi-duong-ruot-ruot-long-dut-khuc-nguyen-nhan-cach-phong).
 
 ## Bảng rà soát nhanh nguyên nhân tôm chậm lớn
 | Dấu hiệu bà con thấy | Nguyên nhân nên nghĩ đến trước | Việc cần làm |
@@ -865,7 +865,7 @@ Vitamin C tham gia vào quá trình chống stress, hỗ trợ miễn dịch và
 Các chất này được dùng rộng rãi để hỗ trợ hệ miễn dịch không đặc hiệu của tôm. Nên bổ sung từ trước giai đoạn giao mùa vài ngày để có tác dụng.
 
 ### Hỗ trợ gan tụy
-Giao mùa là lúc gan phải làm việc nhiều nhất để xử lý độc chất từ môi trường. **HEPALIVER-FS** bổ sung sorbitol, methionine, betaine, giúp bồi bổ gan, hỗ trợ giải độc gan. Theo nhãn: dùng định kỳ 5 ml/kg thức ăn, 2 lần/ngày; khi cần hỗ trợ, 10 ml/kg thức ăn, 3–4 lần/ngày, liên tục 5 ngày.
+Giao mùa là lúc gan phải làm việc nhiều nhất để xử lý độc chất từ môi trường. **LIVER - MAX** bổ sung sorbitol, methionine, betaine, giúp bồi bổ gan, hỗ trợ giải độc gan. Theo nhãn: trộn 10 ml/kg thức ăn, 3–4 lần/ngày suốt vụ; khi gan yếu, có dấu hiệu dịch bệnh, trộn 20 ml/kg thức ăn, 2–3 lần/ngày. Có thể tạt ao định kỳ 1 lít/1.500 m³ nước, 5 ngày/lần.
 
 ### Đạm và axit amin dễ hấp thu
 Giúp tôm có đủ dinh dưỡng dù ăn ít, đồng thời có mùi hấp dẫn kích thích tôm bắt mồi. **AMIN CARE** bổ sung đạm cá và axit amin thiết yếu, hỗ trợ tăng đề kháng, tăng hấp thụ dinh dưỡng, hạn chế bắt mồi kém; dùng theo hướng dẫn trên nhãn.
@@ -934,9 +934,9 @@ Ví dụ ao cho ăn 60 kg/ngày, chia 4 cữ, mỗi cữ 15 kg:
 
 | Sản phẩm | Liều theo nhãn (dùng hằng ngày) | Lượng cho cữ 15 kg |
 |---|---|---|
-| **US LACTO** (bột) | 5 g/kg thức ăn | 75 g |
+| **NB BIOBEST** (bột) | 10 g/kg thức ăn | 150 g |
 | **BIOTIC 99** (nước) | 3 ml/kg thức ăn | 45 ml |
-| **HEPALIVER-FS** (nước) | 5 ml/kg thức ăn | 75 ml |
+| **LIVER - MAX** (nước) | 10 ml/kg thức ăn | 150 ml |
 
 Khi tăng giảm lượng thức ăn theo nhá, nhớ tính lại liều chế phẩm cho cữ đó. Đây chỉ là ví dụ minh họa cách tính, bà con chọn sản phẩm và liều theo tình trạng ao và hướng dẫn nhãn.
 
@@ -953,7 +953,7 @@ Dùng nước sạch, nguội, không có chlorine dư. Không dùng nước ấ
 2. **Hòa chế phẩm** với lượng nước đã tính. Chế phẩm dạng bột cần khuấy kỹ cho tan hết.
 3. **Rưới hoặc phun đều** dung dịch lên thức ăn. Bình phun giúp trộn đều hơn rưới tay.
 4. **Đảo nhẹ tay** từ dưới lên, tránh làm vỡ viên.
-5. **Để yên 15–30 phút** ở nơi thoáng, có bóng mát cho dung dịch thấm vào viên. Nhãn US LACTO, BIOTIC 99, HEPALIVER-FS đều hướng dẫn để yên 15 phút trước khi cho ăn.
+5. **Để yên 15–30 phút** ở nơi thoáng, có bóng mát cho dung dịch thấm vào viên. Nhãn NB BIOBEST, BIOTIC 99, LIVER - MAX đều hướng dẫn để yên 15 phút trước khi cho ăn.
 6. **Áo bao** (xem phần dưới).
 7. **Để ráo thêm một lúc** rồi cho tôm ăn.
 
@@ -1022,7 +1022,7 @@ Một mẹo nhỏ: dán bảng liều của các sản phẩm đang dùng (tính
 ## Câu hỏi thường gặp
 
 ### Trộn chế phẩm xong bao lâu thì cho tôm ăn?
-Thường để yên khoảng 15–30 phút ở chỗ mát cho chế phẩm thấm vào viên, áo bao, để ráo rồi cho ăn. Các sản phẩm như US LACTO, BIOTIC 99, HEPALIVER-FS hướng dẫn để yên 15 phút.
+Thường để yên khoảng 15–30 phút ở chỗ mát cho chế phẩm thấm vào viên, áo bao, để ráo rồi cho ăn. Các sản phẩm như NB BIOBEST, BIOTIC 99, LIVER - MAX hướng dẫn để yên 15 phút.
 
 ### Có cần phơi khô thức ăn sau khi trộn không?
 Không cần phơi nắng. Chỉ cần để ráo ở nơi thoáng, có bóng mát. Phơi nắng làm giảm hiệu quả vi sinh và vitamin.
@@ -1116,7 +1116,7 @@ Mỗi lần kéo nhá là một lần "khám" tôm miễn phí. Bà con nên t�
 - **Kích cỡ**: tôm vào nhá có đều cỡ không.
 - **Phân**: phân dài, chìm; phân trắng, phân lỏng là dấu hiệu cần xử lý đường ruột.
 
-Khi thấy phân lỏng, đứt khúc, bà con có thể tăng cường men tiêu hóa như **US LACTO** theo nhãn (10–15 g/kg thức ăn, 2–3 lần/ngày khi có dấu hiệu phân trắng, phân lỏng, phân đứt khúc), đồng thời giảm ăn và kiểm tra môi trường. Nếu tôm bỏ ăn kèm chết rải rác, gan teo, nên lấy mẫu xét nghiệm.
+Khi thấy phân lỏng, đứt khúc, bà con có thể tăng cường men tiêu hóa như **NB BIOBEST** theo nhãn (15 g/kg thức ăn, 2–3 lần/ngày khi có dấu hiệu phân trắng, phân lỏng, phân đứt khúc), đồng thời giảm ăn và kiểm tra môi trường. Nếu tôm bỏ ăn kèm chết rải rác, gan teo, nên lấy mẫu xét nghiệm.
 
 ## Những trường hợp không nên tăng ăn dù nhá hết
 - **Tôm đang lột xác đồng loạt**: tôm giảm ăn tự nhiên, sau lột lại ăn mạnh; nên giữ ổn định hoặc giảm nhẹ trong 1–2 ngày lột.

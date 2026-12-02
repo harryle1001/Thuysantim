@@ -254,6 +254,88 @@ async function syncGscV1() {
   console.log('[db] Đã gắn mã xác minh Google Search Console.');
 }
 
+/**
+ * One-time knowledge audit (settings key `post_fixes_v4`, 02/12/2026): line-level corrections from
+ * src/db/post-fixes-v4.json (`db`) on stored posts — discontinued products replaced by the 19 products on sale
+ * with label doses, technical errors, outdated names, unlawful cure claims. A line already edited in /admin
+ * no longer matches and is left alone.
+ */
+async function syncPostFixesV4() {
+  if (await one("SELECT `value` FROM settings WHERE `key` = 'post_fixes_v4'")) return;
+  const { db } = require('./post-fixes-v4.json');
+  let fixed = 0;
+  for (const [slug, pairs] of Object.entries(db)) {
+    const row = await one('SELECT title, excerpt, body FROM posts WHERE slug = ?', [slug]);
+    if (!row) continue;
+    const out = {};
+    for (const f of ['title', 'excerpt', 'body']) {
+      let o; try { o = JSON.parse(row[f]); } catch (e) { o = { vi: String(row[f] || '') }; }
+      if (!o || typeof o !== 'object') o = { vi: String(o || '') };
+      for (const [field, from, to] of pairs) {
+        const cur = String(o.vi || '');
+        if (field !== f || (to.includes(from) && cur.includes(to))) continue; // already up to date (pair only appends text)
+        o.vi = cur.split(from).join(to);
+      }
+      out[f] = J(o);
+    }
+    if (out.title === row.title && out.excerpt === row.excerpt && out.body === row.body) continue;
+    await query('UPDATE posts SET title = ?, excerpt = ?, body = ? WHERE slug = ?', [out.title, out.excerpt, out.body, slug]);
+    fixed += 1;
+  }
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('post_fixes_v4', ?)", [J(new Date().toISOString())]);
+  console.log(`[db] Kiểm định kiến thức: sửa ${fixed} bài viết.`);
+}
+
+/**
+ * One-time disease-guide update (settings key `diseases_v2`, src/db/diseases-v2.js): corrected fields for the
+ * original 8 diseases (a field edited in /admin is kept), "related products" pointed at the products on sale,
+ * and new diseases (tôm: YHV, IMNV; cá: liên cầu khuẩn, TiLV, trùng bánh xe). Runs after syncCatalog.
+ */
+async function syncDiseasesV2() {
+  if (await one("SELECT `value` FROM settings WHERE `key` = 'diseases_v2'")) return;
+  const { FIXES, ADDED } = require('./diseases-v2');
+  const prods = await query('SELECT id, slug FROM products WHERE is_active = 1');
+  const pid = Object.fromEntries(prods.map((p) => [p.slug, p.id]));
+  const ids = (slugs) => slugs.map((s) => pid[s]).filter(Boolean).join(',');
+  const original = Object.fromEntries(data.diseases.map((d) => [d.slug, d]));
+  const FIELDS = ['name', 'pathogen', 'symptoms', 'causes', 'prevention', 'treatment'];
+  let fixed = 0;
+  for (const [slug, fx] of Object.entries(FIXES)) {
+    const row = await one(`SELECT ${FIELDS.join(', ')} FROM diseases WHERE slug = ?`, [slug]);
+    if (!row) continue;
+    const sets = ['product_ids = ?'];
+    const vals = [ids(fx.products)];
+    for (const f of FIELDS) {
+      if (!fx[f]) continue;
+      let cur; try { cur = JSON.parse(row[f]); } catch (e) { cur = null; }
+      const orig = original[slug] && original[slug][f];
+      if (cur && orig && cur.vi !== orig.vi) continue; // edited in the admin
+      sets.push(`${f} = ?`);
+      vals.push(J(fx[f]));
+    }
+    await query(`UPDATE diseases SET ${sets.join(', ')} WHERE slug = ?`, [...vals, slug]);
+    fixed += 1;
+  }
+  const max = await one('SELECT COALESCE(MAX(sort_order), 0) AS m FROM diseases');
+  let added = 0;
+  for (const [i, d] of ADDED.entries()) {
+    const r = await query(
+      `INSERT IGNORE INTO diseases (slug, species, severity, name, pathogen, symptoms, causes, prevention, treatment, product_ids, sort_order)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      [d.slug, d.species, d.severity, J(d.name), J(d.pathogen), J(d.symptoms), J(d.causes), J(d.prevention), J(d.treatment), ids(d.products), max.m + 1 + i]
+    );
+    added += r.affectedRows || 0;
+  }
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('diseases_v2', ?)", [J(new Date().toISOString())]);
+  console.log(`[db] Tra cứu bệnh: sửa ${fixed} bệnh, thêm ${added} bệnh mới.`);
+}
+
+/** Knowledge syncs that need the real catalogue in place: called after syncCatalog (server.js, cli.js). */
+async function syncKnowledge() {
+  await syncPostFixesV4();
+  await syncDiseasesV2();
+}
+
 async function seed({ force = false } = {}) {
   await seedSettings();
   const existingPosts = await one('SELECT COUNT(*) AS n FROM posts');
@@ -319,4 +401,4 @@ async function seed({ force = false } = {}) {
   return true;
 }
 
-module.exports = { seed };
+module.exports = { seed, syncKnowledge };

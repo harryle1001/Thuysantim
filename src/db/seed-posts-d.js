@@ -25,7 +25,7 @@ Bà con không cần đo hết mọi thứ mỗi ngày. Nhóm chỉ tiêu cơ b�
 
 - **pH:** cho biết nước thiên về axit hay kiềm. Dao động pH trong ngày phản ánh mức tảo quang hợp.
 - **Độ kiềm (alkalinity):** khả năng "đệm" của nước, giúp pH không lên xuống đột ngột. Xem thêm bài [cách tăng kiềm ổn định pH ao nuôi tôm](/vi/blog/cach-tang-kiem-on-dinh-ph-ao-nuoi-tom).
-- **Amoniac (NH3/NH4):** khí độc sinh ra từ phân tôm, thức ăn thừa, xác tảo.
+- **Amoniac (TAN, gồm NH3 và NH4⁺):** dạng NH3 tự do là khí độc; amoniac sinh ra từ phân tôm, thức ăn thừa, xác tảo.
 - **Nitrit (NO2):** chất trung gian khi vi khuẩn chuyển hóa amoniac, độc với tôm.
 - **Độ mặn, nhiệt độ:** hai thông số nền, ảnh hưởng đến độ độc của khí và nhu cầu oxy.
 
@@ -69,9 +69,9 @@ Các khoảng dưới đây chỉ mang tính **tham khảo**, tùy độ mặn, 
 | Chỉ tiêu | Khoảng tham khảo thường dùng | Lưu ý |
 |---|---|---|
 | pH | Khoảng 7,5–8,5 | Chênh lệch sáng – chiều thường nên không quá khoảng 0,5 |
-| Độ kiềm | Thường khoảng 100–150 mg/L (CaCO3) | Kiềm thấp thì pH dễ dao động mạnh |
+| Độ kiềm | Tôm thẻ nước lợ thường giữ 120–180 mg/L (CaCO3); tối thiểu khoảng 100 mg/L | Kiềm thấp thì pH dễ dao động mạnh |
 | NH3 (khí độc) | Càng thấp càng tốt, thường khuyến cáo dưới khoảng 0,1 mg/L | Tăng độc khi pH, nhiệt độ cao |
-| NO2 | Thường khuyến cáo dưới khoảng 1 mg/L, tôm nhỏ nhạy cảm hơn | Nhiều ao muốn giữ thấp hơn nữa |
+| NO2 | Thường khuyến cáo dưới khoảng 1 mg/L, tôm nhỏ và ao độ mặn thấp nhạy cảm hơn | Nhiều ao muốn giữ thấp hơn nữa |
 | Nhiệt độ | Thường khoảng 28–32 °C | Ngoài khoảng này tôm dễ giảm ăn |
 | Oxy hòa tan | Thường trên khoảng 4–5 mg/L | Đo kỹ lúc gần sáng |
 
@@ -92,7 +92,7 @@ Một cuốn sổ nhỏ hoặc ghi chú điện thoại là đủ. Mỗi lần �
 Bà con nên tìm nguyên nhân trước khi dùng sản phẩm. Một số hướng xử lý cơ bản:
 
 - **pH dao động lớn, kiềm thấp:** xem lại nguồn kiềm và mật độ tảo. Có thể bổ sung khoáng theo hướng dẫn, ví dụ **MIX 79** có hướng dẫn dùng khi cần tăng độ kiềm (5 kg/1.500 m³ nước, dùng liên tục 2 ngày, nên dùng vào lúc chiều tối). Xem thêm [cách tăng kiềm ổn định pH](/vi/blog/cach-tang-kiem-on-dinh-ph-ao-nuoi-tom).
-- **NH3 cao:** giảm lượng ăn, kiểm tra đáy, xi phông chất thải, tăng sục khí. **SUPER YUCCA** theo công dụng trên nhãn là sản phẩm hấp thụ khí độc NH3; hướng dẫn dùng định kỳ là 1 lít/5.000 m³ nước (7 ngày/lần), khi khí độc cao dùng 1 lít/3.000 m³ nước; hòa nước tạt đều lúc sáng sớm hoặc chiều mát, mở quạt. Đọc thêm [yucca trong nuôi tôm](/vi/blog/yucca-trong-nuoi-tom-tac-dung-cach-dung).
+- **NH3 cao:** giảm lượng ăn, kiểm tra đáy, xi phông chất thải, tăng sục khí. **VH-YUCCA C** theo công dụng trên nhãn là sản phẩm hấp thu khí độc NH3; hướng dẫn dùng định kỳ là 1 lít/4.000 - 6.000 m³ nước (7 ngày/lần), khi khí độc cao dùng 1 lít/3.000 - 4.000 m³ nước; pha loãng với 20 lít nước rồi tạt đều khắp ao. Đọc thêm [yucca trong nuôi tôm](/vi/blog/yucca-trong-nuoi-tom-tac-dung-cach-dung).
 - **NO2 cao:** hạn chế cho ăn, giữ oxy tốt, ổn định hệ vi sinh và xem bài [dùng men vi sinh đúng cách](/vi/blog/dung-men-vi-sinh-dung-cach). Cân nhắc hỏi kỹ thuật viên trước khi thay nước lớn.
 - **Mùi trứng thối ở đáy, tôm nổi đầu:** xem bài [khí độc H2S đáy ao](/vi/blog/khi-doc-h2s-day-ao-nuoi-tom-nhan-biet-xu-ly).
 
@@ -179,9 +179,9 @@ Thức ăn ẩm mốc, có mùi lạ, để lâu trong kho nóng ẩm khiến t�
 Khi tôm ăn giảm kèm phân trắng, phân đứt khúc, ruột lỏng hoặc gan nhạt, cần nghĩ đến vấn đề tiêu hóa và gan. Đọc thêm [tôm bị đường ruột, ruột lỏng đứt khúc](/vi/blog/tom-bi-duong-ruot-ruot-long-dut-khuc-nguyen-nhan-cach-phong) và [bệnh gan tụy trên tôm thẻ](/vi/blog/benh-gan-tuy-tren-tom-the-dau-hieu-nguyen-nhan-phong-ngua). Các dấu hiệu trên chỉ mang tính gợi ý, **không thể khẳng định bệnh bằng mắt**. Muốn biết chắc cần xét nghiệm (PCR hoặc soi mẫu tại phòng xét nghiệm) và trao đổi với kỹ thuật viên hoặc bác sĩ thú y thủy sản.
 
 ## Hỗ trợ khi tôm giảm ăn do đường ruột và gan
-Khi xác định vấn đề nằm ở tiêu hóa, bà con có thể cân nhắc bổ sung sản phẩm hỗ trợ trộn thức ăn. Theo thông tin trên nhãn, **US LACTO** là lợi khuẩn trộn thức ăn, giúp hỗ trợ tiêu hóa, cải thiện hiện tượng phân lỏng, phân trắng, phân đứt khúc. Liều trong hướng dẫn: 5 g/kg thức ăn hằng ngày; khi có dấu hiệu phân lỏng, phân trắng, phân đứt khúc dùng 10–15 g/kg thức ăn, cho ăn 2–3 lần/ngày; hòa nước sạch trộn đều, để yên 15 phút rồi cho ăn.
+Khi xác định vấn đề nằm ở tiêu hóa, bà con có thể cân nhắc bổ sung sản phẩm hỗ trợ trộn thức ăn. Theo thông tin trên nhãn, **NB BIOBEST** là lợi khuẩn trộn thức ăn, hỗ trợ tiêu hóa và hấp thu thức ăn, hỗ trợ ngăn ngừa bệnh đường ruột, phân trắng. Liều trong hướng dẫn: 10 g/kg thức ăn hằng ngày; khi có dấu hiệu phân lỏng, phân trắng, phân đứt khúc dùng 15 g/kg thức ăn, cho ăn 2–3 lần/ngày; hòa nước sạch trộn đều, để yên 15 phút rồi cho ăn.
 
-Với gan, **HEPALIVER-FS** theo nhãn hỗ trợ bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh. Liều hướng dẫn trộn thức ăn: 5 ml/kg thức ăn, cho ăn 2 lần/ngày; khi hỗ trợ lúc có vấn đề là 10 ml/kg, 3–4 lần/ngày, liên tục 5 ngày. Cách trộn chi tiết xem [cách trộn thuốc chế phẩm vào thức ăn cho tôm](/vi/blog/cach-tron-thuoc-che-pham-vao-thuc-an-cho-tom).
+Với gan, **LIVER - MAX** theo nhãn hỗ trợ bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh. Liều hướng dẫn trộn thức ăn: 10 ml/kg thức ăn, cho ăn 3–4 lần/ngày; khi gan yếu, có dấu hiệu dịch bệnh là 20 ml/kg, 2–3 lần/ngày. Cách trộn chi tiết xem [cách trộn thuốc chế phẩm vào thức ăn cho tôm](/vi/blog/cach-tron-thuoc-che-pham-vao-thuc-an-cho-tom).
 
 Đây là các sản phẩm hỗ trợ, không thay thế việc tìm đúng nguyên nhân. Bà con không nên tự ý dùng kháng sinh khi chưa có chỉ định của kỹ thuật viên hoặc bác sĩ thú y, và cần tuân thủ quy định về thuốc cấm.
 
@@ -279,7 +279,7 @@ Các dấu hiệu ngoài ao chỉ giúp khoanh vùng. Để xác nhận tác nh�
 Theo nhãn, **CLEAR 12H** là vi sinh giúp phân hủy mùn bã hữu cơ, thức ăn thừa, xác tảo, phân tôm ở đáy ao, giảm khí độc NH3, H2S và hỗ trợ làm sạch nhớt bạt, nhớt nước. Cách dùng theo hướng dẫn: 1 gói trộn 3 kg đường cát và 50 lít nước, sục khí 12–24 giờ rồi dùng; ao bạt dùng 15–20 lít/1.000 m³ nước, định kỳ 3 ngày một lần; ao đất 10–15 lít/1.000 m³, định kỳ 5 ngày một lần; dùng khi có nắng, không dùng khi trời mưa, chạy quạt liên tục. Xem thêm [cách ủ vi sinh với đường mật rỉ](/vi/blog/cach-u-vi-sinh-voi-duong-mat-ri-truoc-khi-tat-ao).
 
 ### Sát trùng nguồn nước khi cần
-Có thể cân nhắc sản phẩm sát trùng nước khi môi trường có nhiều vi khuẩn, nấm, nguyên sinh động vật gây hại. **VH-GLUBENCO PRO** theo nhãn dùng sát trùng nguồn nước, hỗ trợ sát khuẩn gây phát sáng, đen mang, vàng mang, cụt râu. Liều trong quá trình nuôi theo hướng dẫn là 1 lít/1.000 m³ nước, hòa nước gấp 100 lần rồi phun hoặc tạt đều khắp ao, lắc đều trước khi dùng, ngưng dùng trước thu hoạch 15 ngày. **BEN BKC** cũng có công dụng sát trùng nguồn nước và hỗ trợ sát khuẩn gây đen mang, vàng mang; bà con dùng theo hướng dẫn trên nhãn. Tìm hiểu thêm [sát trùng nước ao nuôi bằng BKC, iodine, glutaraldehyde](/vi/blog/sat-trung-nuoc-ao-nuoi-bkc-iodine-glutaraldehyde).
+Có thể cân nhắc sản phẩm sát trùng nước khi môi trường có nhiều vi khuẩn, nấm, nguyên sinh động vật gây hại. **BEN BKC** (Benzalkonium chloride) theo nhãn dùng sát trùng nguồn nước, hỗ trợ sát khuẩn gây phát sáng, đen mang, vàng mang, cụt râu. Liều trong quá trình nuôi theo hướng dẫn là 0,5 - 1 lít/1.000 m³ nước, hòa với nước gấp 100 lần rồi phun hoặc tạt đều khắp ao, lắc đều trước khi dùng. **VH-DIO 99** (PVP iodine) cũng có công dụng sát trùng nguồn nước, góp phần hạn chế tác nhân gây đen mang, vàng mang; định kỳ 1 lít/6.000 - 9.000 m³ nước, 10 - 15 ngày/lần, tạt lúc chiều mát, ngưng sử dụng trước thu hoạch 7 - 10 ngày. Tìm hiểu thêm [sát trùng nước ao nuôi bằng BKC, iodine, glutaraldehyde](/vi/blog/sat-trung-nuoc-ao-nuoi-bkc-iodine-glutaraldehyde).
 
 Lưu ý: các sản phẩm sát trùng chỉ hỗ trợ, không thể thay thế việc dọn đáy và giảm hữu cơ. Dùng sát trùng khi môi trường còn bẩn thường chỉ giảm tạm thời.
 
@@ -323,7 +323,7 @@ Có thể giúp khi nguyên nhân là nước nhiều hữu cơ và khí độc,
 Nhiều bà con mua sản phẩm tốt nhưng để trong lều bạt nắng nóng, hoặc mở bao rồi để hở cả tháng, đến khi dùng thì kết quả không như ý và đổ lỗi cho sản phẩm. Thực ra phần lớn do bảo quản. Bài này giải thích từng điểm cần chú ý.
 
 ## Nhãn sản phẩm hướng dẫn bảo quản như thế nào?
-Các sản phẩm trong danh mục của Thủy Sản Tím đều ghi hướng dẫn bảo quản giống nhau: **nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp, để xa tầm tay trẻ em.** Bà con có thể xem từng sản phẩm tại [trang sản phẩm](/vi/products). Dưới đây là cách hiểu và áp dụng từng ý:
+Các sản phẩm trong danh mục của Thủy Sản Tím đều ghi hướng dẫn bảo quản giống nhau: **nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp; đậy kín sản phẩm sau khi sử dụng.** Ngoài ra bà con nên để xa tầm tay trẻ em. Bà con có thể xem từng sản phẩm tại [trang sản phẩm](/vi/products). Dưới đây là cách hiểu và áp dụng từng ý:
 
 | Ý trong nhãn | Nghĩa là gì | Làm thế nào |
 |---|---|---|
@@ -361,7 +361,7 @@ Về thời gian dùng hết sau khi mở, mỗi sản phẩm có thể có khuy
 |---|---|---|
 | Sợ nhất | Nhiệt cao, rò rỉ, nắp lỏng | Ẩm, vón cục |
 | Cách đặt | Đứng thẳng, vặn chặt nắp | Gói kín, đặt chỗ khô |
-| Trước khi dùng | Lắc đều nếu nhãn yêu cầu (ví dụ **VH-GLUBENCO PRO** ghi lắc đều trước khi dùng) | Kiểm tra có vón cục, ẩm mốc không |
+| Trước khi dùng | Lắc đều nếu nhãn yêu cầu (ví dụ **BEN BKC**, **VH-DIO 99** ghi lắc đều trước khi dùng) | Kiểm tra có vón cục, ẩm mốc không |
 | Dụng cụ lấy | Ly đong sạch, riêng từng loại | Muỗng, cân khô sạch |
 
 Với sản phẩm trộn thức ăn như **BIOTIC 99**, nhãn còn ghi lưu ý không dùng chung với acid hữu cơ và kháng sinh. Đây là lưu ý về sử dụng nhưng cũng là lý do bà con không nên để lẫn các loại trong cùng một chỗ và cùng một dụng cụ để tránh nhầm.
@@ -495,7 +495,7 @@ Một số nguyên tắc:
 ## Kiểm tra gan và ruột sớm
 Từ những tuần đầu, bà con nên tập thói quen quan sát gan tụy và ruột. Tôm khỏe thường có ruột đầy thức ăn liền mạch, gan có màu đậm, không teo. Phân tôm trên sàng gọn, không đứt khúc hay trắng.
 
-Có thể bổ sung chế phẩm hỗ trợ tiêu hóa, gan trong thức ăn. Theo nhãn, **US LACTO** là lợi khuẩn trộn thức ăn, hỗ trợ tiêu hóa; liều hằng ngày trong hướng dẫn là 5 g/kg thức ăn, cho ăn 2–3 lần/ngày, hòa nước sạch trộn đều, để yên 15 phút rồi cho ăn. **HEPALIVER-FS** theo nhãn hỗ trợ bồi bổ gan, liều hướng dẫn trộn thức ăn là 5 ml/kg thức ăn, cho ăn 2 lần/ngày. Cách trộn xem [cách trộn thuốc chế phẩm vào thức ăn](/vi/blog/cach-tron-thuoc-che-pham-vao-thuc-an-cho-tom) và [men tiêu hóa lợi khuẩn trộn thức ăn](/vi/blog/men-tieu-hoa-loi-khuan-tron-thuc-an-cho-tom). Đây là sản phẩm hỗ trợ, không thay thế quản lý ao tốt.
+Có thể bổ sung chế phẩm hỗ trợ tiêu hóa, gan trong thức ăn. Theo nhãn, **NB BIOBEST** là lợi khuẩn trộn thức ăn, hỗ trợ tiêu hóa; liều hằng ngày trong hướng dẫn là 10 g/kg thức ăn, cho ăn 2–3 lần/ngày, hòa nước sạch trộn đều, để yên 15 phút rồi cho ăn. **LIVER - MAX** theo nhãn hỗ trợ bồi bổ gan, liều hướng dẫn trộn thức ăn là 10 ml/kg thức ăn, cho ăn 3–4 lần/ngày. Cách trộn xem [cách trộn thuốc chế phẩm vào thức ăn](/vi/blog/cach-tron-thuoc-che-pham-vao-thuc-an-cho-tom) và [men tiêu hóa lợi khuẩn trộn thức ăn](/vi/blog/men-tieu-hoa-loi-khuan-tron-thuc-an-cho-tom). Đây là sản phẩm hỗ trợ, không thay thế quản lý ao tốt.
 
 ## Bảng việc cần làm theo từng tuần
 | Giai đoạn | Việc chính | Cần theo dõi |
