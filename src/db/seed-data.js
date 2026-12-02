@@ -223,28 +223,67 @@ const posts = [
     title: P('Quy trình chuẩn bị ao nuôi tôm thẻ chân trắng: 7 bước nền tảng', 'Preparing a Whiteleg Shrimp Pond: 7 Essential Steps', '南美白对虾池塘准备：7个基础步骤'),
     excerpt: P('80% thành công của vụ nuôi được quyết định trước khi thả giống. Đây là quy trình chuẩn bị ao mà đội ngũ kỹ thuật Thủy Sản Tím áp dụng trong quá trình tư vấn ao nuôi.', '80% of a crop’s success is decided before stocking. This is the pond-preparation protocol our technical team applies.', '养殖成功的80%在放苗前就已决定。这是我们技术团队在2,000多口池塘中采用的准备流程。'),
     body: P(
-`## 1. Tháo cạn, nạo vét và phơi đáy
-Tháo cạn nước, nạo vét bùn đen. Phơi đáy 7–15 ngày đến khi nứt chân chim. Với ao bạt, vệ sinh và phơi khô bạt.
+`Bảy bước dưới đây là khung chuẩn bị ao cho một vụ nuôi tôm thẻ chân trắng thâm canh, áp dụng cho cả ao đất và ao lót bạt. Mục tiêu: **đáy sạch, nước sạch mầm bệnh và vật chủ trung gian, chỉ tiêu nước ổn định** trước khi thả giống. Bài tổng quan cả vụ xem [quy trình nuôi tôm thẻ chân trắng từ A đến Z](/vi/blog/quy-trinh-nuoi-tom-the-chan-trang-tu-a-den-z).
+
+## 1. Tháo cạn, nạo vét và phơi đáy
+- **Ao đất:** tháo cạn, nạo vét lớp bùn đen (bùn có mùi hôi là nơi tích H₂S, mầm bệnh và bào tử EHP), đưa bùn ra khu chứa xa ao, không đắp lên bờ.
+- Phơi đáy 7–15 ngày đến khi nứt chân chim; nắng tốt diệt được nhiều mầm bệnh và oxy hóa chất hữu cơ.
+- **Ao bạt:** chà rửa, xịt sạch bạt, hố xi phông và ống thoát; phơi khô; kiểm tra, vá chỗ rách.
+- Ao từng nhiễm EHP cần xử lý kỹ hơn, xem [cải tạo ao sau thu hoạch](/vi/blog/cai-tao-ao-sau-thu-hoach-nuoi-tom).
 
 ## 2. Bón vôi cải tạo
-Bón CaO 1–1,5 tấn/ha cho ao đất có pH thấp, hoặc CaCO₃ cho ao đã ổn định pH.
+| Tình trạng đáy | Loại vôi | Ghi chú |
+|---|---|---|
+| Ao đất pH đất thấp, ao phèn | Vôi nung CaO hoặc vôi tôi Ca(OH)₂ | Rải đều khi đáy còn ẩm; lượng tùy pH đất, ao chua cần nhiều hơn |
+| Ao đất pH đã ổn định | CaCO₃ (vôi nông nghiệp) hoặc dolomite | Nâng kiềm, ít làm pH tăng đột ngột |
+| Ao bạt | Không cần bón vôi đáy | Sát trùng bạt, xử lý nước ở bước 4 |
 
-## 3. Lấy nước qua túi lọc
-Lấy nước vào ao lắng qua túi lọc 2 lớp để loại trứng, ấu trùng giáp xác và cá tạp.
+Cách chọn và tính lượng vôi xem [dùng vôi trong ao tôm: CaCO₃, dolomite, vôi sống](/vi/blog/dung-voi-trong-ao-tom-caco3-dolomite-voi-song); ao đất phèn xem [xử lý phèn ao nuôi tôm](/vi/blog/xu-ly-phen-ao-nuoi-tom).
 
-## 4. Diệt khuẩn và giáp xác
-Sát trùng nước bằng iodine hoặc chlorine theo hướng dẫn. Chờ hết dư lượng hóa chất trước khi bước sang bước 5.
+## 3. Lấy nước qua ao lắng và túi lọc
+- Lấy nước vào **ao lắng** qua túi lọc 2 lớp (lưới mịn) để chặn trứng, ấu trùng giáp xác, cá tạp.
+- Để lắng tối thiểu vài ngày cho phù sa lắng, rồi mới xử lý.
+- Rào lưới chắn cua còng quanh bờ, giăng dây chắn chim — đây là đường lây đốm trắng chính. Thiết kế khu lắng, xử lý xem [thiết kế trại nuôi tôm](/vi/blog/thiet-ke-trai-nuoi-tom-ao-lang-ao-xu-ly).
+
+## 4. Sát trùng nước, diệt giáp xác
+Sát trùng nước bằng sản phẩm được phép, **đúng liều trên nhãn**, ví dụ:
+- **BEN BKC** (Benzalkonium chloride 50%): chuẩn bị ao 1,5 lít/1.000 m³ nước, để 2–3 ngày rồi thả giống.
+- **AQUA SQUICK** (Glutaraldehyde 15%): trước khi thả giống 1 lít/2.000 m³, dùng trước thả 3–5 ngày; không dùng khi trời ít nắng, mưa.
+- **VH-DIO 99** (PVP Iodine): chuẩn bị ao 1 lít/3.000 m³, tạt lúc chiều mát.
+
+Diệt giáp xác, cá tạp (nếu có) làm **trước** bước sát trùng. Chờ hết dư lượng hóa chất (thường vài ngày, xem nhãn) mới gây màu. Chi tiết so sánh các nhóm hóa chất xem [sát trùng nước ao nuôi: BKC, iodine, glutaraldehyde](/vi/blog/sat-trung-nuoc-ao-nuoi-bkc-iodine-glutaraldehyde).
 
 ## 5. Gây màu nước bằng vi sinh
-Ủ **TÍM PRO-BIO 9** với mật rỉ đường, tạt liên tục 3 ngày để tạo hệ vi sinh có lợi và màu nước xanh vỏ đỗ hoặc nâu nhạt.
+Sau khi hết dư lượng hóa chất, gây màu bằng khoáng, đường hoặc mật rỉ và vi sinh *Bacillus* (ủ theo nhãn) đến khi nước có màu xanh vỏ đỗ hoặc nâu nhạt, độ trong 30–45 cm. Ví dụ **CLEAR 12H**: 1 gói + 3 kg đường + 50 lít nước, sục khí 12–24 giờ; ao bạt 15–20 lít dịch ủ/1.000 m³, ao đất 10–15 lít/1.000 m³. Xem [cách gây màu nước](/vi/blog/cach-gay-mau-nuoc-ao-nuoi-tom) và [cách ủ vi sinh với đường, mật rỉ](/vi/blog/cach-u-vi-sinh-voi-duong-mat-ri-truoc-khi-tat-ao).
 
-## 6. Bổ sung khoáng
-Bổ sung khoáng để đạt kiềm 120–160 mg/L, đặc biệt quan trọng với ao độ mặn thấp.
+## 6. Bổ sung khoáng, ổn định kiềm
+Đưa độ kiềm về 120–180 mg CaCO₃/L, đặc biệt quan trọng với ao độ mặn thấp. Ví dụ **MIX 79** theo nhãn: tăng kiềm 5 kg/1.500 m³, dùng liên tục 2 ngày, tạt chiều tối. Xem [cách tăng kiềm, ổn định pH](/vi/blog/cach-tang-kiem-on-dinh-ph-ao-nuoi-tom).
 
 ## 7. Kiểm tra trước khi thả
-Đo pH (7,5–8,5), kiềm, độ mặn, oxy hòa tan; thả thử 50 con giống vào giai 24 giờ trước khi thả đại trà.
+| Chỉ tiêu | Mức tham khảo |
+|---|---|
+| pH | 7,5 – 8,5, chênh sáng – chiều < 0,5 |
+| Độ kiềm | 120 – 180 mg CaCO₃/L |
+| Độ mặn | Chênh với nước trại giống không quá 3–5‰ |
+| Oxy hòa tan | ≥ 5 mg/L |
+| Độ trong | 30 – 45 cm |
+| TAN, NO₂ | Rất thấp, gần như không phát hiện |
 
-> Cần tư vấn phác đồ cho ao của bạn? Gọi hotline để được kỹ thuật viên hỗ trợ miễn phí.`,
+Thả thử khoảng 50 con giống vào giai đặt trong ao 24 giờ: tỷ lệ sống cao, tôm bơi khỏe thì thả đại trà. Bảng ngưỡng đầy đủ xem [bảng ngưỡng an toàn môi trường ao nuôi](/vi/blog/bang-nguong-an-toan-moi-truong-ao-nuoi-tom-ca); chọn giống xem [cách chọn tôm giống chất lượng](/vi/blog/cach-chon-tom-giong-the-chan-trang-chat-luong).
+
+## Câu hỏi thường gặp
+### Chuẩn bị ao mất bao lâu?
+Thường 2–4 tuần với ao đất (gồm phơi đáy, lắng nước, sát trùng, gây màu); ao bạt nhanh hơn, khoảng 1–2 tuần. Không nên rút ngắn thời gian chờ hết dư lượng hóa chất.
+
+### Sau khi sát trùng có tạt vi sinh ngay được không?
+Không. Hóa chất sát trùng còn tồn dư sẽ diệt luôn vi sinh có lợi. Chờ đúng thời gian trên nhãn, rồi mới ủ và tạt vi sinh.
+
+> Cần tư vấn phác đồ cho ao của bạn? Gọi hotline 1900 252 667 để kỹ thuật viên Thủy Sản Tím tư vấn.
+
+## Nguồn tham khảo
+- QCVN 02-19:2014/BNNPTNT – Cơ sở nuôi tôm nước lợ.
+- Boyd, C.E. & Tucker, C.S. (1998). *Pond Aquaculture Water Quality Management*.
+- FAO. *Cultured Aquatic Species Information Programme – Penaeus vannamei*.`,
 `## 1. Drain, remove sludge and sun-dry
 Drain the pond and remove black sludge. Sun-dry for 7–15 days until the soil cracks. For lined ponds, clean and dry the liner.
 
@@ -345,20 +384,48 @@ Rải vôi quanh bờ trước cơn mưa, giảm 20–30% thức ăn trong ngày
     title: P('Dùng men vi sinh đúng cách: 5 sai lầm khiến hiệu quả giảm một nửa', 'Using Probiotics Right: 5 Mistakes That Halve Their Effect', '正确使用益生菌：5个让效果减半的错误'),
     excerpt: P('Cùng một sản phẩm, có ao hiệu quả rõ rệt, có ao gần như không thay đổi. Nguyên nhân thường nằm ở cách sử dụng.', 'The same product works wonders in one pond and barely at all in another. The difference is usually how it is used.', '同一产品，有的池塘效果显著，有的几乎无变化，原因通常在于使用方法。'),
     body: P(
-`## 1. Dùng chung với hóa chất sát trùng
-Vi sinh sẽ bị tiêu diệt. Hãy cách tối thiểu 48 giờ sau khi dùng iodine, BKC hoặc chlorine.
+`Cùng một sản phẩm vi sinh, có ao nước đẹp, đáy sạch rõ rệt, có ao gần như không thay đổi. Phần lớn khác biệt nằm ở **cách dùng**: vi sinh là sinh vật sống, cần điều kiện để hoạt động. Dưới đây là 5 sai lầm hay gặp và cách khắc phục.
 
-## 2. Không ủ kích hoạt
-Ủ với mật rỉ đường 6–8 giờ có sục khí giúp bào tử nảy mầm, tăng mật độ vi sinh gấp nhiều lần.
+## 1. Dùng chung với hóa chất sát trùng
+BKC, iodine, chlorine, glutaraldehyde, thuốc diệt tảo gốc đồng diệt cả vi khuẩn có lợi. **Cách làm đúng:** sau khi sát trùng, chờ hết dư lượng (thường 2–3 ngày, theo nhãn sản phẩm sát trùng) rồi mới tạt vi sinh; trong quá trình nuôi, không tạt vi sinh cùng ngày với hóa chất. Lợi khuẩn trộn thức ăn cũng vậy: ví dụ nhãn **BIOTIC 99** ghi không dùng chung với acid hữu cơ và kháng sinh.
 
-## 3. Tạt khi oxy thấp
-Vi sinh hiếu khí cần oxy. Tạt vào buổi sáng 8–10 giờ và chạy quạt khí.
+## 2. Không ủ kích hoạt (với sản phẩm cần ủ)
+Vi sinh dạng bột chứa bào tử *Bacillus* ở trạng thái "ngủ". Ủ với đường hoặc mật rỉ có sục khí, **đúng thời gian ghi trên nhãn**, giúp bào tử nảy mầm và tăng sinh trước khi xuống ao. Ví dụ **CLEAR 12H**: 1 gói + 3 kg đường cát + 50 lít nước, sục khí 12–24 giờ. Sản phẩm không yêu cầu ủ (ví dụ **ROVAZYME**: 454 g/3.000 m³, hòa nước tạt đều) thì dùng theo nhãn. Hướng dẫn chi tiết: [cách ủ vi sinh với đường, mật rỉ](/vi/blog/cach-u-vi-sinh-voi-duong-mat-ri-truoc-khi-tat-ao).
+
+## 3. Tạt khi oxy thấp hoặc trời mưa
+*Bacillus* xử lý đáy là vi khuẩn hiếu khí, phân hủy hữu cơ cũng tiêu tốn oxy. Tạt lúc rạng sáng, đêm hoặc trời mưa dễ làm tụt oxy, tôm nổi đầu.
+- Tạt vào buổi sáng có nắng (khoảng 8–10 giờ), **chạy quạt nước, máy thổi khí** khi tạt và vài giờ sau đó.
+- Nhãn **CLEAR 12H** ghi rõ: dùng khi có nắng, không dùng khi trời mưa, mở quạt liên tục.
+- Ao đang thiếu oxy: cấp cứu oxy trước, xem [oxy hòa tan bao nhiêu là đủ](/vi/blog/oxy-hoa-tan-ao-nuoi-tom-bao-nhieu-la-du).
 
 ## 4. Dùng không đều đặn
-Hệ vi sinh cần được duy trì định kỳ theo nhãn (ví dụ **CLEAR 12H**: ao bạt 3 ngày/lần, ao đất 5 ngày/lần; **ROVAZYME**: 5 ngày/lần), không chỉ dùng khi nước đã xấu.
+Vi sinh bị pha loãng khi thay nước và cạnh tranh với vi khuẩn tự nhiên, nên cần bổ sung định kỳ theo nhãn, không chỉ dùng khi nước đã xấu:
 
-## 5. Sai liều theo thể tích
-Tính theo **m³ nước** (diện tích × độ sâu), không chỉ theo diện tích mặt ao.`,
+| Sản phẩm | Định kỳ theo nhãn |
+|---|---|
+| **CLEAR 12H** | Ao bạt 15–20 lít dịch ủ/1.000 m³, 3 ngày/lần; ao đất 10–15 lít/1.000 m³, 5 ngày/lần |
+| **ROVAZYME** | 454 g/3.000 m³, 5 ngày/lần; tảo dày dùng liên tục 2 ngày |
+
+Lịch dùng theo tuổi tôm xem [lịch dùng vi sinh, khoáng theo tuần tuổi](/vi/blog/lich-dung-vi-sinh-khoang-theo-tuan-tuoi-tom-the).
+
+## 5. Tính liều theo diện tích thay vì thể tích
+Liều tạt ao ghi theo **m³ nước**. Ao 3.000 m² sâu 1,2 m có 3.600 m³, nhiều hơn 20% so với ao cùng diện tích sâu 1 m. Đo độ sâu thực tế ở nhiều điểm rồi tính: **thể tích (m³) = diện tích (m²) × độ sâu trung bình (m)**. Xem [cách tính thể tích nước ao](/vi/blog/cach-tinh-the-tich-nuoc-ao-nuoi-tom).
+
+## Dấu hiệu vi sinh đang hoạt động tốt
+- Đáy ao (khi xi phông hoặc lấy mẫu bùn) ít mùi hôi, bùn chuyển từ đen sang nâu.
+- Màu nước ổn định, ít bọt, ít nhớt; khí độc TAN, NO₂ không tăng liên tục.
+- Tôm ăn đều, ít bám bẩn mang.
+
+Nếu dùng đúng cách mà nước vẫn xấu, cần xem lại lượng thức ăn, mật độ, oxy — vi sinh không thay thế được quản lý ao. Cách chọn sản phẩm xem [cách chọn men vi sinh cho ao tôm](/vi/blog/cach-chon-men-vi-sinh-cho-ao-tom); bảo quản xem [bảo quản thuốc, men vi sinh](/vi/blog/bao-quan-thuoc-men-vi-sinh-thuy-san).
+
+## Câu hỏi thường gặp
+### Tạt vi sinh xong bao lâu thì được thay nước?
+Nên để vi sinh hoạt động ít nhất 1–2 ngày trước khi thay nước; thay nước ngay sẽ rửa trôi phần lớn vi sinh vừa tạt.
+
+### Có nên tăng gấp đôi liều để nhanh sạch đáy?
+Không. Liều cao không làm vi sinh hoạt động nhanh hơn tương ứng mà còn tốn oxy. Dùng đúng liều, đều đặn và đủ oxy hiệu quả hơn.
+
+> Cần tư vấn lịch dùng vi sinh cho ao của bạn? Gọi hotline 1900 252 667 để kỹ thuật viên Thủy Sản Tím tư vấn.`,
 `## 1. Mixing with disinfectants
 Disinfectants kill probiotics. Wait at least 48 hours after iodine, BKC or chlorine.
 

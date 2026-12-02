@@ -67,3 +67,9 @@
 | 17091518 | Stuti | Tôm càng xanh trên tay | 6000×4000 | Trong bài tôm – lúa | https://www.pexels.com/photo/17091518/ |
 | 29994589 | Jubayer WH | Ao đất nuôi cá, bờ ao | 4032×3024 | Bìa ky-thuat-nuoi-ca-tra-thuong-pham-ao-dat; trong bài phèn | https://www.pexels.com/photo/29994589/ |
 | 7509417 | NC Farm Bureau (Mark) | Cá ăn mạnh trong bể nuôi | 4240×2832 | Trong bài cá tra | https://www.pexels.com/photo/7509417/ |
+
+Lô J (02/12/2026) — dùng lại ảnh đã có trong bảng:
+- 38409888 → bìa bang-nguong-an-toan-moi-truong-ao-nuoi-tom-ca
+- 16582780 → bìa lich-cham-soc-tom-the-theo-ngay-tuoi
+- 7509417 → bìa cac-benh-thuong-gap-tren-ca-tra-va-ca-ro-phi
+- 4033019 → bìa su-dung-khang-sinh-dung-luat-trong-nuoi-thuy-san

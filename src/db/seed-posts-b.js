@@ -103,7 +103,7 @@ Nên tạt vào lúc trời mát. Hai sản phẩm có thành phần tương t�
 ## Khi nào phải xét nghiệm thay vì chỉ bổ gan?
 Bà con nên lấy mẫu tôm gửi phòng xét nghiệm hoặc nhờ kỹ thuật viên kiểm tra khi thấy:
 
-- Tôm chết rải rác hoặc chết tăng dần, nhất là trong 10–45 ngày đầu sau thả.
+- Tôm chết rải rác hoặc chết tăng dần, nhất là trong khoảng 35 ngày đầu sau thả (giai đoạn AHPND hay xuất hiện).
 - Gan teo nhanh, trắng nhợt, ruột rỗng ở nhiều con cùng lúc.
 - Tôm chậm lớn, phân đàn rõ dù đã chỉnh thức ăn và môi trường.
 - Bổ gan tăng cường 5–7 ngày mà gan không cải thiện.
@@ -576,7 +576,7 @@ Nhiều hộ có dùng tỏi, nhưng liều lượng và hiệu quả khó kiể
   {
     slug: 'benh-gan-tuy-tren-tom-the-dau-hieu-nguyen-nhan-phong-ngua', topic: 'disease', daysAgo: 0.825,
     title: L('Bệnh gan tụy trên tôm thẻ: dấu hiệu nhận biết, nguyên nhân, phòng ngừa'),
-    excerpt: L('Hoại tử gan tụy cấp (AHPND/EMS) và các bệnh gan tụy gây thiệt hại lớn cho tôm thẻ. Cách nhận biết sớm, nguyên nhân, xét nghiệm PCR và các biện pháp phòng ngừa.'),
+    excerpt: L('Hoại tử gan tụy cấp (AHPND, trước đây gọi là EMS) và các bệnh gan tụy gây thiệt hại lớn cho tôm thẻ. Cách nhận biết sớm, nguyên nhân, xét nghiệm PCR và các biện pháp phòng ngừa.'),
     body: L(
 `Trong các bệnh trên tôm thẻ chân trắng, nhóm bệnh liên quan đến gan tụy là nỗi lo lớn nhất của bà con, vì bệnh có thể diễn tiến nhanh, nhất là ở tháng đầu sau thả. Bài viết này tổng hợp những hiểu biết phổ biến về bệnh gan tụy: dấu hiệu, nguyên nhân, cách xác định và các biện pháp phòng ngừa thực tế cho ao nuôi ở miền Tây.
 
@@ -590,7 +590,7 @@ Nhiều hộ có dùng tỏi, nhưng liều lượng và hiệu quả khó kiể
 
 Các nguyên nhân này có biểu hiện bên ngoài khá giống nhau nên **không thể chẩn đoán chính xác chỉ bằng mắt thường**.
 
-## Bệnh hoại tử gan tụy cấp (AHPND/EMS)
+## Bệnh hoại tử gan tụy cấp (AHPND, trước đây gọi là EMS)
 ### Tác nhân
 AHPND do một số chủng vi khuẩn *Vibrio*, phổ biến nhất là *Vibrio parahaemolyticus*, mang một plasmid chứa gen sinh độc tố (thường gọi là độc tố PirA/PirB). Độc tố này phá hủy tế bào gan tụy. Không phải mọi *Vibrio parahaemolyticus* đều gây bệnh, chỉ những chủng mang gen độc tố.
 
@@ -660,6 +660,8 @@ Duy trì gan tụy khỏe giúp tôm có "nền" tốt hơn khi gặp bất lợ
 **LIVER - MAX** giúp bồi bổ gan, hỗ trợ giải độc gan và phục hồi, chuyển màu gan; có thể trộn ăn hoặc tạt xuống ao. Theo nhãn: tạt định kỳ 1 lít/1.500 m³ nước, 5 ngày/lần, hoặc trộn 10 ml/kg thức ăn; trường hợp gan yếu, có dấu hiệu dịch bệnh, tạt 1 lít/1.000 m³ nước liên tục 2 ngày hoặc trộn 20 ml/kg thức ăn, 2–3 lần/ngày.
 
 **VH-LIVER PRO** có cùng thành phần và liều với LIVER - MAX: trộn 10 ml/kg thức ăn, 3–4 lần/ngày suốt vụ; gan yếu, có dấu hiệu dịch bệnh trộn 20 ml/kg thức ăn, 2–3 lần/ngày, hoặc tạt 1 lít/1.000 m³ nước liên tục 2 ngày.
+
+Khi nào cần bổ gan và cách nhận biết gan tụy yếu, xem thêm [bổ gan cho tôm: khi nào cần, dấu hiệu gan tụy yếu](/vi/blog/bo-gan-cho-tom-khi-nao-can-dau-hieu-gan-tuy-yeu).
 
 Cần nhấn mạnh: đây là **thức ăn bổ sung giúp hỗ trợ gan**, không phải thuốc điều trị AHPND hay bất kỳ bệnh nào. Khi tôm đã bệnh, việc xử lý phải dựa trên kết quả xét nghiệm và hướng dẫn của cán bộ thú y.
 
