@@ -1,0 +1,19 @@
+<article class="bundle">
+  <div class="bundle__media" aria-hidden="true">
+    <% b.products.forEach(function (p, i) { %><% if (i) { %><span class="bundle__plus">+</span><% } %><img src="<%= p.imageSrc %>"<% if (p.imageSet) { %> srcset="<%= p.imageSet %>" sizes="130px"<% } %> alt="" width="130" height="130" loading="lazy" decoding="async"><% }) %>
+  </div>
+  <div class="bundle__body">
+    <% const hTag = typeof level !== 'undefined' ? level : 'h3'; %><<%= hTag %> class="bundle__title"><%= b.name %></<%= hTag %>>
+    <p class="bundle__lead"><%= b.lead %></p>
+    <ul class="bundle__items">
+      <% b.products.forEach(function (p) { %><li><a href="<%= url('/products/' + p.slug) %>">1 × <%= p.title.split('—')[0].trim() %></a> <small><%= p.variantList[0].label %></small> <b><%= money(p.variantList[0].price) %></b></li><% }) %>
+    </ul>
+    <div class="bundle__foot">
+      <div class="bundle__total"><small><%= t('ux.bundle.total') %></small><strong><%= money(b.total) %></strong></div>
+      <form action="<%= url('/cart/add-bundle') %>" method="post">
+        <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+        <button class="btn btn--primary" type="submit" name="bundle" value="<%= b.slug %>" data-add-bundle="<%= b.slug %>"><%- icon('cart', '', 18) %> <%= t('ux.bundle.add') %></button>
+      </form>
+    </div>
+  </div>
+</article>

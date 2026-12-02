@@ -202,6 +202,20 @@
       .then(function () { btn.classList.remove('is-loading'); });
   });
 
+  /* ---------- Bộ giải pháp: thêm cả bộ vào giỏ ---------- */
+  doc.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-add-bundle]');
+    if (!btn) return;
+    e.preventDefault();
+    btn.classList.add('is-loading');
+    post('/' + locale + '/cart/add-bundle', { bundle: btn.getAttribute('data-add-bundle') })
+      .then(function (r) {
+        if (r.ok) { setCartCount(r.count); if (r.html && openMini) openMini(r.html); else toast(r.message, 'success'); } else toast(r.error || 'Error', 'error');
+      })
+      .catch(function () { toast('Network error', 'error'); })
+      .then(function () { btn.classList.remove('is-loading'); });
+  });
+
   /* ---------- Quantity steppers ---------- */
   doc.addEventListener('click', function (e) {
     var b = e.target.closest('[data-qty]');
@@ -250,19 +264,35 @@
       });
     });
     // thumbnails
-    var main = $('[data-gallery-main]');
-    $$('[data-thumb]').forEach(function (t) {
-      t.addEventListener('click', function () {
-        main.src = t.getAttribute('data-thumb');
-        $$('[data-thumb]').forEach(function (x) { x.classList.toggle('is-active', x === t); });
-      });
-    });
+    var main = $('[data-gallery-main]'), thumbs = $$('[data-thumb]'), gi = 0, giEl = $('[data-gallery-i]', pd), zoomEl = $('[data-zoom]', pd);
+    var show = function (i) {
+      if (!thumbs.length) return;
+      gi = (i + thumbs.length) % thumbs.length;
+      var t = thumbs[gi], ti = t.querySelector('img'), strip = t.parentNode;
+      main.src = t.getAttribute('data-thumb');
+      if (ti) main.alt = ti.alt;
+      if (zoomEl) zoomEl.setAttribute('data-full', t.getAttribute('data-full') || main.src);
+      if (giEl) giEl.textContent = gi + 1;
+      thumbs.forEach(function (x) { x.classList.toggle('is-active', x === t); });
+      if (strip.scrollWidth > strip.clientWidth) strip.scrollTo({ left: t.offsetLeft - 16, behavior: 'smooth' });
+    };
+    thumbs.forEach(function (t, i) { t.addEventListener('click', function () { show(i); }); });
+    // Vuốt ngang trên ảnh lớn để đổi ảnh (điện thoại)
+    if (main && thumbs.length > 1) {
+      var box = main.parentNode, sx = 0, sy = 0, swiped = false;
+      box.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; swiped = false; }, { passive: true });
+      box.addEventListener('touchend', function (e) {
+        var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) { swiped = true; show(gi + (dx < 0 ? 1 : -1)); }
+      }, { passive: true });
+      box.addEventListener('click', function (e) { if (swiped) { e.stopPropagation(); e.preventDefault(); swiped = false; } }, true);
+    }
     // zoom (lightbox) — Esc / nhấn nền để đóng, trả focus về nút phóng to
     var zoomBtn = $('[data-zoom]', pd), lb = $('[data-lightbox]');
     if (zoomBtn && lb) {
       var lbImg = $('img', lb), lbClose = $('[data-lightbox-close]', lb);
       var closeLb = function () { lb.hidden = true; lock(false); zoomBtn.focus(); };
-      zoomBtn.addEventListener('click', function () { lbImg.src = $('[data-gallery-main]', pd).src; lb.hidden = false; lock(true); lbClose.focus(); });
+      zoomBtn.addEventListener('click', function () { lbImg.src = zoomBtn.getAttribute('data-full') || $('[data-gallery-main]', pd).src; lb.hidden = false; lock(true); lbClose.focus(); });
       lbClose.addEventListener('click', closeLb);
       lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
       doc.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lb.hidden) closeLb(); });
@@ -271,7 +301,7 @@
     var bar = $('[data-buybar]');
     var buyBox = $('[data-buybox]');
     if (bar && buyBox && 'IntersectionObserver' in window) {
-      new IntersectionObserver(function (en) { bar.classList.toggle('is-visible', !en[0].isIntersecting && en[0].boundingClientRect.top < 0); }).observe(buyBox);
+      new IntersectionObserver(function (en) { var on = !en[0].isIntersecting && en[0].boundingClientRect.top < 0; bar.classList.toggle('is-visible', on); doc.body.classList.toggle('buybar-on', on); }).observe(buyBox);
     }
   }
 

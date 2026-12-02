@@ -33,6 +33,17 @@
               </div>
             <% }) %>
           </div>
+          <% (typeof upsell !== 'undefined' ? upsell : []).forEach(function (u) { %>
+            <% u.missing.forEach(function (p) { %>
+              <form class="upsell" action="<%= url('/cart/add') %>" method="post">
+                <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                <input type="hidden" name="pid" value="<%= p.id %>"><input type="hidden" name="vi" value="0"><input type="hidden" name="qty" value="1">
+                <img src="<%= (p.imageSet ? p.imageSet.split(' ')[0] : p.imageSrc) %>" alt="" width="62" height="62" loading="lazy">
+                <div><small><%= t('ux.bundle.eyebrow') %> · <%= u.bundle.name %></small><b><%= t('ux.bundle.missing').replace('{x}', p.title.split('—')[0].trim()).replace('{b}', u.bundle.name.toLowerCase()) %></b><span><%= p.variantList[0].label %> · <%= money(p.variantList[0].price) %></span></div>
+                <button class="btn btn--outline" type="submit" name="redirect" value="cart"><%- icon('plus', '', 16) %> <%= t('store.add') %></button>
+              </form>
+            <% }) %>
+          <% }) %>
           <a class="link-arrow" style="margin-top:20px" href="<%= url('/products') %>"><%- icon('arrowLeft', '', 16) %> <%= t('cart.continue') %></a>
         </div>
 
@@ -42,6 +53,7 @@
           <div class="summary__row"><span><%= t('cart.shipping') %></span><b data-shipping><%= cart.shipping ? money(cart.shipping) : t('cart.free') %></b></div>
           <% if (ship.freeFrom) { %><div class="summary__hint"><%- icon('truck', '', 16) %> <%= t('cart.freeHint') %> <%= money(ship.freeFrom) %></div><% } %>
           <div class="summary__row summary__row--total"><span><%= t('cart.total') %></span><span data-total><%= money(cart.total) %></span></div>
+          <% if ((settings.payments || {}).cod !== false) { %><div class="codtag"><%- icon('truck', '', 18) %> <%= t('ux.cod') %></div><% } %>
           <a class="btn btn--primary btn--lg btn--block" href="<%= url('/checkout') %>"><%= t('cart.checkout') %> <%- icon('arrow', '', 18) %></a>
         </aside>
       </div>

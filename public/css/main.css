@@ -1052,6 +1052,7 @@ html[data-theme='dark'] .pcard:hover { box-shadow: 0 30px 60px -24px rgba(0, 0, 
 html[data-theme='dark'] .pill--glass { background: rgba(13, 27, 42, .82); color: var(--fg-800); }
 html[data-theme='dark'] .split__badge { background: rgba(13, 27, 42, .92); }
 html[data-theme='dark'] .buybar { background: rgba(6, 17, 28, .94); }
+html[data-theme='dark'] .codtag { color: #34d399; }
 html[data-theme='dark'] .btn--primary { background: linear-gradient(135deg, var(--p-500), var(--p-800)); }
 html[data-theme='dark'] .btn--outline:hover { border-color: var(--gold); color: var(--gold-300); }
 html[data-theme='dark'] .chips a.is-active,
@@ -2195,3 +2196,78 @@ html[data-theme='dark'] .pcard__price strong { color: #fff; }
 .cat-intro__title { font-size: 20px; margin: 0 0 10px; color: var(--ink); }
 .cat-intro p { margin: 0 0 10px; }
 .cat-intro__links a { color: var(--violet); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ==========================================================================
+   Web 4 — trải nghiệm mua hàng (thang φ: 6·10·16·26·42 px; 162·262·424 ms)
+   ========================================================================== */
+/* Thư viện ảnh: dải ảnh nhỏ cuộn ngang, bộ đếm, vuốt trên ảnh lớn */
+.pd__gallery, .pd__info { min-width: 0; }
+.pd__thumbs { overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; padding-bottom: 2px; gap: var(--sp-2); }
+.pd__thumbs::-webkit-scrollbar { display: none; }
+.pd__thumbs button { flex: 0 0 68px; width: 68px; height: 68px; border-radius: var(--r-3); scroll-snap-align: start; transition: border-color 162ms var(--ease), opacity 162ms var(--ease); opacity: .72; }
+.pd__thumbs button.is-active, .pd__thumbs button:hover { opacity: 1; }
+.pd__main { touch-action: pan-y; }
+.pd__main img { transition: opacity 262ms var(--ease); }
+.pd__count { position: absolute; right: var(--sp-3); bottom: var(--sp-3); padding: 2px var(--sp-2); border-radius: 99px; background: rgba(6, 17, 28, .62); color: #fff; font-size: 12px; font-variant-numeric: tabular-nums; pointer-events: none; }
+
+/* Nhãn giao hàng – COD */
+.codtag { display: flex; align-items: center; gap: var(--sp-2); margin: var(--sp-3) 0; padding: var(--sp-2) var(--sp-3); border-radius: var(--r-3); background: color-mix(in srgb, var(--ok) 10%, transparent); color: #047857; font-weight: 600; font-size: 14px; line-height: 1.4; }
+.codtag--inline { display: inline-flex; margin: 0 0 var(--sp-3); }
+
+/* Bộ giải pháp (combo) */
+.kits { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-4); }
+.bundle { display: flex; flex-direction: column; gap: var(--sp-3); padding: var(--sp-4); border: 1px solid var(--line); border-radius: var(--r-6); background: var(--surface); }
+.bundle__media { display: flex; align-items: center; justify-content: center; gap: var(--sp-2); }
+.bundle__media img { width: 42%; max-width: 130px; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-4); background: var(--bg-tint); }
+.bundle__plus { font-size: 26px; font-weight: 600; color: var(--fg-500); }
+.bundle__title { font-size: 20px; margin: 0; }
+.bundle__lead { color: var(--muted); font-size: 14px; line-height: 1.618; margin: var(--sp-1) 0 var(--sp-2); }
+.bundle__items { list-style: none; padding: 0; margin: 0 0 var(--sp-3); display: grid; gap: var(--sp-1); font-size: 14px; }
+.bundle__items li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--sp-1); }
+.bundle__items a { font-weight: 600; color: var(--fg-800); }
+.bundle__items small { color: var(--muted); }
+.bundle__items b { margin-left: auto; font-variant-numeric: tabular-nums; }
+.bundle__foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3); justify-content: space-between; border-top: 1px dashed var(--line-strong); padding-top: var(--sp-3); margin-top: auto; }
+.bundle__total small { display: block; color: var(--muted); font-size: 12px; }
+.bundle__total strong { font-size: 26px; color: var(--fg-800); font-variant-numeric: tabular-nums; }
+.pd__kits { margin: var(--sp-4) 0; display: grid; gap: var(--sp-3); }
+.pd__kits .bundle { flex-direction: row; align-items: center; padding: var(--sp-3); gap: var(--sp-3); }
+.pd__kits .bundle__media { flex: 0 0 38.2%; }
+.pd__kits .bundle__body { flex: 1; min-width: 0; }
+.pd__kits .bundle__lead { display: none; }
+.pd__kits .bundle__total strong { font-size: 20px; }
+@media (max-width: 960px) { .kits { grid-template-columns: 1fr; gap: var(--sp-3); } }
+@media (max-width: 520px) { .pd__kits .bundle { flex-direction: column; align-items: stretch; } .pd__kits .bundle__foot .btn { flex: 1 1 100%; } }
+
+/* Gợi ý đủ bộ trong giỏ */
+.upsell { display: grid; grid-template-columns: 62px 1fr auto; align-items: center; gap: var(--sp-3); margin-top: var(--sp-3); padding: var(--sp-3); border: 1px dashed var(--p-500); border-radius: var(--r-4); background: color-mix(in srgb, var(--p-500) 5%, transparent); }
+.upsell img { width: 62px; height: 62px; object-fit: cover; border-radius: var(--r-3); }
+.upsell small { display: block; color: var(--gold-600, var(--muted)); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; }
+.upsell b { display: block; font-size: 15px; color: var(--fg-800); }
+.upsell span { font-size: 13px; color: var(--muted); }
+@media (max-width: 520px) { .upsell { grid-template-columns: 62px 1fr; } .upsell .btn { grid-column: 1 / -1; } }
+
+/* Thanh liên hệ cố định trên điện thoại: Gọi (61.8%) · Zalo · Giỏ hàng */
+.mbar { display: none; }
+.buybar__ic { display: none; }
+@media (max-width: 960px) {
+  .fab { display: none; }
+  .mbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 44; display: flex; gap: var(--sp-2); padding: var(--sp-2) var(--sp-3) calc(var(--sp-2) + env(safe-area-inset-bottom)); background: var(--surface-glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid var(--line); transition: transform 262ms var(--ease); }
+  .mbar a { display: flex; align-items: center; justify-content: center; gap: var(--sp-1); height: 44px; border-radius: var(--r-3); font-weight: 600; font-size: 15px; }
+  .mbar__call { flex: 1.618 1 0; background: linear-gradient(135deg, var(--p-500), var(--p-800)); color: #fff; }
+  .mbar__call b { font-weight: 700; letter-spacing: .01em; }
+  .mbar__zalo { flex: 1 1 0; background: #0068ff; color: #fff; }
+  .mbar__cart { flex: 0 0 44px; position: relative; border: 1px solid var(--line-strong); color: var(--fg-800); }
+  .mbar__n { position: absolute; top: -6px; right: -6px; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 10px; background: var(--p-500); color: #fff; font-size: 11px; line-height: 20px; text-align: center; }
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+  body.buybar-on .mbar { transform: translateY(110%); }
+  .buybar { z-index: 46; gap: var(--sp-2); }
+  .buybar__ic { flex: 0 0 44px; height: 44px; display: grid; place-items: center; border-radius: var(--r-3); border: 1px solid var(--line-strong); color: var(--fg-800); font-weight: 700; font-size: 12px; }
+  .buybar__ic--zalo { background: #0068ff; border-color: #0068ff; color: #fff; }
+  .buybar__price { min-width: 0; flex: 1; }
+  .buybar__price small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .buybar .btn { margin-left: 0; padding-inline: var(--sp-3); }
+}
+@media (max-width: 380px) { .mbar__call span b { display: none; } }
+html[data-theme='dark'] .buybar { background: rgba(6, 17, 28, .94); }
+html[data-theme='dark'] .codtag { color: #34d399; }

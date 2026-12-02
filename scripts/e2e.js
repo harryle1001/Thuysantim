@@ -145,13 +145,37 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ThuySanTim@2026';
   await p.fill('input[name="company[hotline]"]', oldHotline);
   await Promise.all([p.waitForNavigation(), p.click('button:has-text("Lưu cài đặt")')]);
 
-  for (const path of ['/admin/categories', '/admin/diseases', '/admin/diseases/1', '/admin/account', '/admin/posts', '/admin/products/new']) {
+  for (const path of ['/admin/customers', '/admin/categories', '/admin/diseases', '/admin/diseases/1', '/admin/account', '/admin/posts', '/admin/products/new']) {
     const rr = await p.goto(B + path);
     ok(rr.status() === 200, `admin page ${path}`);
   }
 
   const res = await p.request.post(`${B}/vi/inquiry`, { form: { kind: 'contact', name: 'x', phone: '0909000000' }, headers: { accept: 'application/json' } });
   ok(res.status() === 403, `POST without CSRF token rejected (${res.status()})`);
+
+  // 8. Mobile: thư viện ảnh, bộ giải pháp, gợi ý đủ bộ, thanh liên hệ
+  const mctx = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  const m = await mctx.newPage();
+  m.on('pageerror', (e) => errs.push(`pageerror ${e.message}`));
+  await m.goto(`${B}/vi/products/nb-biobest`);
+  ok((await m.$$('.pd__thumbs [data-thumb]')).length === 6, 'product gallery has 6 images (main + 5 shopee)');
+  await m.click('.pd__thumbs [data-thumb] >> nth=4');
+  ok((await m.getAttribute('[data-gallery-main]', 'src')).includes('/shopee/12-nb-biobest/web/'), 'thumb switches main image');
+  ok(await m.isVisible('.mbar__call'), 'mobile call bar visible');
+  ok((await m.evaluate(() => document.documentElement.scrollWidth)) <= 390, 'no horizontal overflow on mobile product page');
+  ok((await m.textContent('.pd__kits')).includes('725.000'), 'bundle price = sum of retail prices');
+  await m.click('.pd__buy [data-add-to-cart]');
+  await m.waitForFunction(() => document.querySelector('[data-cart-count]').textContent === '1');
+  await m.goto(`${B}/vi/cart`);
+  ok((await m.$$('.upsell')).length === 1, 'cart suggests the missing bundle item');
+  await Promise.all([m.waitForNavigation(), m.click('.upsell button')]);
+  ok((await m.$$('[data-line]')).length === 2, 'upsell adds LIVER - MAX to cart');
+  ok((await m.$$('.upsell')).length === 0 && await m.isVisible('.codtag'), 'upsell gone, COD tag shown');
+  await m.goto(`${B}/vi/products`);
+  await m.click('[data-add-bundle="bo-lot-xac"]');
+  await m.waitForFunction(() => document.querySelector('[data-cart-count]').textContent === '4');
+  ok(true, 'add whole bundle from products page');
+  await mctx.close();
 
   ok(errs.length === 0, `no browser JS errors ${JSON.stringify(errs)}`);
   await b.close();

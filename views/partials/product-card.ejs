@@ -1,6 +1,6 @@
 <article class="pcard" style="--c: <%= p.color %>">
   <a class="pcard__media" href="<%= url('/products/' + p.slug) %>" tabindex="-1" aria-hidden="true">
-    <img src="<%= p.imageSrc %>" alt="<%= p.title %>" <%- (typeof eager !== 'undefined' && eager) ? (eager === 'high' ? 'fetchpriority="high"' : '') : 'loading="lazy" decoding="async"' %> width="600" height="600">
+    <img src="<%= p.imageSrc %>"<% if (p.imageSet) { %> srcset="<%= p.imageSet %>" sizes="(min-width: 1100px) 280px, (min-width: 700px) 30vw, 46vw"<% } %> alt="<%= p.title %>" <%- (typeof eager !== 'undefined' && eager) ? (eager === 'high' ? 'fetchpriority="high"' : '') : 'loading="lazy" decoding="async"' %> width="600" height="600">
     <% if (p.badge) { %><span class="pill pill--<%= p.badge %>"><%= t('product.badges.' + p.badge) %></span><% } %>
   </a>
   <div class="pcard__body">
@@ -11,7 +11,7 @@
         <% if (p.minPrice) { %><strong><%= money(p.minPrice) %></strong><% } else { %><strong><%= t('store.contact') %></strong><% } %>
       </div>
       <% if (p.minPrice) { %>
-        <button class="pcard__buy" type="button" data-add-to-cart data-pid="<%= p.id %>" data-vi="0" aria-label="<%= t('store.add') %>: <%= p.title %>" title="<%= t('store.add') %>"><%- icon('cart', '', 16) %><span><%= t('store.choose') %></span></button>
+        <button class="pcard__buy" type="button" data-add-to-cart data-pid="<%= p.id %>" data-vi="0" aria-label="<%= t('store.choose') %>: <%= p.title %>" title="<%= t('store.add') %>"><%- icon('cart', '', 16) %><span><%= t('store.choose') %></span></button>
       <% } else { %>
         <a class="pcard__buy" href="<%= url('/quote?product=' + encodeURIComponent(p.title.split('—')[0].trim())) %>" aria-label="<%= t('store.contact') %>: <%= p.title %>" title="<%= t('store.contact') %>"><%- icon('tag', '', 18) %></a>
       <% } %>

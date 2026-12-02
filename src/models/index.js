@@ -57,7 +57,40 @@ function localizeProduct(row, locale) {
     minPrice: prices.length ? Math.min(...prices) : 0,
     imageSrc: imageUrl(row.image, `/pack/${row.slug}.svg${ver(row)}`),
     galleryList: parseJSON(row.gallery, []).map((g) => imageUrl(g)),
+    imageSet: spSet(row.image),
+    shopGallery: shopGallery(row.slug),
   };
+}
+
+/** Ảnh sản phẩm /images/sp/<slug>.webp (800px) có bản 400px cho thẻ trên điện thoại. */
+function spSet(image) {
+  const m = /^(\/images\/sp\/[a-z0-9-]+)\.webp$/.exec(image || '');
+  if (!m || !require('fs').existsSync(`${PUBLIC_DIR}${m[1]}-400.webp`)) return '';
+  return `${m[1]}-400.webp 400w, ${m[1]}.webp 800w`;
+}
+
+/** Bộ 5 ảnh public/shopee/<NN-slug>/ (bản WebP 800px + 160px trong web/, ảnh gốc 1200px để phóng to). */
+const GALLERY_LABELS = { cover: 'Ảnh sản phẩm', 'mockup-bao': 'Bao bì', 'mockup-bo': 'Trọn bộ quy cách', 'nhan-mat-truoc': 'Nhãn mặt trước', 'nhan-mat-sau': 'Nhãn mặt sau', 'nhan-huong-dan-su-dung': 'Hướng dẫn sử dụng', 'nhan-cong-dung-thanh-phan': 'Công dụng – thành phần', 'nhan-toan-bo': 'Toàn bộ nhãn' };
+let galleryIndex = null;
+function shopGallery(slug) {
+  if (!galleryIndex) {
+    galleryIndex = new Map();
+    const fs = require('fs'); const dir = `${PUBLIC_DIR}/shopee`;
+    if (fs.existsSync(dir)) {
+      for (const d of fs.readdirSync(dir)) {
+        const m = /^\d{2}-([a-z0-9-]+)$/.exec(d);
+        if (!m || !fs.existsSync(`${dir}/${d}/web`)) continue;
+        const items = fs.readdirSync(`${dir}/${d}`).filter((f) => /^0[1-5]-[a-z0-9-]+\.jpg$/.test(f)).sort()
+          .filter((f) => fs.existsSync(`${dir}/${d}/web/${f.replace('.jpg', '-800.webp')}`))
+          .map((f) => {
+            const b = f.replace('.jpg', ''); const key = b.slice(3);
+            return { src: `/shopee/${d}/web/${b}-800.webp`, thumb: `/shopee/${d}/web/${b}-160.webp`, full: `/shopee/${d}/${f}`, label: GALLERY_LABELS[key] || '' };
+          });
+        if (items.length) galleryIndex.set(m[1], items);
+      }
+    }
+  }
+  return galleryIndex.get(slug) || [];
 }
 
 /** Cover images made by scripts/covers (3840/1920/1280/640 px); older posts keep their own cover or the SVG fallback. */

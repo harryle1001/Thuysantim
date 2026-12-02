@@ -11,6 +11,7 @@ const policies = require('../content/policies');
 const { insertFigures } = require('../services/illustrations');
 const { parseDosage } = require('../utils/dosage');
 const SEO = require('../content/seo');
+const bundles = require('../content/bundles');
 
 const router = express.Router({ mergeParams: true });
 
@@ -73,8 +74,9 @@ router.get('/products', async (req, res) => {
   const kw = catLoc ? SEO.category(cat.slug, L) : !species ? SEO.page('products', L) : null;
   seoKw(res, kw, catTitle || t('seo.productsTitle'), catLoc ? catLoc.desc : t('seo.productsDesc'), { noindex: Boolean(q || sort || form) });
   const catSeo = catLoc ? SEO.category(cat.slug, L) : null;
+  const kits = !category && !species && !form && !q ? await bundles.list(L) : [];
   const catDiseases = catSeo ? (await M.diseases.all()).filter((d) => catSeo.diseases.includes(d.slug)).map((d) => M.localizeDisease(d, L)) : [];
-  res.render('pages/products', { page: 'products', categories: cats.map((c) => M.localizeCategory(c, L)), items, filters: { category, species, form, q, sort }, currentCategory: catLoc, catSeo, catDiseases });
+  res.render('pages/products', { page: 'products', bundles: kits, categories: cats.map((c) => M.localizeCategory(c, L)), items, filters: { category, species, form, q, sort }, currentCategory: catLoc, catSeo, catDiseases });
 });
 
 // Instant search suggestions (accent-insensitive: "tom" finds "tôm")
@@ -123,7 +125,8 @@ router.get('/products/:slug', async (req, res, next) => {
   const pSeo = SEO.product(row.slug, L);
   seoKw(res, pSeo, `${product.title} | Thủy Sản Tím`, req.locale !== 'vi' ? product.summaryText.slice(0, 165) : metaDesc.length > 165 ? metaDesc.slice(0, 162).replace(/\s+\S*$/, '') + '…' : metaDesc, { image: `${res.locals.config.baseUrl}${product.imageSrc}`, type: 'product' });
   const doseRules = parseDosage(H.tr(row.dosage, 'vi'), product.dosageText);
-  res.render('pages/product', { page: 'products', product, doseRules, pSeo, related: related.map((p) => M.localizeProduct(p, L)), diseases, guides: guides.map((p) => M.localizePost(p, L)) });
+  const productBundles = await bundles.list(L, row.slug);
+  res.render('pages/product', { page: 'products', product, doseRules, pSeo, bundles: productBundles, related: related.map((p) => M.localizeProduct(p, L)), diseases, guides: guides.map((p) => M.localizePost(p, L)) });
 });
 
 /* ---------------- Diseases ---------------- */

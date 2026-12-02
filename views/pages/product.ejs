@@ -1,7 +1,10 @@
 <%
   const company = settings.company || {};
   const first = product.variantList[0] || { label: '', price: 0 };
-  const images = [product.imageSrc].concat(product.galleryList || []);
+  const shortTitle = product.title.split('—')[0].trim();
+  const images = [{ src: product.imageSrc, thumb: product.imageSrc, full: product.imageSrc, label: '' }]
+    .concat((product.galleryList || []).map(function (g) { return { src: g, thumb: g, full: g, label: '' }; }))
+    .concat(product.shopGallery || []);
   let jsonld = {
     '@context': 'https://schema.org', '@type': 'Product', name: product.title, sku: product.sku, image: config.baseUrl + product.imageSrc,
     url: config.baseUrl + url('/products/' + product.slug),
@@ -38,12 +41,13 @@
     <div class="pd" data-product>
       <div class="pd__gallery">
         <div class="pd__main">
-          <button type="button" class="pd__zoom" data-zoom aria-label="<%= t('product.zoom') %>"><img data-gallery-main src="<%= product.imageSrc %>" alt="<%= product.title %>" width="600" height="600" fetchpriority="high"></button>
+          <button type="button" class="pd__zoom" data-zoom data-full="<%= images[0].full %>" aria-label="<%= t('product.zoom') %>"><img data-gallery-main src="<%= product.imageSrc %>" alt="<%= product.title %>" width="600" height="600" fetchpriority="high"></button>
+          <% if (images.length > 1) { %><span class="pd__count" aria-hidden="true"><b data-gallery-i>1</b>/<%= images.length %></span><% } %>
           <% if (product.badge) { %><span class="pill pill--<%= product.badge %>"><%= t('product.badges.' + product.badge) %></span><% } %>
         </div>
         <% if (images.length > 1) { %>
           <div class="pd__thumbs">
-            <% images.forEach(function (src, i) { %><button type="button" data-thumb="<%= src %>" class="<%= i === 0 ? 'is-active' : '' %>" aria-label="Image <%= i + 1 %>"><img src="<%= src %>" alt="<%= product.title.split('—')[0].trim() %> – ảnh <%= i + 1 %>" loading="lazy" decoding="async" width="600" height="600"></button><% }) %>
+            <% images.forEach(function (g, i) { %><button type="button" data-thumb="<%= g.src %>" data-full="<%= g.full %>" class="<%= i === 0 ? 'is-active' : '' %>" aria-label="<%= g.label || ('Ảnh ' + (i + 1)) %>"><img src="<%= g.thumb %>" alt="<%= shortTitle %> – <%= (g.label || ('ảnh ' + (i + 1))).toLowerCase() %>" loading="lazy" decoding="async" width="160" height="160"></button><% }) %>
           </div>
         <% } %>
       </div>
@@ -66,6 +70,7 @@
             <% }) %>
           </div>
           <div class="pd__price" data-price aria-live="polite"><%= first.price ? money(first.price) : t('product.requestQuote') %></div>
+          <% if (product.minPrice && (settings.payments || {}).cod !== false) { %><div class="codtag codtag--inline"><%- icon('truck', '', 18) %> <%= t('ux.cod') %></div><% } %>
           <% if (product.minPrice) { %>
             <div class="pd__buy">
               <div class="qty">
@@ -93,6 +98,12 @@
           <div><dt><%= t('product.sku') %></dt><dd><%= product.sku %></dd></div>
         </dl>
 
+        <% if (bundles.length) { %>
+          <div class="pd__kits">
+            <span class="pd__label"><%= t('ux.bundle.inThis') %></span>
+            <% bundles.forEach(function (b) { %><%- include('../partials/bundle-card', { b, level: 'h2' }) %><% }) %>
+          </div>
+        <% } %>
         <ul class="perks">
           <% L.product.perks.forEach(function (pk, i) { %><li><%- icon(['headset', 'truck', 'badge', 'tag'][i], '', 18) %> <%= pk %></li><% }) %>
         </ul>
@@ -200,6 +211,8 @@
 <% } else { %>
 <div class="buybar" data-buybar>
   <div class="buybar__price"><small><%= product.title.split('—')[0].trim() %></small><span data-bar-price><%= first.price ? money(first.price) : '' %></span></div>
+  <a class="buybar__ic" href="tel:<%= (company.hotline || '').replace(/\s/g, '') %>" aria-label="<%= t('common.callNow') %>"><%- icon('phone', '', 20) %></a>
+  <% if (company.zalo) { %><a class="buybar__ic buybar__ic--zalo" href="https://zalo.me/<%= company.zalo %>" target="_blank" rel="noopener" aria-label="<%= t('common.chatZalo') %>">Zalo</a><% } %>
   <button class="btn btn--primary" type="button" data-add-to-cart data-pid="<%= product.id %>" data-vi="0"><%- icon('cart', '', 18) %> <%= t('product.addToCart') %></button>
 </div>
 <% } %>
