@@ -68,16 +68,22 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ThuySanTim@2026';
   ok(p.url().includes('/en/order/'), 'COD order placed (EN)');
 
   // 5. Contact form (ZH) + callback ajax
-  await p.goto(`${B}/zh/contact`);
+  // Trang liên hệ nhúng Google Maps: chỉ chờ DOM, không chờ iframe ngoài (CI mạng chậm làm "load" kéo dài)
+  await p.goto(`${B}/zh/contact`, { waitUntil: 'domcontentloaded' });
   await p.fill('#c-name', '王先生');
   await p.fill('#c-phone', '0988777666');
   await p.fill('#c-msg', '想了解经销政策');
-  await Promise.all([p.waitForNavigation(), p.click('.form-card button[type=submit]')]);
+  // Chờ trang GET sau chuyển hướng 302 từ POST /zh/inquiry
+  const [backRes] = await Promise.all([
+    p.waitForResponse((r) => { const from = r.request().redirectedFrom(); return Boolean(from && from.method() === 'POST' && from.url().endsWith('/zh/inquiry')); }),
+    p.click('.form-card button[type=submit]'),
+  ]);
+  await p.waitForLoadState('domcontentloaded');
   // Chờ trang sau chuyển hướng hiện toast; nếu sai, in URL + nội dung toast để biết nguyên nhân
   const flash = p.locator('[data-toast]');
   await flash.waitFor({ state: 'attached', timeout: 8000 }).catch(() => {});
   const flashCls = (await flash.getAttribute('class').catch(() => '')) || '';
-  ok(flashCls.includes('toast--success'), `contact form success toast (ZH)${flashCls.includes('toast--success') ? '' : ` → url=${p.url()} class="${flashCls}" text="${((await flash.textContent().catch(() => '')) || '').trim()}"`}`);
+  ok(flashCls.includes('toast--success'), `contact form success toast (ZH)${flashCls.includes('toast--success') ? '' : ` → url=${p.url()} class="${flashCls}" text="${((await flash.textContent().catch(() => '')) || '').trim()}" back=${backRes.status()} name="${await p.inputValue('#c-name').catch(() => '?')}"`}`);
   await p.goto(`${B}/vi`);
   await p.fill('#cta-name', 'Chị Lan');
   await p.fill('#cta-phone', '0911222333');
