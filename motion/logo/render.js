@@ -44,10 +44,10 @@ const ff = a => execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...a], { std
       const inp = ['-framerate', String(FPS), '-i', path.join(dir, 'f%04d.png')];
       const name = `thuysantim-logo-${o === 'h' ? '1920x1080' : '1080x1920'}`;
       if (!alpha) {
-        ff([...inp, '-c:v', 'libx264', '-preset', 'slow', '-crf', '14', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(OUT, name + '.mp4')]);
+        ff([...inp, '-c:v', 'h264_nvenc', '-preset', 'p6', '-cq', '14', '-b:v', '0', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(OUT, name + '.mp4')]);
         if (o === 'h') ff(['-i', path.join(dir, `f${String(N).padStart(4, '0')}.png`), path.join(OUT, 'poster-1920x1080.jpg')]);
       } else {
-        ff([...inp, '-c:v', 'libvpx-vp9', '-pix_fmt', 'yuva420p', '-b:v', '0', '-crf', '24', '-row-mt', '1', '-auto-alt-ref', '0', path.join(OUT, name + '-alpha.webm')]);
+        ff([...inp, '-c:v', 'libvpx-vp9', '-pix_fmt', 'yuva420p', '-b:v', '0', '-cq', '24', '-b:v', '0', '-row-mt', '1', '-auto-alt-ref', '0', path.join(OUT, name + '-alpha.webm')]);
         ff([...inp, '-c:v', 'prores_ks', '-profile:v', '4444', '-pix_fmt', 'yuva444p10le', '-vendor', 'apl0', path.join(OUT, name + '-alpha.mov')]);
       }
       fs.rmSync(dir, { recursive: true, force: true });

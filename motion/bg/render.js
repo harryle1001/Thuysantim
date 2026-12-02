@@ -27,7 +27,7 @@ fs.mkdirSync(OUT, { recursive: true });
     }
     await p.close();
     execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(dir, 'f%04d.png'),
-      '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(OUT, name + '.mp4')]);
+      '-c:v', 'h264_nvenc', '-preset', 'p6', '-cq', '17', '-b:v', '0', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(OUT, name + '.mp4')]);
     fs.rmSync(dir, { recursive: true, force: true }); console.log('done', name);
   }
   await b.close(); fs.rmSync(TMP, { recursive: true, force: true });

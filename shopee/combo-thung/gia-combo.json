@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "mix-79",
+    "ten": "MIX 79",
+    "cd": "Khoáng tạt ao",
+    "thung": "Thùng 5 gói × 5 kg",
+    "gia": 675000,
+    "moi": 472500,
+    "so": 5,
+    "dv": "gói"
+  },
+  {
+    "slug": "vita-c-tat-new",
+    "ten": "VITA C TAT NEW",
+    "cd": "Vitamin C tạt, chống sốc",
+    "thung": "Thùng 5 gói × 5 kg",
+    "gia": 1050000,
+    "moi": 735000,
+    "so": 5,
+    "dv": "gói"
+  },
+  {
+    "slug": "clear-12h",
+    "ten": "CLEAR 12H",
+    "cd": "Vi sinh xử lý đáy, nhớt bạt",
+    "thung": "Thùng 30 gói × 227 g",
+    "gia": 9405000,
+    "moi": 6583500,
+    "so": 30,
+    "dv": "gói"
+  },
+  {
+    "slug": "liver-max",
+    "ten": "LIVER - MAX",
+    "cd": "Hỗ trợ bồi bổ gan",
+    "thung": "Thùng 20 chai × 1 lít",
+    "gia": 5280000,
+    "moi": 3696000,
+    "so": 20,
+    "dv": "chai"
+  },
+  {
+    "slug": "ben-copper-500",
+    "ten": "BEN COPPER 500",
+    "cd": "Xử lý tảo, ổn định màu nước",
+    "thung": "Thùng 20 chai × 1 lít",
+    "gia": 12870000,
+    "moi": 9009000,
+    "so": 20,
+    "dv": "chai"
+  },
+  {
+    "slug": "nb-biobest",
+    "ten": "NB BIOBEST",
+    "cd": "Lợi khuẩn trộn thức ăn",
+    "thung": "Thùng 30 gói × 500 g",
+    "gia": 6435000,
+    "moi": 4504500,
+    "so": 30,
+    "dv": "gói"
+  }
+]
