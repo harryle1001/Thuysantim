@@ -72,13 +72,13 @@ Hiểu được các điều kiện này, bà con có thể chủ động chuẩ
 
 ### 4. Hỗ trợ đường ruột và gan cho cá
 Bổ sung lợi khuẩn và chất hỗ trợ gan vào thức ăn giúp cá tiêu hóa tốt, không thay thế được việc chẩn đoán và điều trị bệnh:
-- **US LACTO** (lợi khuẩn *Bacillus* trộn thức ăn, nhãn ghi công dụng cho tôm, cá): giúp cá tiêu hóa, hấp thu thức ăn tốt; liều và cách trộn theo hướng dẫn trên bao bì.
-- **HEPALIVER-FS** (sorbitol, methionine, betaine; nhãn ghi công dụng cho tôm, cá): hỗ trợ bồi bổ gan; dùng theo hướng dẫn trên bao bì.
+- **BIOTIC 99** (lợi khuẩn *Bacillus* dạng nước trộn thức ăn, nhãn ghi công dụng cho tôm, cá): giúp cá tiêu hóa, hấp thu thức ăn tốt; liều và cách trộn theo hướng dẫn trên bao bì.
+- **LIVER - MAX** (sorbitol, methionine, betaine; nhãn ghi công dụng cho tôm, cá): hỗ trợ bồi bổ gan; dùng theo hướng dẫn trên bao bì.
 
 Cách trộn chế phẩm vào thức ăn cho đều và ít thất thoát được hướng dẫn trong bài [cách trộn thuốc, chế phẩm vào thức ăn](/vi/blog/cach-tron-thuoc-che-pham-vao-thuc-an-cho-tom); phần lớn nguyên tắc dùng được cho cả thức ăn viên của cá.
 
 ### 5. Vắc-xin
-Tại Việt Nam, Cục Thú y đã cấp phép vắc-xin tiêm cho cá tra phòng bệnh do *Edwardsiella ictaluri* và *Aeromonas hydrophila*. Vắc-xin phải tiêm cho từng con, tốn công và chi phí, nên chưa được áp dụng rộng rãi ở hộ nuôi nhỏ. Bà con muốn áp dụng nên hỏi cơ sở cung cấp giống và cán bộ thú y địa phương.
+Tại Việt Nam, Cục Thú y (nay là Cục Chăn nuôi và Thú y) đã cấp phép vắc-xin tiêm cho cá tra phòng bệnh do *Edwardsiella ictaluri* và *Aeromonas hydrophila*. Vắc-xin phải tiêm cho từng con, tốn công và chi phí, nên chưa được áp dụng rộng rãi ở hộ nuôi nhỏ. Bà con muốn áp dụng nên hỏi cơ sở cung cấp giống và cán bộ thú y địa phương.
 
 ## Khi ao đã có cá bệnh
 1. **Giảm hoặc ngưng cho ăn** vài cữ khi cá bỏ ăn nhiều, tránh thức ăn thừa.
@@ -117,7 +117,7 @@ Dấu hiệu gợi ý là đốm trắng nhỏ trên gan, thận, tỳ tạng kh
 Không nên. Kháng sinh chỉ dùng khi có chẩn đoán và kê đơn của cán bộ thú y thủy sản, đúng loại được phép và đúng thời gian ngưng thuốc. Dùng tùy tiện làm vi khuẩn kháng thuốc và có nguy cơ tồn dư trong sản phẩm.
 
 ### Men vi sinh, chế phẩm bổ gan có chữa được bệnh gan thận mủ không?
-Không. Lợi khuẩn như US LACTO và chế phẩm hỗ trợ gan như HEPALIVER-FS chỉ giúp cá tiêu hóa tốt, hỗ trợ sức khỏe chung. Chúng không thay thế chẩn đoán và phác đồ điều trị.
+Không. Lợi khuẩn như BIOTIC 99 và chế phẩm hỗ trợ gan như LIVER - MAX chỉ giúp cá tiêu hóa tốt, hỗ trợ sức khỏe chung. Chúng không thay thế chẩn đoán và phác đồ điều trị.
 
 ### Ao vừa bị bệnh xong, vụ sau cần làm gì?
 Sau thu hoạch nên nạo vét bùn đáy, phơi ao, bón vôi theo hướng dẫn kỹ thuật, xử lý nước kỹ trước khi thả giống mới, chọn giống tốt và thả mật độ hợp lý.
@@ -135,8 +135,8 @@ Sau thu hoạch nên nạo vét bùn đáy, phơi ao, bón vôi theo hướng d�
 Cá rô phi được xem là loài dễ nuôi, chịu được môi trường khắc nghiệt. Nhưng chính vì thế nhiều ao nuôi dày, ít thay nước, và khi mùa nóng đến, bệnh liên cầu khuẩn có thể làm chết cá rải rác kéo dài, thậm chí chết nhiều ở cá lớn sắp thu hoạch.
 
 ## Tác nhân gây bệnh
-- **Streptococcus agalactiae:** tác nhân phổ biến nhất trên cá rô phi. Có các biotype khác nhau; theo Global Seafood Alliance, biotype 1 gây bệnh ở cá từ nhỏ đến lớn, còn biotype 2 chủ yếu gây bệnh ở **cá lớn**.
-- **Streptococcus iniae:** cũng gây bệnh trên cá rô phi và nhiều loài cá nước ấm khác.
+- ***Streptococcus agalactiae*:** tác nhân phổ biến nhất trên cá rô phi. Có các biotype khác nhau; theo Global Seafood Alliance, biotype 1 gây bệnh ở cá từ nhỏ đến lớn, còn biotype 2 chủ yếu gây bệnh ở **cá lớn**.
+- ***Streptococcus iniae*:** cũng gây bệnh trên cá rô phi và nhiều loài cá nước ấm khác.
 
 Hai loài này, và cả hai biotype của *S. agalactiae*, gây triệu chứng gần giống nhau nên không phân biệt được bằng mắt thường. Muốn chọn đúng vắc-xin hay thuốc, cần xét nghiệm định danh tại phòng thí nghiệm.
 
@@ -175,10 +175,10 @@ Các tổng quan khoa học về bệnh do *S. agalactiae* trên cá rô phi nê
 - **Tăng sục khí** vào ban đêm và những ngày âm u.
 - **Hạn chế đánh bắt, san cá** vào lúc trời nóng; nếu bắt buộc, làm vào sáng sớm và thao tác nhẹ nhàng.
 - **Giữ nước sạch:** thay một phần nước từ nguồn đã xử lý nếu có điều kiện, hạn chế tích tụ đáy.
-- **Khi khí độc cao:** **SUPER YUCCA** (dịch chiết *Yucca schidigera*) có công dụng hấp thu khí độc NH3 theo nhãn: định kỳ 1 lít/5.000 m³ nước, 7 ngày/lần; khi khí độc cao 1 lít/3.000 m³ nước. Hòa với nước sạch, tạt đều lúc sáng sớm hoặc chiều mát và mở quạt.
+- **Khi khí độc cao:** **VH-YUCCA C** (saponin chiết từ *Yucca schidigera*) có công dụng hấp thu khí độc NH3 trong ao nuôi thủy sản theo nhãn: định kỳ 1 lít/4.000 - 6.000 m³ nước, 7 ngày/lần; khi khí độc cao 1 lít/3.000 - 4.000 m³ nước. Pha loãng với 20 lít nước rồi tạt đều khắp ao, mở quạt.
 
 ### Hỗ trợ sức khỏe đường ruột
-- **US LACTO** (lợi khuẩn trộn thức ăn) giúp cá tiêu hóa, hấp thu thức ăn tốt; liều dùng theo hướng dẫn trên bao bì.
+- **BIOTIC 99** (lợi khuẩn dạng nước trộn thức ăn, nhãn ghi dùng cho tôm cá) giúp cá tiêu hóa, hấp thu thức ăn tốt; theo nhãn trộn 3 ml/kg thức ăn, 3 - 4 lần/ngày; không dùng chung với acid hữu cơ và kháng sinh.
 - **AMIN CARE** (đạm cá, acid amin) giúp cá ham ăn, bắt mồi tốt hơn sau giai đoạn stress. Liều theo hồ sơ tiêu chuẩn cơ sở của sản phẩm: trộn 3–5 ml/kg thức ăn, 3 lần/ngày; khi bắt mồi kém, chậm lớn có thể tăng gấp đôi trong 3–5 ngày rồi trở lại liều thường.
 
 Chế phẩm dinh dưỡng chỉ hỗ trợ, không chữa được bệnh do vi khuẩn.
@@ -230,7 +230,7 @@ Cá rô phi (*Oreochromis niloticus* và các dòng lai, trong đó có cá đi�
 ## Thông số môi trường tham khảo cho cá rô phi
 | Chỉ tiêu | Khoảng tham khảo | Ghi chú |
 |---|---|---|
-| Nhiệt độ | Lớn tốt khoảng 27–32 °C | Ở 20–22 °C tốc độ lớn chỉ còn khoảng 30%; khoảng 11–12 °C cá có thể chết |
+| Nhiệt độ | Lớn tốt khoảng 27–32 °C | Ở 20–22 °C cá lớn chậm rõ rệt, ăn ít; khoảng 11–12 °C cá có thể chết |
 | Oxy hòa tan | Tốt nhất trên khoảng 5 mg/L | Dưới khoảng 3,5 mg/L cá chậm lớn; dưới 3 mg/L nên ngưng cho ăn |
 | pH | Tốt nhất khoảng 7–8 | Cá lớn chậm hơn rõ ở pH 6 và pH 9; theo dõi dao động sáng chiều |
 | NH3 | Càng thấp càng tốt | Nhiệt độ, pH cao làm NH3 độc hơn |
@@ -267,14 +267,14 @@ Thả càng dày, rủi ro thiếu oxy và bệnh liên cầu khuẩn mùa nóng
 - **Số cữ ăn:** cá dưới 20 g khoảng 4 cữ/ngày, cá lớn 2–3 cữ/ngày.
 - **Quan sát khi cho ăn:** cho ăn ở vị trí cố định, rải từ từ; cá ăn hết trong khoảng 15–30 phút là vừa. Nếu thức ăn nổi còn nhiều, giảm ở cữ sau.
 
-Bổ sung lợi khuẩn vào thức ăn giúp cá tiêu hóa tốt, ví dụ **US LACTO** dùng theo hướng dẫn trên bao bì. Khi cá biếng ăn sau những ngày thời tiết xấu, có thể dùng **AMIN CARE** (đạm cá, acid amin) theo hồ sơ tiêu chuẩn cơ sở: 3–5 ml/kg thức ăn, 3 lần/ngày.
+Bổ sung lợi khuẩn vào thức ăn giúp cá tiêu hóa tốt, ví dụ **BIOTIC 99** (nhãn ghi dùng cho tôm cá) trộn 3 ml/kg thức ăn, 3 - 4 lần/ngày theo nhãn. Khi cá biếng ăn sau những ngày thời tiết xấu, có thể dùng **AMIN CARE** (đạm cá, acid amin) theo hồ sơ tiêu chuẩn cơ sở: 3–5 ml/kg thức ăn, 3 lần/ngày.
 
 ## Bước 5: Quản lý nước hằng ngày
 - **Sáng sớm:** quan sát cá có nổi đầu không, đo oxy nếu có máy. Xem bài [cá nổi đầu thiếu oxy](/vi/blog/ca-noi-dau-thieu-oxy-nguyen-nhan-cach-xu-ly).
 - **Chiều:** đo nhiệt độ, pH; quan sát màu nước.
 - **Hằng tuần:** đo NH3, NO2; ước lượng cỡ cá để chỉnh lượng ăn.
 - **Thay nước:** theo FAO, ao bán thâm canh thường thay khoảng 5–15% thể tích mỗi ngày để giữ oxy; ao không thay được nước hằng ngày thì cần quạt nước và giảm mật độ.
-- **Khi khí độc NH3 cao:** giảm ăn, tăng sục khí; có thể dùng **SUPER YUCCA** 1 lít/3.000 m³ nước theo nhãn.
+- **Khi khí độc NH3 cao:** giảm ăn, tăng sục khí; có thể dùng **VH-YUCCA C** 1 lít/3.000 - 4.000 m³ nước theo nhãn (pha loãng với 20 lít nước rồi tạt đều).
 
 Cách đo các chỉ tiêu bằng test kit (pH, NH3, NO2) làm tương tự hướng dẫn trong bài [cách đo chỉ tiêu nước bằng test kit](/vi/blog/cach-do-chi-tieu-nuoc-ao-tom-bang-test-kit).
 
@@ -360,7 +360,7 @@ Một nghiên cứu ương cá lóc của Đại học Cần Thơ dùng thức �
 - **Không cho ăn dư:** thức ăn thừa ở mật độ cao làm NH3 tăng nhanh.
 - **Giảm ăn khi trời mưa lạnh, nước xấu** hoặc khi cá có dấu hiệu bệnh.
 
-Bổ sung lợi khuẩn **US LACTO** (liều theo hướng dẫn trên bao bì) giúp cá tiêu hóa, hấp thu thức ăn tốt. Khi cá giảm ăn sau đợt thời tiết xấu, **AMIN CARE** (đạm cá, mùi tanh hấp dẫn) có thể trộn 3–5 ml/kg thức ăn, 3 lần/ngày theo hồ sơ tiêu chuẩn cơ sở của sản phẩm. Nuôi dày, ăn nhiều đạm thì gan cá làm việc nhiều; có thể dùng **HEPALIVER-FS** hỗ trợ gan theo hướng dẫn trên bao bì.
+Bổ sung lợi khuẩn **NB BIOBEST** (theo nhãn: trộn 10 g/kg thức ăn, 2–3 lần/ngày; hòa nước sạch, trộn đều, để 15 phút rồi cho ăn) giúp hỗ trợ tiêu hóa, hấp thu thức ăn. Khi cá giảm ăn sau đợt thời tiết xấu, **AMIN CARE** (đạm cá, mùi tanh hấp dẫn) có thể trộn 3–5 ml/kg thức ăn, 3 lần/ngày theo hồ sơ tiêu chuẩn cơ sở của sản phẩm. Nuôi dày, ăn nhiều đạm thì gan cá làm việc nhiều; có thể dùng **LIVER - MAX** hỗ trợ bồi bổ gan (theo nhãn: trộn 10 ml/kg thức ăn, 3–4 lần/ngày; khi gan yếu 20 ml/kg, 2–3 lần/ngày).
 
 Cách tính lượng ăn theo trọng lượng đàn cá xem bài [cách tính lượng thức ăn cho cá nuôi ao](/vi/blog/cach-tinh-luong-thuc-an-cho-ca-nuoi-ao).
 
@@ -372,7 +372,7 @@ Cách tính lượng ăn theo trọng lượng đàn cá xem bài [cách tính l
 ## Quản lý nước
 - **Bể bạt:** thay nước thường xuyên, xả cặn đáy hằng ngày khi mật độ cao.
 - **Ao đất:** thay nước định kỳ từ nguồn đã lắng lọc, hạn chế để thức ăn thừa tích tụ.
-- **Theo dõi NH3, NO2, pH** hằng tuần, tăng tần suất khi cá lớn và ăn nhiều. Khi khí độc cao, giảm ăn, thay nước; có thể dùng **SUPER YUCCA** để hấp thu NH3 theo nhãn (khi khí độc cao 1 lít/3.000 m³ nước).
+- **Theo dõi NH3, NO2, pH** hằng tuần, tăng tần suất khi cá lớn và ăn nhiều. Khi khí độc cao, giảm ăn, thay nước; có thể dùng **VH-YUCCA C** để hấp thu NH3 theo nhãn (khi khí độc cao 1 lít/3.000–4.000 m³ nước, pha loãng với 20 lít nước rồi tạt đều).
 - Mùi hôi, nước đục, cá bơi lờ đờ là dấu hiệu cần xử lý ngay.
 
 ## Phòng bệnh trên cá lóc
@@ -471,7 +471,7 @@ Nếu đã tăng sục khí mà cá vẫn nổi đầu, cần kiểm tra mang v�
 4. **Không dùng hóa chất diệt tảo, thuốc sát trùng** trong lúc cá đang nổi đầu.
 5. **Theo dõi liên tục** đến khi trời sáng hẳn và oxy tăng lại.
 
-Khi khí độc NH3 cao đi kèm, sau khi đã đảm bảo sục khí, có thể dùng **SUPER YUCCA** (hấp thu khí độc NH3 theo nhãn): khi khí độc cao dùng 1 lít/3.000 m³ nước, hòa với nước sạch rồi tạt đều khắp ao, mở quạt cho sản phẩm phân tán đều. Cách tính thể tích nước để dùng đúng liều xem bài [cách tính thể tích nước ao](/vi/blog/cach-tinh-the-tich-nuoc-ao-nuoi-tom).
+Khi khí độc NH3 cao đi kèm, sau khi đã đảm bảo sục khí, có thể dùng **VH-YUCCA C** (hấp thu khí độc NH3 theo nhãn): khi khí độc cao dùng 1 lít/3.000–4.000 m³ nước, pha loãng với 20 lít nước rồi tạt đều khắp ao, mở quạt cho sản phẩm phân tán đều. Cách tính thể tích nước để dùng đúng liều xem bài [cách tính thể tích nước ao](/vi/blog/cach-tinh-the-tich-nuoc-ao-nuoi-tom).
 
 ## Phòng ngừa thiếu oxy
 - **Bố trí đủ quạt, máy sục khí** theo mật độ nuôi; chạy nhiều hơn vào ban đêm, ngày âm u.
@@ -525,7 +525,7 @@ Ký sinh trùng ít khi tự giết chết cá lớn khỏe mạnh, nhưng chún
 |---|---|---|---|
 | Trùng bánh xe (*Trichodina*) | Da, mang | Cá tách đàn, bơi lờ đờ, cọ mình; da sẫm màu, mang nhợt, nhiều nhớt; gây chết nhiều ở giai đoạn ương | Quanh năm, nặng khi thời tiết thất thường; ao dày, nước bẩn |
 | Trùng loa kèn (*Epistylis*) | Da, vây | Đám lông trắng nhỏ trên da, vây | Tương tự trùng bánh xe |
-| Trùng quả dưa (*Ichthyophthirius*), bệnh đốm trắng | Da, mang | Nhiều chấm trắng nhỏ dưới 1 mm trên da, mang; cá bơi chậm | Nhiệt độ nước khoảng 25–28 °C; cá giống chết nhiều trong 5–7 ngày |
+| Trùng quả dưa (*Ichthyophthirius*), bệnh đốm trắng | Da, mang | Nhiều chấm trắng nhỏ dưới 1 mm trên da, mang; cá bơi chậm | Nước mát, khoảng 15–25 °C (hay bùng phát mùa lạnh, chuyển mùa); cá giống chết nhiều trong 5–7 ngày |
 | Sán lá mang (*Dactylogyrus*, *Thaparocleidus*) | Mang | Mang sưng, nhợt, nhiều nhớt; cá bơi chậm trên mặt nước, kém ăn | Nặng vào mùa mưa, thời tiết mát |
 
 Các mô tả trên tổng hợp từ FAO và Global Seafood Alliance (bài về các bệnh thường gặp trên cá tra nuôi ở Việt Nam). Bảng chỉ để nhận diện ban đầu; muốn biết chắc phải soi mẫu.
@@ -567,7 +567,7 @@ Ký sinh trùng ở da và mang có nhiều cách xử lý, nhưng mỗi cách �
 - **Soi kiểm tra định kỳ** da, mang (ví dụ mỗi 1–2 tuần, và ngay khi thời tiết thay đổi).
 - **Sát trùng nước định kỳ** theo hướng dẫn kỹ thuật: **VH-DIO 99** liều định kỳ theo hồ sơ tiêu chuẩn cơ sở là 1 lít/6.000–9.000 m³ nước, 10–15 ngày/lần; ngưng sử dụng 7–10 ngày trước thu hoạch. Sát trùng nước giúp giảm mầm bệnh trong nước, không thay thế việc xử lý ký sinh trùng đã bám trên cá.
 - **Không dùng chung dụng cụ** giữa các ao, sát trùng lưới, vợt sau khi dùng.
-- **Hỗ trợ đường ruột** cho cá bằng lợi khuẩn trộn ăn như **US LACTO** (liều theo hướng dẫn trên bao bì), giúp cá tiêu hóa tốt, ăn khỏe hơn.
+- **Hỗ trợ đường ruột** cho cá bằng lợi khuẩn trộn ăn như **NB BIOBEST** (theo nhãn: trộn 10 g/kg thức ăn, 2–3 lần/ngày), hỗ trợ tiêu hóa, hấp thu thức ăn.
 
 Cách so sánh các nhóm chất sát trùng (BKC, iodine, glutaraldehyde) xem bài [sát trùng nước ao nuôi](/vi/blog/sat-trung-nuoc-ao-nuoi-bkc-iodine-glutaraldehyde).
 
@@ -635,7 +635,7 @@ Tiếp ví dụ trên: cá 50 g, chọn khẩu phần 3,5%. Lượng ăn = 900 �
 ## Bước 3: Điều chỉnh theo điều kiện thực tế
 Khẩu phần trong bảng là cho điều kiện tốt. Cần giảm khi:
 
-- **Nhiệt độ thấp:** cá rô phi ở 20–22 °C chỉ lớn được khoảng 30% so với điều kiện tối ưu, ăn ít hơn nhiều. Trời lạnh kéo dài thì giảm lượng ăn tương ứng.
+- **Nhiệt độ thấp:** cá rô phi ở 20–22 °C lớn chậm rõ rệt so với điều kiện tối ưu (27–32 °C), ăn ít hơn nhiều. Trời lạnh kéo dài thì giảm lượng ăn tương ứng.
 - **Oxy thấp:** theo tổng quan của Abd El-Hack và cộng sự (2022), khi oxy hòa tan khoảng 3–5 mg/L nên giảm lượng ăn, và **ngưng cho ăn khi oxy từ 3 mg/L trở xuống**. Oxy giảm ngay sau khi cá ăn, nên tránh cho ăn lúc sáng sớm khi oxy thấp nhất. Xem bài [cá nổi đầu thiếu oxy](/vi/blog/ca-noi-dau-thieu-oxy-nguyen-nhan-cach-xu-ly).
 - **Trời mưa, âm u, nước xấu**, khí độc cao.
 - **Cá có dấu hiệu bệnh**, bỏ ăn.
@@ -659,9 +659,9 @@ FCR càng thấp nghĩa là càng ít thức ăn để có 1 kg cá. FCR phụ t
 ## Những cách giảm hao phí thức ăn
 - **Chọn thức ăn đúng cỡ viên và đúng độ đạm** theo giai đoạn. Theo FAO, thức ăn cho cá rô phi ương khoảng 30% đạm, nuôi thương phẩm khoảng 24–35% tùy hình thức nuôi.
 - **Bảo quản thức ăn nơi khô, thoáng**, kê cao khỏi nền, dùng hết bao đã mở trong thời gian ngắn. Thức ăn mốc gây hại cho gan cá. Nguyên tắc bảo quản tương tự bài [bảo quản thuốc, men vi sinh thủy sản](/vi/blog/bao-quan-thuoc-men-vi-sinh-thuy-san).
-- **Bổ sung lợi khuẩn** giúp cá tiêu hóa, hấp thu tốt hơn: **US LACTO** (nhãn ghi công dụng hỗ trợ tiêu hóa, giảm hệ số FCR), liều dùng theo hướng dẫn trên bao bì.
+- **Bổ sung lợi khuẩn** giúp cá tiêu hóa, hấp thu tốt hơn: **NB BIOBEST** (nhãn ghi công dụng hỗ trợ tiêu hóa và hấp thu thức ăn), trộn 10 g/kg thức ăn, 2–3 lần/ngày theo nhãn.
 - **Kích thích bắt mồi khi cá biếng ăn:** **AMIN CARE** (đạm cá, acid amin, mùi tanh hấp dẫn) trộn 3–5 ml/kg thức ăn, 3 lần/ngày theo hồ sơ tiêu chuẩn cơ sở của sản phẩm.
-- **Hỗ trợ gan khi cho ăn nhiều đạm, mật độ cao:** **HEPALIVER-FS** hoặc **LIVER - MAX** dùng theo hướng dẫn trên bao bì.
+- **Hỗ trợ gan khi cho ăn nhiều đạm, mật độ cao:** **LIVER - MAX** hoặc **VH-LIVER PRO** (theo nhãn: trộn 10 ml/kg thức ăn, 3–4 lần/ngày; khi gan yếu 20 ml/kg, 2–3 lần/ngày).
 
 Cách trộn chế phẩm vào thức ăn viên (hòa nước, trộn đều, để ráo trước khi cho ăn) xem bài [cách trộn thuốc, chế phẩm vào thức ăn](/vi/blog/cach-tron-thuoc-che-pham-vao-thuc-an-cho-tom).
 
@@ -740,7 +740,7 @@ Global Seafood Alliance nhận định **giảm mật độ nuôi và quản lý
 - Thả mật độ phù hợp với khả năng cấp, thay nước và sục khí của ao.
 - Không cho ăn dư; tính lượng ăn theo trọng lượng đàn cá (xem [cách tính lượng thức ăn cho cá nuôi ao](/vi/blog/cach-tinh-luong-thuc-an-cho-ca-nuoi-ao)).
 - Xử lý đáy, giảm chất hữu cơ. Vi sinh phân hủy mùn bã như **ROVAZYME** dùng 454 g/3.000 m³ nước, 5 ngày/lần theo nhãn.
-- Khi khí độc NH3 cao: giảm ăn, tăng sục khí; **SUPER YUCCA** dùng 1 lít/3.000 m³ nước theo nhãn.
+- Khi khí độc NH3 cao: giảm ăn, tăng sục khí; **VH-YUCCA C** dùng 1 lít/3.000–4.000 m³ nước khi khí độc cao theo nhãn (pha loãng với 20 lít nước rồi tạt đều).
 
 ### 3. Sát trùng nước đúng lúc
 - **Sát trùng nước cấp** ở ao lắng trước khi đưa vào ao nuôi.
@@ -750,14 +750,14 @@ Global Seafood Alliance nhận định **giảm mật độ nuôi và quản lý
 Tham khảo cách chọn nhóm chất sát trùng trong bài [sát trùng nước ao nuôi: BKC, iodine, glutaraldehyde](/vi/blog/sat-trung-nuoc-ao-nuoi-bkc-iodine-glutaraldehyde).
 
 ### 4. Hỗ trợ sức khỏe cho cá
-- **US LACTO** (lợi khuẩn trộn thức ăn) hỗ trợ đường ruột; liều theo hướng dẫn trên bao bì.
+- **NB BIOBEST** (lợi khuẩn trộn thức ăn) hỗ trợ tiêu hóa; theo nhãn trộn 10 g/kg thức ăn, 2–3 lần/ngày.
 - **BIOTIC 99** (lợi khuẩn dạng nước, nhãn ghi công dụng cho tôm, cá) dùng theo hướng dẫn trên bao bì. Lưu ý nhãn khuyến cáo không dùng chung với acid hữu cơ và kháng sinh.
-- **HEPALIVER-FS** hỗ trợ bồi bổ gan cá, dùng theo hướng dẫn trên bao bì, nhất là sau đợt bệnh hoặc khi cá ăn nhiều.
+- **LIVER - MAX** hỗ trợ bồi bổ gan cá, theo nhãn trộn 10 ml/kg thức ăn, 3–4 lần/ngày (gan yếu 20 ml/kg, 2–3 lần/ngày), nhất là sau đợt bệnh hoặc khi cá ăn nhiều.
 
 Các chế phẩm trên chỉ hỗ trợ sức khỏe, không chữa được bệnh do vi khuẩn.
 
 ### 5. Vắc-xin cho cá tra
-Tại Việt Nam, Cục Thú y đã cấp phép vắc-xin tiêm cho cá tra phòng đồng thời *Edwardsiella ictaluri* (gan thận mủ) và *Aeromonas hydrophila* (xuất huyết). Một số nghiên cứu lưu ý *Aeromonas hydrophila* rất đa dạng nên hiệu quả bảo vệ ngoài thực tế có thể khác nhau. Bà con hỏi cơ sở giống và cán bộ thú y để được tư vấn.
+Tại Việt Nam, Cục Thú y (nay là Cục Chăn nuôi và Thú y) đã cấp phép vắc-xin tiêm cho cá tra phòng đồng thời *Edwardsiella ictaluri* (gan thận mủ) và *Aeromonas hydrophila* (xuất huyết). Một số nghiên cứu lưu ý *Aeromonas hydrophila* rất đa dạng nên hiệu quả bảo vệ ngoài thực tế có thể khác nhau. Bà con hỏi cơ sở giống và cán bộ thú y để được tư vấn.
 
 ## Khi cá đã bị bệnh
 1. **Vớt cá chết, cá bệnh nặng** mỗi ngày, tiêu hủy xa ao.
@@ -839,8 +839,8 @@ Người mới nên bắt đầu ở mật độ thấp. Nhiều nơi **ương t
 - **Thức ăn công nghiệp cho tôm càng xanh**, theo FAO thường có khoảng 30–35% đạm; FCR với thức ăn viên khô thường khoảng 2–3.
 - **Thường cho ăn 2 cữ/ngày** (sáng sớm và chiều tối), tập trung nhiều hơn vào cữ chiều tối vì tôm hoạt động mạnh về đêm.
 - **Rải thức ăn ven bờ** và quanh giá thể; dùng **sàng ăn** để kiểm tra lượng thừa và điều chỉnh. Nguyên tắc đọc sàng ăn tương tự bài [cách đọc nhá (sàng ăn)](/vi/blog/cach-doc-nha-sang-an-dieu-chinh-luong-an-tom-the).
-- **Bổ sung lợi khuẩn** trộn ăn: **US LACTO**, liều theo hướng dẫn trên bao bì.
-- **Bổ sung khoáng trộn ăn** hỗ trợ lột xác, cứng vỏ: **PREMIX ORA** theo hồ sơ tiêu chuẩn cơ sở của sản phẩm trộn 3–5 ml/kg thức ăn, 3 lần/ngày; khi tôm mềm vỏ, khó lột, chậm cứng vỏ có thể trộn gấp đôi.
+- **Bổ sung lợi khuẩn** trộn ăn: **NB BIOBEST**, theo nhãn trộn 10 g/kg thức ăn, 2–3 lần/ngày suốt vụ; khi phân lỏng, phân trắng trộn 15 g/kg.
+- **Bổ sung khoáng trộn ăn** hỗ trợ lột xác, cứng vỏ: **VH-CANCI MILK** (bổ sung canxi, kali) theo nhãn trộn 3–5 ml/kg thức ăn, 3 lần/ngày; khi tôm mềm vỏ, khó lột, chậm cứng vỏ có thể trộn gấp đôi.
 
 ## Bước 4: Quản lý nước và khoáng
 - **Thay nước định kỳ** từ nguồn sạch đã lắng lọc, nhất là khi nước quá dày tảo hoặc đáy bẩn.
@@ -979,7 +979,7 @@ Xả thải cẩn thận cũng là bảo vệ chính ao mình, vì nước kênh
 - **Mật độ phù hợp** với khả năng quạt nước và thay nước của ao.
 - **Chạy quạt, máy sục khí** đủ vào ban đêm và ngày âm u.
 - **Xử lý đáy định kỳ:** vi sinh phân hủy mùn bã như **ROVAZYME** dùng 454 g/3.000 m³ nước, 5 ngày/lần theo nhãn; hòa nước, tạt đều lúc sáng sớm hoặc chiều mát và mở sục khí.
-- **Khi NH3 cao đột ngột:** giảm ăn, tăng sục khí; **SUPER YUCCA** (hấp thu khí độc NH3 theo nhãn) dùng 1 lít/3.000 m³ nước trong lúc tìm nguyên nhân.
+- **Khi NH3 cao đột ngột:** giảm ăn, tăng sục khí; **VH-YUCCA C** (hấp thu khí độc NH3 theo nhãn) dùng 1 lít/3.000–4.000 m³ nước, pha loãng với 20 lít nước rồi tạt đều, trong lúc tìm nguyên nhân.
 - **Nạo vét bùn đáy** giữa các vụ nuôi.
 
 Cần tư vấn cho ao của mình? Gọi hotline 1900 252 667 để kỹ thuật viên Thủy Sản Tím tư vấn miễn phí.
