@@ -138,7 +138,7 @@ add('2-banner-truot', 'carousel-1-thuong-hieu', 1200, 600, 2000, (t) => `${base(
   <div style="position:absolute;left:68px;top:162px;width:640px;display:flex;flex-direction:column;gap:16px">
     <div class="kick">Hàng chính hãng</div>
     <div class="h1">Tôm cá khỏe<br>từ <span class="serif" style="font-size:80px">gốc ao nuôi</span></div>
-    <div class="p">15 sản phẩm: vi sinh, xử lý nước, khoáng, gan ruột</div>
+    <div class="p">19 sản phẩm: vi sinh, xử lý nước, khoáng, gan ruột</div>
   </div>
   <div style="position:absolute;left:68px;bottom:42px"><span class="cta">Xem tất cả sản phẩm</span></div>
   ${floor(965, 548, 520)}${prod('ben-copper-500', 870, 470, 230)}${prod('amin-care', 1070, 470, 230)}${prod('clear-12h', 965, 566, 236)}`);
@@ -173,7 +173,7 @@ add('2-banner-truot', 'carousel-4-mua-yen-tam', 1200, 600, 2000, (t) => {
   <div style="position:absolute;left:68px;top:42px">${brand(t, 68)}</div>
   <div style="position:absolute;left:68px;top:148px" class="h2">Mua yên tâm tại <span class="serif" style="font-size:52px">shop chính hãng</span></div>
   <div style="position:absolute;left:68px;width:${t === 'a' ? 1064 : 600}px;top:236px;display:grid;grid-template-columns:${t === 'a' ? '1fr 1fr' : '1fr'};gap:${t === 'a' ? 16 : 10}px">
-    ${box(ICON.shield(ic), 'Chính hãng 100%', 'Có mã số công bố in trên bao bì')}
+    ${box(ICON.shield(ic), 'Chính hãng 100%', 'Nhãn mác đầy đủ trên bao bì')}
     ${box(ICON.factory(ic), 'Nhà máy đạt chuẩn', 'Sản xuất tại Việt Nam, kiểm soát từng lô')}
     ${box(ICON.cash(ic), 'Thanh toán khi nhận hàng', 'Kiểm tra hàng rồi mới trả tiền')}
     ${t === 'a' ? box(ICON.chat(ic), 'Kỹ thuật viên tư vấn', 'Chat với shop để được tính liều theo ao') : ''}
@@ -184,11 +184,11 @@ add('2-banner-truot', 'carousel-4-mua-yen-tam', 1200, 600, 2000, (t) => {
 // 4. Danh mục — 6 ô vuông (thiết kế 600, xuất 1200) + 2 banner nhóm 1200×600
 const CATS = [
   ['danh-muc-vi-sinh', 'Vi sinh đáy ao', 'Mùn bã · nhớt bạt', ['rovazyme', 'clear-12h'], '35295049'],
-  ['danh-muc-sat-trung', 'Sát trùng nước', 'Diệt khuẩn nguồn nước', ['vh-dio-99', 'ben-bkc', 'vh-glubenco-pro'], '35295069'],
+  ['danh-muc-sat-trung', 'Sát trùng nước', 'Sạch nguồn nước ao nuôi', ['vh-dio-99', 'ben-bkc', 'aqua-squick'], '35295069'],
   ['danh-muc-tao', 'Xử lý tảo', 'Ổn định màu nước', ['ben-copper-500', 'super-cut-alga'], '35295054'],
-  ['danh-muc-khi-doc-khoang', 'Khí độc & khoáng', 'NH₃ · lột xác · cứng vỏ', ['super-yucca', 'mix-79'], '5844662'],
-  ['danh-muc-loi-khuan', 'Lợi khuẩn', 'Tiêu hóa · đường ruột', ['biotic-99', 'us-lacto'], '8351680'],
-  ['danh-muc-gan-dinh-duong', 'Gan & dinh dưỡng', 'Bồi bổ gan · acid amin', ['liver-max', 'hepaliver-fs', 'amin-care', 'premix-ora'], '8351681'],
+  ['danh-muc-khi-doc-khoang', 'Khí độc & khoáng', 'NH₃ · lột xác · cứng vỏ', ['vh-yucca-c', 'mix-79'], '5844662'],
+  ['danh-muc-loi-khuan', 'Lợi khuẩn', 'Tiêu hóa · đường ruột', ['biotic-99', 'nb-biobest'], '8351680'],
+  ['danh-muc-gan-dinh-duong', 'Gan & dinh dưỡng', 'Bồi bổ gan · acid amin', ['liver-max', 'vh-liver-pro', 'amin-care', 'prozym'], '8351681'],
 ];
 for (const [file, name, sub, list, ph] of CATS) add('3-danh-muc', file, 600, 600, 1200, (t) => {
   const n = list.length, span = n === 2 ? 200 : n === 3 ? 140 : 110, h = n === 4 ? 160 : n === 3 ? 190 : 220;
@@ -238,7 +238,7 @@ add('4-gioi-thieu', 'hotspot-6-san-pham-ban-chay', 1200, 1942, 1200, (t) => {
       <div class="kick">Bán chạy tại shop</div>
       <div class="h1" style="font-size:62px">Sản phẩm <span class="serif" style="font-size:74px">được tin dùng</span></div>
     </div>${cards}
-    <div style="position:absolute;left:0;right:0;bottom:68px;display:flex;justify-content:center"><span class="cta">Xem toàn bộ 15 sản phẩm</span></div>`;
+    <div style="position:absolute;left:0;right:0;bottom:68px;display:flex;justify-content:center"><span class="cta">Xem toàn bộ 19 sản phẩm</span></div>`;
 });
 
 add('4-gioi-thieu', 'cach-u-clear-12h', 1200, 742, 2000, (t) => {
@@ -259,25 +259,25 @@ add('4-gioi-thieu', 'cau-chuyen-thuong-hieu', 1200, 742, 2000, (t) => `${base(t,
   <div style="position:absolute;left:68px;top:68px;width:640px;display:flex;flex-direction:column;gap:26px">
     ${brand(t, 68)}
     <div class="h1" style="font-size:58px">Đồng hành cùng<br><span class="serif" style="font-size:72px">người nuôi tôm cá</span></div>
-    <div class="p" style="font-size:24px">Thủy Sản Tím chọn lọc chủng vi sinh và nguyên liệu, sản xuất tại nhà máy đạt chuẩn ở Việt Nam. Mỗi sản phẩm có mã số công bố, hướng dẫn liều rõ ràng cho ao bạt và ao đất.</div>
-    <div style="display:flex;gap:16px;flex-wrap:wrap"><span class="chip">15 sản phẩm</span><span class="chip">Mã số công bố</span><span class="chip">Sản xuất tại Việt Nam</span></div>
+    <div class="p" style="font-size:24px">Thủy Sản Tím chọn lọc chủng vi sinh và nguyên liệu, sản xuất tại nhà máy đạt chuẩn ở Việt Nam. Mỗi sản phẩm có hướng dẫn liều rõ ràng cho ao bạt và ao đất.</div>
+    <div style="display:flex;gap:16px;flex-wrap:wrap"><span class="chip">19 sản phẩm</span><span class="chip">Chính hãng</span><span class="chip">Sản xuất tại Việt Nam</span></div>
   </div>
   ${floor(970, 640, 520)}${prod('biotic-99', 870, 570, 250)}${prod('ben-copper-500', 1075, 570, 250)}${prod('clear-12h', 970, 664, 262)}`);
 
-// 6. Ảnh sản phẩm 1200×1200: ảnh 1 (ảnh bìa) + ảnh 2 (công dụng) cho 15 sản phẩm
+// 6. Ảnh sản phẩm 1200×1200: ảnh 1 (ảnh bìa) + ảnh 2 (công dụng) cho 19 sản phẩm
 const frameBand = (t) => (t === 'a' ? 'rgba(15,4,30,.55)' : t === 'b' ? 'linear-gradient(90deg,#0e7f71,#0b5f56)' : 'linear-gradient(90deg,#86198f,#4a044e)');
 for (const s of Object.keys(SP)) {
   add('5-anh-san-pham', `sp-${s}-1-anh-bia`, 1080, 1080, 1200, (t) => {
     const p = SP[s], H = p.dang === 'goi' ? 560 : 640;
     return `${baseSq(t)}
     <div style="position:absolute;left:42px;top:42px">${brand(t, 68)}</div>
-    <div style="position:absolute;right:42px;top:52px" class="chip">${p.nhan_phu.join(' · ')}</div>
+    ${p.nhan_phu.length ? `<div style="position:absolute;right:42px;top:52px" class="chip">${p.nhan_phu.join(' · ')}</div>` : ''}
     ${floor(540, 790, 760)}${prod(s, 540, 800, H)}
     <div style="position:absolute;left:0;right:0;bottom:0;height:226px;padding:26px 68px;display:flex;flex-direction:column;justify-content:center;gap:6px;background:${frameBand(t)};color:#fff;border-top:3px solid #c9a45c">
       <div style="display:flex;align-items:baseline;justify-content:space-between;gap:26px"><div style="font-weight:700;font-size:58px;letter-spacing:.02em;line-height:1.1">${p.ten}</div>
         ${/^\d/.test(p.the_tich) ? `<div style="font-family:CG,serif;font-weight:600;font-size:52px;color:#e8cf8f;white-space:nowrap">${p.the_tich}</div>` : ''}</div>
       <div style="font-size:26px;line-height:1.45;color:rgba(255,255,255,.88)">${p.phu_de}</div>
-      <div style="font-size:16px;letter-spacing:.16em;color:#e8cf8f;font-weight:600;margin-top:4px">CHÍNH HÃNG · MÃ SỐ ${p.ma_so}</div>
+      <div style="font-size:16px;letter-spacing:.16em;color:#e8cf8f;font-weight:600;margin-top:4px">CHÍNH HÃNG · SẢN XUẤT TẠI VIỆT NAM</div>
     </div>`;
   });
   add('5-anh-san-pham', `sp-${s}-2-cong-dung`, 1080, 1080, 1200, (t) => {
@@ -295,7 +295,7 @@ for (const s of Object.keys(SP)) {
         <i style="flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;margin-top:2px;background:${t === 'a' ? 'var(--gold)' : 'var(--acc)'}"><span style="width:20px;height:20px;display:block">${ICON.check}</span></i>
         <div style="font-weight:500;font-size:${fs}px;line-height:1.5">${x}</div></div>`).join('')}
     </div>
-    <div style="position:absolute;left:68px;bottom:26px;font-size:16px;letter-spacing:.16em;font-weight:600;color:var(--acc)">THỦY SẢN TÍM · CHÍNH HÃNG · MÃ SỐ ${p.ma_so}</div>`;
+    <div style="position:absolute;left:68px;bottom:26px;font-size:16px;letter-spacing:.16em;font-weight:600;color:var(--acc)">THỦY SẢN TÍM · CHÍNH HÃNG</div>`;
   });
 }
 
@@ -439,25 +439,34 @@ add('6-banner-them', 'bt-13-tong-hop-doc', 1200, 2400, 1200, (t) => {
     <div style="position:absolute;left:68px;right:68px;top:2238px;display:flex;gap:26px">${trust(ICON.shield('#86198f'), 'Chính hãng 100%')}${trust(ICON.cash('#86198f'), 'Kiểm hàng rồi trả tiền')}${trust(ICON.chat('#86198f'), 'Chat kỹ thuật viên')}</div>`;
 });
 
-// 7e. Ô "Nhiều ảnh" 1:1 (800×800) — 4 nhóm để khách bấm vào. Ảnh EDTA 99, VH-CANCI MILK tách nền 02/12 (spt/).
+// 7e. Ô danh mục 1:1 (1000×1000) — 6 nhóm để khách bấm vào. Ảnh EDTA 99, VH-CANCI MILK tách nền 02/12 (spt/).
 const hp = (s, k) => (SP[s].dang === 'goi' ? k * 0.9 : k);
 const TILES = [
-  ['bt-o-xu-ly-moi-truong', 'Xử lý môi trường', 'Đáy sạch · nước trong', ['clear-12h', 'edta-99']],
-  ['bt-o-bo-sung-thuc-an', 'Bổ sung thức ăn', 'Gan tụy · tiêu hóa · đạm', ['liver-max', 'biotic-99', 'amin-care']],
-  ['bt-o-khoang-vitamin', 'Khoáng – vitamin', 'Lột xác · cứng vỏ', ['mix-79', 'vh-canci-milk']],
-  ['bt-o-sat-trung-xu-ly-tao', 'Sát trùng – xử lý tảo', 'Ổn định màu nước', ['ben-bkc', 'ben-copper-500']],
+  ['bt-o-xu-ly-moi-truong', 'Xử lý môi trường', 'Vi sinh đáy ao · nhớt bạt', ['rovazyme', 'clear-12h']],
+  ['bt-o-khi-doc-phen', 'Khí độc – phèn', 'Hấp thu NH₃ · làm mềm nước', ['vh-yucca-c', 'edta-99']],
+  ['bt-o-sat-trung-xu-ly-tao', 'Sát trùng – xử lý tảo', 'Ổn định màu nước', ['ben-bkc', 'aqua-squick', 'ben-copper-500']],
+  ['bt-o-khoang-lot-xac', 'Khoáng – lột xác', 'Cứng vỏ · tôm lớn đều', ['mix-79', 'vh-canci-milk', 'vita-c-tat-new']],
+  ['bt-o-gan-tieu-hoa', 'Gan – tiêu hóa', 'Hỗ trợ chức năng gan tụy', ['liver-max', 'prozym', 'vh-liver-pro']],
+  ['bt-o-loi-khuan-dinh-duong', 'Lợi khuẩn – dinh dưỡng', 'Đường ruột · đạm cá', ['biotic-99', 'nb-biobest', 'amin-care']],
 ];
-for (const [file, name, sub, list] of TILES) add('6-banner-them', file, 600, 600, 800, (t) => {
-  const n = list.length, span = n === 2 ? 190 : 150;
-  return `${baseSq(t)}<div class="ring" style="width:420px;height:420px;left:90px;top:42px;border-width:26px;border-color:rgba(134,25,143,.08)"></div>
-    ${floor(300, 400, 470)}${list.map((s, i) => prod(s, 300 + (i - (n - 1) / 2) * span, 400 + (n === 3 && i === 1 ? 16 : 0), hp(s, n === 3 ? 210 : 236))).join('')}
-    <div style="position:absolute;left:0;right:0;bottom:42px;text-align:center"><div style="font-weight:700;font-size:42px;line-height:1.25">${name}</div>
-    <div style="font-size:21px;color:var(--acc);font-weight:600;margin-top:6px">${sub} ›</div></div>`;
+// ô vuông 1000×1000 (thiết kế 600): sân khấu sản phẩm 61.8% trên, nhãn 38.2% dưới
+for (const [file, name, sub, list] of TILES) add('6-banner-them', file, 600, 600, 1000, (t) => {
+  const n = list.length, span = n === 2 ? 178 : 160, Y = 371;
+  return `<div class="bgC"></div>
+    <div style="position:absolute;left:26px;right:26px;top:26px;height:${Y - 10}px;border-radius:42px;background:radial-gradient(ellipse 70% 80% at 50% 100%,#ffffff 0%,#f3ecf8 61.8%,#e9def2 100%);overflow:hidden">
+      <div class="ring" style="width:420px;height:420px;left:48px;top:68px;border-width:26px;border-color:rgba(122,31,134,.10)"></div>
+      <div class="ring" style="width:300px;height:300px;left:108px;top:128px;border-width:16px;border-color:rgba(95,196,180,.22)"></div></div>
+    ${floor(300, Y - 16, 480)}${list.map((s, i) => prod(s, 300 + (i - (n - 1) / 2) * span, Y - 16 + (n === 3 && i === 1 ? 10 : 0), hp(s, n === 3 ? 236 : 262))).join('')}
+    <div style="position:absolute;left:0;right:0;top:${Y + 26}px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px">
+      <div style="font-weight:700;font-size:42px;line-height:1.2">${name}</div>
+      <div style="font-size:21px;color:var(--fg2);font-weight:500">${sub}</div>
+      <div style="margin-top:6px;height:42px;padding:0 26px;border-radius:26px;background:${grad};color:#fff;font-weight:700;font-size:18px;display:flex;align-items:center;gap:6px">Xem ngay <span style="font-size:26px;margin-top:-4px">›</span></div></div>`;
 });
 
 // 7f. 2 banner nhóm còn thiếu (2:1)
 const NHOM = [
-  ['nhom-khoang-lot-xac', 'Khoáng – lột xác', 'Vỏ cứng, tôm lớn đều', ['mix-79', 'vh-canci-milk'], 'MIX 79 khoáng tạt ao · VH-CANCI MILK bổ sung canxi, kali trộn ăn'],
+  ['nhom-khoang-lot-xac', 'Khoáng – lột xác', 'Vỏ cứng, tôm lớn đều', ['mix-79', 'vh-canci-milk', 'vita-c-tat-new'], 'MIX 79 khoáng tạt ao · VH-CANCI MILK bổ sung canxi, kali · VITA C TAT NEW vitamin C tạt ao'],
+  ['nhom-gan-tieu-hoa', 'Gan – tiêu hóa', 'Tôm ăn khỏe, hấp thu tốt', ['liver-max', 'vh-liver-pro', 'prozym'], 'LIVER-MAX, VH-LIVER PRO hỗ trợ chức năng gan tụy · PROZYM enzyme tiêu hóa'],
   ['nhom-sat-trung-xu-ly-tao', 'Sát trùng – xử lý tảo', 'Nguồn nước sạch, màu nước ổn định', ['ben-bkc', 'ben-copper-500', 'edta-99'], 'Sát trùng nguồn nước, xử lý tảo, xử lý phèn và làm mềm nước'],
 ];
 for (const [file, title, tg, row, note] of NHOM) add('6-banner-them', `bt-${file}`, 1200, 600, 2000, (t) => `${base(t)}
@@ -471,6 +480,19 @@ for (const [file, title, tg, row, note] of NHOM) add('6-banner-them', `bt-${file
   ${floor(965, 550, 540)}${row.length === 2
     ? prod(row[0], 870, 540, hp(row[0], 286)) + prod(row[1], 1070, 556, hp(row[1], 300))
     : prod(row[0], 805, 548, 226) + prod(row[1], 960, 556, 236) + prod(row[2], 1110, 552, hp(row[2], 236))}`);
+
+// 7h. Voucher shop 50K / 60K / 70K (điều kiện đơn tối thiểu: xem khi lưu mã)
+add('6-banner-them', 'bt-15-voucher-50-60-70k', 1200, 600, 2000, (t) => {
+  const vv = (big, cond) => ({ top: 'GIẢM', big, cond, sub: 'Điều kiện xem khi lưu mã' });
+  return `${baseSq(t)}<div class="ring" style="width:742px;height:742px;right:-260px;top:-371px;border-width:42px;border-color:rgba(122,31,134,.08)"></div>
+  <div style="position:absolute;left:68px;top:52px;display:flex;align-items:center;gap:26px">
+    <img src="${LOGO.c}" style="width:68px;height:68px">
+    <div><div class="kick">Voucher của shop</div><div class="h1" style="font-size:52px;margin-top:6px">Giảm đến <span class="serif" style="font-size:64px">70K</span> cho đơn hàng</div></div></div>
+  <div style="position:absolute;left:68px;top:220px;display:flex;gap:26px">
+    ${tk(vv('50K', 'Voucher 50K'), 337, 210, 52)}${tk(vv('60K', 'Voucher 60K'), 337, 210, 52)}${tk(vv('70K', 'Voucher 70K'), 337, 210, 52)}</div>
+  <div style="position:absolute;left:68px;bottom:42px;display:flex;align-items:center;gap:26px"><span class="cta">Lưu mã ngay</span>
+    <span class="p" style="font-size:21px">Mỗi đơn dùng 1 voucher shop · lưu mã trước khi thanh toán</span></div>`;
+});
 
 // 7g. Ưu đãi / Freeship / Mã giảm giá — CHỈ đăng khi shop đã tạo chương trình giảm đến 35% thật
 add('6-banner-them', 'bt-14-uu-dai-35-freeship-ma-giam', 1200, 600, 2000, (t) => {
