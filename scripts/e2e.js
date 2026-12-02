@@ -73,7 +73,11 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ThuySanTim@2026';
   await p.fill('#c-phone', '0988777666');
   await p.fill('#c-msg', '想了解经销政策');
   await Promise.all([p.waitForNavigation(), p.click('.form-card button[type=submit]')]);
-  ok(await p.isVisible('[data-toast].toast--success'), 'contact form success toast (ZH)');
+  // Chờ trang sau chuyển hướng hiện toast; nếu sai, in URL + nội dung toast để biết nguyên nhân
+  const flash = p.locator('[data-toast]');
+  await flash.waitFor({ state: 'attached', timeout: 8000 }).catch(() => {});
+  const flashCls = (await flash.getAttribute('class').catch(() => '')) || '';
+  ok(flashCls.includes('toast--success'), `contact form success toast (ZH)${flashCls.includes('toast--success') ? '' : ` → url=${p.url()} class="${flashCls}" text="${((await flash.textContent().catch(() => '')) || '').trim()}"`}`);
   await p.goto(`${B}/vi`);
   await p.fill('#cta-name', 'Chị Lan');
   await p.fill('#cta-phone', '0911222333');
