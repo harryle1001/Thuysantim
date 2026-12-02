@@ -166,7 +166,7 @@ a:hover > .link-arrow .ico, .link-arrow:hover .ico { transform: translateX(4px);
 .pill--new { background: linear-gradient(135deg, var(--gold), var(--gold-600)); color: #2b1d07; }
 .pill--premium { background: linear-gradient(135deg, var(--p-500), var(--p-800)); }
 .pill--glass { background: rgba(255, 255, 255, .85); color: var(--fg-800); backdrop-filter: blur(6px); }
-.sev { font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
+.sev { font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; white-space: nowrap; flex-shrink: 0; }
 .sev--high { background: #ffe4e6; color: #be123c; }
 .sev--medium { background: #fef3c7; color: #b45309; }
 .sev--low { background: #d1fae5; color: #047857; }
@@ -528,7 +528,7 @@ html[data-locale='zh'] .hero__title { letter-spacing: 0; line-height: 1.2; }
 .footer__bottom { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 22px 0 28px; border-top: 1px solid rgba(255, 255, 255, .08); font-size: 13.5px; color: #8597ab; }
 .footer__sample { color: #6f6690; }
 @media (max-width: 980px) { .footer__top { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 560px) { .footer__top { grid-template-columns: 1fr; gap: 36px; } .footer { padding-bottom: 72px; } }
+@media (max-width: 560px) { .footer__top { grid-template-columns: minmax(0, 1fr); gap: 36px; } .footer { padding-bottom: 72px; } }
 
 /* FAB */
 .fab { position: fixed; right: 18px; bottom: 18px; z-index: 40; display: flex; flex-direction: column; gap: 10px; align-items: center; }
@@ -827,8 +827,8 @@ html[data-locale='zh'] .hero__title { letter-spacing: 0; line-height: 1.2; }
 .pay-methods { display: grid; gap: 12px; }
 .pay { position: relative; }
 .pay input { position: absolute; opacity: 0; }
-.pay span { display: grid; grid-template-columns: 46px 1fr 22px; gap: 14px; align-items: center; padding: 16px 18px; border-radius: 16px; border: 1.5px solid var(--line-strong); cursor: pointer; transition: .2s; background: var(--surface); }
-.pay span::after { content: ''; width: 20px; height: 20px; border-radius: 50%; border: 2px solid var(--line-strong); transition: .2s; }
+.pay > span { display: grid; grid-template-columns: 46px 1fr 22px; gap: 14px; align-items: center; padding: 16px 18px; border-radius: 16px; border: 1.5px solid var(--line-strong); cursor: pointer; transition: .2s; background: var(--surface); }
+.pay > span::after { content: ''; width: 20px; height: 20px; border-radius: 50%; border: 2px solid var(--line-strong); transition: .2s; }
 .pay input:checked + span { border-color: var(--p-500); background: var(--bg-soft); box-shadow: var(--ring); }
 .pay input:checked + span::after { border: 6px solid var(--p-600); }
 .pay input:focus-visible + span { outline: 2px solid var(--p-500); outline-offset: 2px; }
@@ -836,6 +836,7 @@ html[data-locale='zh'] .hero__title { letter-spacing: 0; line-height: 1.2; }
 .pay__icon--momo { background: #a50064; color: #fff; }
 .pay__icon--vnpay { background: #005baa; color: #fff; }
 .pay b { display: block; color: var(--ink); font-size: 15.5px; }
+.pay > span > span { display: block; min-width: 0; }
 .pay small { color: var(--muted); font-size: 13.5px; }
 .checkout-section { padding: 30px; border-radius: var(--radius-lg); border: 1px solid var(--line); background: var(--surface); margin-bottom: 20px; }
 .checkout-section h2 { display: flex; align-items: center; gap: 12px; font-size: 20px; margin-bottom: 22px; }
@@ -1235,7 +1236,7 @@ html[data-locale='zh'] .prose--article > p:first-child::first-letter { float: no
 @media (max-width: 900px) { .bfeature { grid-template-columns: 1fr; } .bfeature .guide__cover { aspect-ratio: 16 / 9; min-height: 0; } .bfeature .guide__body { padding: 24px; } }
 @media (max-width: 640px) { .blog-search { flex: 1 1 100%; } }
 /* Generated covers carry their masthead on the left: crop from the right */
-.bcard__media img[src*="/cover/"], .guide__cover img[src*="/cover/"] { object-position: 0% 50%; }
+.bcard__media img[src*="/cover/"], .guide__cover img[src*="/cover/"], .bcard__media img[src*="/img/blog/"], .guide__cover img[src*="/img/blog/"] { object-position: 0% 50%; }
 
 /* ==========================================================================
    Store layout — retail header, category menu, slider, policy strip, store cards
@@ -1645,7 +1646,7 @@ html[data-theme='dark'] .pcard__buy { border-color: var(--line-strong); }
   .pcard__price strong { font-size: 15px; }
   .pcard__buy { width: 32px; height: 32px; }
   .pcard__buy svg { width: 16px; height: 16px; }
-  .duo__card { grid-template-columns: 1fr; }
+  .duo__card { grid-template-columns: minmax(0, 1fr); }
   .duo__media { min-height: 170px; }
   .news__grid { grid-template-columns: 1fr; gap: 20px; }
   .news__grid > :nth-child(3) { display: block; }
@@ -1746,7 +1747,7 @@ html[data-theme='dark'] .pcard__buy { border-color: var(--line-strong); }
   .legal-grid { grid-template-columns: 1fr; gap: 14px; }
   .legal__pg { max-width: none; flex: 1; }
 }
-@media (max-width: 560px) { .footer__top { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .footer__top { grid-template-columns: minmax(0, 1fr); } }
 @media print {
   .topbar, .header, .catmenu, .phero__bg, .legal__side, .legal__print, .legal__pager, .footer, .fab, .toast { display: none !important; }
   .phero { padding: 0 !important; background: none !important; color: #000 !important; }
@@ -2091,6 +2092,7 @@ h1, h2, h3, h4 { line-height: var(--lh-head); }
 .sd__film figcaption { position: absolute; left: var(--sp-3); top: var(--sp-3); display: grid; gap: 2px; padding: 8px 14px; border-radius: var(--r-4); background: rgba(20, 6, 36, .55); backdrop-filter: blur(6px); color: #fff; font-size: 13px; pointer-events: none; }
 .sd__film figcaption b { font-weight: 600; }
 .sd__film video:not([controls]) + figcaption, .sd__film.is-playing figcaption { display: none; }
+@media (max-width: 600px) { .sd__film { aspect-ratio: 16 / 9; } }
 .sd__rail { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 4 * var(--sp-3)) / 5); gap: var(--sp-3); margin-top: var(--sp-5); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: var(--sp-1); }
 .sd__rail::-webkit-scrollbar { display: none; }
 .sd__item { scroll-snap-align: start; display: grid; gap: var(--sp-2); text-align: center; font-size: 14px; font-weight: 600; color: var(--ink); }

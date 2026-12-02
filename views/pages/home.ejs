@@ -47,10 +47,11 @@
     <div class="sd__grid">
       <div class="sd__head">
         <p class="eyebrow"><%= X.eyebrow %></p>
+        <h2 class="section__title"><%= X.film %></h2>
+        <p class="section__lead"><%= X.filmLead %></p>
       </div>
       <figure class="sd__film">
         <video data-film controls preload="none" playsinline data-poster="/video/gioi-thieu-1280.webp" width="1280" height="720" aria-label="<%= X.film %>"><source src="/video/gioi-thieu-1280.mp4" type="video/mp4"></video>
-        <figcaption><b><%= X.film %></b><span><%= X.filmLead %></span></figcaption>
       </figure>
     </div>
     <div class="sd__rail" data-rail tabindex="0" aria-label="<%= X.eyebrow %>">

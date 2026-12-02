@@ -6,7 +6,7 @@
   <div class="container contact">
     <div class="info-cards">
       <a class="info-card" href="tel:<%= (company.hotline || '').replace(/\s/g, '') %>"><span class="info-card__icon"><%- icon('phone', '', 22) %></span><span><small><%= t('contact.hotline') %></small><b><%= company.hotline %></b></span></a>
-      <a class="info-card" href="tel:<%= (company.phone || '').replace(/\s/g, '') %>"><span class="info-card__icon"><%- icon('headset', '', 22) %></span><span><small><%= t('contact.phone') %> / Zalo</small><b><%= company.phone %></b></span></a>
+      <% if (company.phone && company.phone.replace(/\D/g, '') !== (company.hotline || '').replace(/\D/g, '')) { %><a class="info-card" href="tel:<%= company.phone.replace(/\s/g, '') %>"><span class="info-card__icon"><%- icon('headset', '', 22) %></span><span><small><%= t('contact.phone') %></small><b><%= company.phone %></b></span></a><% } %>
       <a class="info-card" href="mailto:<%= company.email %>"><span class="info-card__icon"><%- icon('mail', '', 22) %></span><span><small><%= t('contact.email') %></small><b><%= company.email %></b></span></a>
       <div class="info-card"><span class="info-card__icon"><%- icon('pin', '', 22) %></span><span><small><%= t('contact.address') %></small><b><%= tr(company.address) %></b></span></div>
       <div class="info-card"><span class="info-card__icon"><%- icon('clock', '', 22) %></span><span><small><%= t('contact.hours') %></small><b><%= tr(company.hours) %></b></span></div>

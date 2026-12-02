@@ -455,14 +455,14 @@ Send samples for an antibiogram. Any medication must follow a veterinarian’s p
 const settings = {
   company: {
     name: 'THỦY SẢN TÍM',
-    legal: L('Công ty TNHH Thuỷ Sản Tím', 'Purple Aquaculture Company Limited', 'Thuỷ Sản Tím 有限责任公司'),
+    legal: L('Công ty TNHH Thủy Sản Tím', 'Purple Aquaculture Company Limited', 'Thủy Sản Tím 有限责任公司'),
     tagline: L('Tinh hoa sinh học · Vững vàng mùa vụ', 'Refined bioscience · Assured harvests', '生物科技精粹 · 稳赢每一季'),
     address: L('295/30 Tân Kỳ Tân Quý, P. Tân Sơn Nhì, TP. Hồ Chí Minh', '295/30 Tan Ky Tan Quy Street, Tan Son Nhi Ward, Ho Chi Minh City, Vietnam', '越南胡志明市新山一坊新奇新贵路295/30号'),
     hotline: '1900 252 667',
     phone: '1900 252 667',
     zalo: '0869739679',
     messenger: 'thuysantim',
-    email: 'Thuysantim@gmail.com',
+    email: 'thuysantim@gmail.com',
     hours: L('Thứ 2 – Thứ 7: 7:30 – 17:30', 'Mon – Sat: 7:30 – 17:30', '周一至周六：7:30 – 17:30'),
     facebook: 'https://facebook.com/',
     youtube: 'https://youtube.com/',

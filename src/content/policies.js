@@ -53,11 +53,11 @@ const META = [
 
 /* ---------------- Bodies ---------------- */
 
-const contactBlock = (co, link) => `- **Hotline:** ${co.hotline}${co.phone ? ` – **Điện thoại/Zalo:** ${co.phone}` : ''}
+const contactBlock = (co, link) => `- **Hotline:** ${co.hotline}${co.phone && co.phone !== co.hotline ? ` – **Điện thoại:** ${co.phone}` : ''}
 - **Email:** ${co.email}
 - **Địa chỉ:** ${co.address}
 - **Thời gian làm việc:** ${co.hours}
-- **Biểu mẫu liên hệ:** [${link('/contact')}](${link('/contact')})`;
+- **Biểu mẫu liên hệ:** [Gửi yêu cầu tại trang Liên hệ](${link('/contact')})`;
 
 const BODIES = {
   'huong-dan-mua-hang': ({ co, link, money, ship, methods }) => `

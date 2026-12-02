@@ -254,6 +254,19 @@ async function syncGscV1() {
   console.log('[db] Đã gắn mã xác minh Google Search Console.');
 }
 
+/** One-time sync (key `name_v1`): legal name spelled "Thủy" (as on the registration) and lowercase email. */
+async function syncNameV1() {
+  if (await one("SELECT `value` FROM settings WHERE `key` = 'name_v1'")) return;
+  const r = await one("SELECT `value` FROM settings WHERE `key` = 'company'");
+  let company = {};
+  try { company = r ? JSON.parse(r.value) : {}; } catch (e) { company = {}; }
+  if (company.legal && typeof company.legal === 'object') for (const k of Object.keys(company.legal)) company.legal[k] = String(company.legal[k] || '').replace(/Thuỷ/g, 'Thủy');
+  if (company.email) company.email = String(company.email).trim().toLowerCase();
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('company', ?) ON DUPLICATE KEY UPDATE `value` = VALUES(`value`)", [J(company)]);
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('name_v1', ?)", [J(new Date().toISOString())]);
+  console.log('[db] Đã chuẩn hóa tên pháp lý (Thủy) và email.');
+}
+
 async function seed({ force = false } = {}) {
   await seedSettings();
   const existingPosts = await one('SELECT COUNT(*) AS n FROM posts');
@@ -273,6 +286,7 @@ async function seed({ force = false } = {}) {
     await syncNewCovers();
     await syncBankV1();
     await syncGscV1();
+    await syncNameV1();
     return false;
   }
 
@@ -315,6 +329,7 @@ async function seed({ force = false } = {}) {
   await syncCovers();
   await syncContactV6();
   await syncNewCovers();
+  await syncNameV1();
   console.log('[db] Đã nạp dữ liệu mẫu.');
   return true;
 }
