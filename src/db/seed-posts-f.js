@@ -24,7 +24,7 @@ module.exports = [
 Bài này đưa ra khoảng mật độ tham khảo theo từng kiểu nuôi, rồi hướng dẫn bà con tự cân nhắc theo điều kiện thực tế của ao. Các con số chỉ để tham khảo: mật độ cụ thể nên hỏi kỹ thuật viên địa phương hoặc theo hướng dẫn của cơ quan chuyên môn tại vùng nuôi.
 
 ## Mật độ thả tôm thẻ bao nhiêu con/m² là hợp lý?
-Tôm thẻ chân trắng (*Litopenaeus vannamei*) chịu được mật độ cao hơn nhiều loài tôm khác, nên mới có các mô hình từ quảng canh cải tiến đến siêu thâm canh. Nhưng chịu được không có nghĩa là ao nào cũng nuôi được dày. Mật độ cao chỉ làm được khi hệ thống đủ oxy, có xử lý chất thải tốt và người nuôi theo dõi sát mỗi ngày.
+Tôm thẻ chân trắng (*Penaeus vannamei*, tên cũ *Litopenaeus vannamei*) chịu được mật độ cao hơn nhiều loài tôm khác, nên mới có các mô hình từ quảng canh cải tiến đến siêu thâm canh. Nhưng chịu được không có nghĩa là ao nào cũng nuôi được dày. Mật độ cao chỉ làm được khi hệ thống đủ oxy, có xử lý chất thải tốt và người nuôi theo dõi sát mỗi ngày.
 
 Bảng dưới đây là khoảng tham khảo thường gặp, không phải khuyến cáo cho từng ao:
 
@@ -160,7 +160,7 @@ Khi độ mặn thấp, nước thường nghèo khoáng, độ kiềm dễ tụ
 
 **MIX 79** là khoáng tạt ao có công dụng bổ sung khoáng chất cần thiết vào môi trường ao nuôi, giúp quá trình lột xác và tạo vỏ của tôm nhanh hơn. Theo nhãn: dùng định kỳ 5kg/3.000m³ nước, 2 ngày một lần; khi cần tăng độ kiềm dùng 5kg/1.500m³ nước, liên tục 2 ngày. Hòa nước, tạt đều khắp ao, nên dùng vào lúc chiều tối. Thành phần trên nhãn gồm P, Ca (dạng CaCO₃), Mg (dạng MgO) và chất đệm dextrose.
 
-Với khoáng trộn thức ăn, **PREMIX ORA** hỗ trợ quá trình lột xác và tạo vỏ; bà con xem liều lượng ghi trên nhãn sản phẩm.
+Với khoáng trộn thức ăn, **VH-CANCI MILK** bổ sung canxi, kali, hỗ trợ quá trình lột xác và tạo vỏ; theo nhãn trộn 3–5 ml/kg thức ăn, 3 lần/ngày, khi tôm mềm vỏ, chậm cứng vỏ trộn gấp đôi.
 
 ## Độ mặn cao: nguyên nhân và cách xử lý
 ### Vì sao độ mặn lên cao?
@@ -248,7 +248,7 @@ CaCO3 và dolomite tan chậm, dùng để **nâng độ kiềm** và giúp pH �
 - **CaCO3:** chủ yếu cung cấp canxi và carbonat (nguồn kiềm).
 - **Dolomite:** ngoài canxi và kiềm còn có magie, hữu ích khi ao thiếu Mg, như ao nuôi nước lợ nhạt.
 
-Độ kiềm của ao tôm thẻ thường được giữ trong khoảng khoảng 120 – 160 mg/L tính theo CaCO3 (tham khảo); khoảng cụ thể nên hỏi kỹ thuật viên theo từng vùng. Bà con xem cách đo và duy trì ở [cách tăng kiềm, ổn định pH ao nuôi tôm](/vi/blog/cach-tang-kiem-on-dinh-ph-ao-nuoi-tom).
+Độ kiềm của ao tôm thẻ thường được giữ trong khoảng 120 – 160 mg/L tính theo CaCO3 (tham khảo); khoảng cụ thể nên hỏi kỹ thuật viên theo từng vùng. Bà con xem cách đo và duy trì ở [cách tăng kiềm, ổn định pH ao nuôi tôm](/vi/blog/cach-tang-kiem-on-dinh-ph-ao-nuoi-tom).
 
 ### Cách dùng trong vụ nuôi
 - Đo độ kiềm và pH trước khi dùng, ghi vào sổ.
@@ -271,7 +271,7 @@ Lưu ý: khi pH cao, tỷ lệ NH3 độc trong tổng đạm amoni tăng lên. 
 5. **Dùng vôi không rõ thành phần**, lẫn tạp chất hoặc ẩm mốc.
 6. **Dùng vôi thay cho xử lý đáy:** vôi không thay được việc hút bùn, phơi đáy và vệ sinh ao.
 
-Với bước chuẩn bị ao, một số bà con kết hợp sát trùng nước. **VH-GLUBENCO PRO** theo nhãn có công dụng sát trùng nguồn nước, giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại; trong thời gian chuẩn bị ao dùng 1,5 lít/1.000m³ nước, để 2 - 3 ngày, hòa tan với nước gấp 100 lần rồi phun hoặc tạt đều. Cần đọc kỹ nhãn, nhất là thời gian ngưng sử dụng trước thu hoạch.
+Với bước chuẩn bị ao, một số bà con kết hợp sát trùng nước. **BEN BKC** (Benzalkonium chloride 50%) theo nhãn có công dụng sát trùng nguồn nước, giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại; trong thời gian chuẩn bị ao dùng 1,5 lít/1.000m³ nước, để 2 - 3 ngày, hòa tan với nước gấp 100 lần rồi phun hoặc tạt đều. Cần đọc kỹ nhãn, nhất là thời gian ngưng sử dụng trước thu hoạch.
 
 Gặp tình trạng ao phèn, pH đáy thấp, kiềm tụt liên tục, bà con nên đo kỹ và hỏi kỹ thuật viên trước khi tăng liều. Cần tư vấn cho ao của mình? Gọi hotline 1900 252 667 để kỹ thuật viên Thủy Sản Tím tư vấn miễn phí.
 
@@ -430,7 +430,7 @@ Tôm mềm vỏ, lột xác không hoàn chỉnh, hoặc bị đồng loại ăn
 Thức ăn kém chất lượng, ẩm mốc, cho ăn dư hoặc cho ăn khi tôm yếu làm tôm rối loạn tiêu hóa. Xem [tôm bị đứt ruột, ruột lỏng](/vi/blog/tom-bi-duong-ruot-ruot-long-dut-khuc-nguyen-nhan-cach-phong).
 
 ### 6. Nghi ngờ bệnh
-Các bệnh thường gặp trên tôm thẻ như bệnh hoại tử gan tụy cấp (AHPND/EMS), đốm trắng (WSSV), vi bào tử trùng EHP, bệnh gan tụy... có thể khởi đầu bằng vài con chết lẻ tẻ. Dấu hiệu bên ngoài dễ trùng nhau giữa các bệnh nên cần xét nghiệm. Xem [6 bệnh thường gặp trên tôm thẻ và cách phòng](/vi/blog/6-benh-thuong-gap-tren-tom-the-va-cach-phong) và [bệnh gan tụy trên tôm thẻ](/vi/blog/benh-gan-tuy-tren-tom-the-dau-hieu-nguyen-nhan-phong-ngua).
+Các bệnh thường gặp trên tôm thẻ như bệnh hoại tử gan tụy cấp (AHPND, trước đây gọi là EMS), đốm trắng (WSSV), vi bào tử trùng EHP, bệnh gan tụy... có thể khởi đầu bằng vài con chết lẻ tẻ. Dấu hiệu bên ngoài dễ trùng nhau giữa các bệnh nên cần xét nghiệm. Xem [6 bệnh thường gặp trên tôm thẻ và cách phòng](/vi/blog/6-benh-thuong-gap-tren-tom-the-va-cach-phong) và [bệnh gan tụy trên tôm thẻ](/vi/blog/benh-gan-tuy-tren-tom-the-dau-hieu-nguyen-nhan-phong-ngua).
 
 ## Bảng quyết định: triệu chứng, kiểm tra, hướng xử lý
 | Quan sát | Nên kiểm tra | Hướng xử lý (tham khảo) |
@@ -457,7 +457,7 @@ Các bệnh thường gặp trên tôm thẻ như bệnh hoại tử gan tụy c
 ## Sản phẩm có thể hỗ trợ khi nghi do môi trường
 Chỉ dùng sau khi đã xác định hướng nguyên nhân, và luôn đọc kỹ nhãn.
 
-- **SUPER YUCCA** theo nhãn có công dụng hấp thu khí độc NH3 trong ao, giúp cải thiện chất lượng nước. Liều theo nhãn: dùng định kỳ 1 lít/5.000m³ nước, 7 ngày một lần; khi khí độc cao dùng 1 lít/3.000m³ nước. Hòa với nước sạch ao, tạt đều vào sáng sớm hoặc chiều mát, mở quạt nước.
+- **VH-YUCCA C** theo nhãn có công dụng hấp thu khí độc NH3 trong ao, cải thiện chất lượng nước. Liều theo nhãn: dùng định kỳ 1 lít/4.000 - 6.000m³ nước, 7 ngày một lần; khi khí độc cao dùng 1 lít/3.000 - 4.000m³ nước. Pha loãng với 20 lít nước rồi tạt đều khắp ao, mở quạt nước.
 - **CLEAR 12H** theo nhãn giúp phân huỷ mùn bã hữu cơ, thức ăn thừa, phân tôm tích tụ đáy ao và giảm khí độc NH3, H2S. Cần ủ theo hướng dẫn trên nhãn trước khi dùng; dùng lúc có nắng, không dùng khi trời mưa, mở quạt liên tục.
 - **MIX 79** bổ sung khoáng chất vào môi trường ao nuôi, giúp quá trình lột xác và tạo vỏ của tôm. Liều theo nhãn: định kỳ 5kg/3.000m³ nước, 2 ngày một lần, dùng chiều tối.
 

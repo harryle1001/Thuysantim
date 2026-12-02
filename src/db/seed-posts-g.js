@@ -26,7 +26,7 @@ Màu đỏ ở tôm thẻ chân trắng đến từ sắc tố carotenoid (trong
 Tôm đổi màu đỏ có thể thuộc một trong ba nhóm tình huống:
 
 - **Stress môi trường:** thiếu oxy, khí độc, pH hoặc nhiệt độ thay đổi nhanh, độ mặn sốc. Tôm đỏ nhẹ, thường xuất hiện theo từng thời điểm trong ngày (sáng sớm, sau mưa lớn, sau khi thay nước).
-- **Nhiễm khuẩn hoặc tổn thương:** đuôi, chân bơi đỏ, có thể kèm mòn đuôi, cụt râu, vỏ có vết đen. Một số bệnh do vi khuẩn như Vibrio có thể gây đỏ thân, đỏ phụ bộ.
+- **Nhiễm khuẩn hoặc tổn thương:** đuôi, chân bơi đỏ, có thể kèm mòn đuôi, cụt râu, vỏ có vết đen. Một số bệnh do vi khuẩn như *Vibrio* có thể gây đỏ thân, đỏ phụ bộ.
 - **Nghi bệnh do virus:** tôm đỏ thân kèm bỏ ăn, bơi lờ đờ dạt bờ, chết tăng nhanh; một số bệnh như đốm trắng (WSSV) có thể có đỏ thân. Chỉ PCR mới xác định được.
 
 Những dấu hiệu bên ngoài chỉ mang tính gợi ý. Cùng một biểu hiện đỏ thân có thể do nhiều nguyên nhân khác nhau, nên cần kết hợp số đo nước, nhật ký ao và xét nghiệm.
@@ -62,14 +62,14 @@ Mục tiêu là giảm stress và loại trừ nguyên nhân môi trường, kh�
 
 - **Tăng oxy:** chạy hết quạt, kiểm tra dàn quạt, ưu tiên ban đêm và sáng sớm.
 - **Giảm hoặc ngưng cho ăn tạm thời** khi tôm yếu, khí độc cao. Dựa vào sàng ăn để quyết định, xem thêm [cách đọc nhá sàng ăn và điều chỉnh lượng ăn tôm thẻ](/vi/blog/cach-doc-nha-sang-an-dieu-chinh-luong-an-tom-the).
-- **Xử lý khí độc:** nếu NH3 cao, có thể dùng **SUPER YUCCA** hấp thụ khí độc NH3. Theo nhãn: dùng định kỳ 1 lít/5.000 m³ nước, 7 ngày/lần; khi khí độc cao dùng 1 lít/3.000 m³ nước, hòa nước sạch ao rồi tạt đều vào sáng sớm hoặc chiều mát, mở quạt nước. Đọc kỹ hướng dẫn trên bao bì.
+- **Xử lý khí độc:** nếu NH3 cao, có thể dùng **VH-YUCCA C** hấp thu khí độc NH3. Theo nhãn: dùng định kỳ 1 lít/4.000 – 6.000 m³ nước, 7 ngày/lần; khi khí độc cao dùng 1 lít/3.000 – 4.000 m³ nước, pha loãng với 20 lít nước rồi tạt đều khắp ao, mở quạt nước. Đọc kỹ hướng dẫn trên bao bì.
 - **Làm sạch đáy:** nếu đáy nhiều bùn, phân tôm, có thể dùng **CLEAR 12H** giúp phân hủy mùn bã hữu cơ, thức ăn thừa. Theo nhãn: ao bạt 15 – 20 lít/1.000 m³ nước, 3 ngày/lần; ao đất 10 – 15 lít/1.000 m³ nước, 5 ngày/lần, sau khi ủ theo hướng dẫn, dùng khi có nắng, mở quạt liên tục.
 - **Hạn chế thay nước ồ ạt:** nếu cần thay, thay từng phần, giữ chênh lệch nhiệt độ, độ mặn, pH giữa nước mới và nước ao nhỏ.
 
 Các sản phẩm trên chỉ hỗ trợ cải thiện môi trường, không phải thuốc trị bệnh.
 
 ## Khi nào cần lấy mẫu xét nghiệm PCR?
-Bà con nên lấy mẫu gửi phòng xét nghiệm hoặc nhờ kỹ thuật viên, bác sĩ thủy sản hỗ trợ khi:
+Bà con nên lấy mẫu gửi phòng xét nghiệm hoặc nhờ kỹ thuật viên, bác sĩ thú y thủy sản hỗ trợ khi:
 
 - Tôm đỏ thân kèm bỏ ăn, dạt bờ, chết tăng nhanh trong vài ngày.
 - Đã xử lý oxy, khí độc nhưng tình trạng không cải thiện.
@@ -175,7 +175,7 @@ Chất khử trùng nếu dùng phải theo đúng nhãn và dụng cụ bảo h
 ## Lấy nước, lắng lọc và xử lý trước khi thả giống
 Nước cấp vào nên đi qua túi lọc (lưới lọc mịn) để hạn chế cá tạp, giáp xác và trứng của chúng. Sau đó đưa vào ao lắng để lắng phù sa, rồi xử lý trước khi cấp vào ao nuôi. Bà con xem chi tiết ở bài [xử lý nước trước khi thả giống tôm](/vi/blog/xu-ly-nuoc-truoc-khi-tha-giong-tom).
 
-Về sản phẩm xử lý nước, **VH-GLUBENCO PRO** là sản phẩm sát trùng nguồn nước ao nuôi, giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại trong môi trường nước. Theo nhãn: trong thời gian chuẩn bị ao dùng 1,5 lít/1.000 m³ nước, để 2 – 3 ngày; hòa tan với nước gấp 100 lần rồi phun hoặc tạt đều khắp ao, lắc đều trước khi dùng. Tham khảo thêm hướng dẫn trên bao bì và ý kiến kỹ thuật viên.
+Về sản phẩm xử lý nước, **BEN BKC** (Benzalkonium chloride 50%) là sản phẩm sát trùng nguồn nước ao nuôi, giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại trong môi trường nước. Theo nhãn: trong thời gian chuẩn bị ao dùng 1,5 lít/1.000 m³ nước, để 2 – 3 ngày; hòa tan với nước gấp 100 lần rồi phun hoặc tạt đều khắp ao, lắc đều trước khi dùng. Tham khảo thêm hướng dẫn trên bao bì và ý kiến kỹ thuật viên.
 
 Sau khi xử lý nước, cần chờ nước ổn định, đo pH, kiềm, độ mặn, NH3, NO2 trước khi thả giống. Đây cũng là lúc gây màu nước và cấy vi sinh đúng cách; xem [cách gây màu nước ao nuôi tôm](/vi/blog/cach-gay-mau-nuoc-ao-nuoi-tom).
 
@@ -249,7 +249,7 @@ Con số cụ thể còn phụ thuộc kích cỡ tôm, độ mặn, tốc độ
 - **Giảm sức đề kháng:** tôm stress dễ nhiễm khuẩn, virus, ký sinh.
 - **Nguy cơ bệnh tăng:** một số bệnh như đốm trắng (WSSV) thường bùng phát khi nhiệt độ nước thấp và biến động. Dấu hiệu chỉ gợi ý, cần PCR xác định.
 - **Hệ sinh thái ao thay đổi:** tảo phát triển kém, màu nước nhạt hoặc tảo tàn; vi sinh hoạt động chậm hơn.
-- **PH và khí độc dễ biến động:** tảo yếu khiến pH kém ổn định, thức ăn thừa dễ sinh khí độc, nên vẫn phải đo nước đều.
+- **pH và khí độc dễ biến động:** tảo yếu khiến pH kém ổn định, thức ăn thừa dễ sinh khí độc, nên vẫn phải đo nước đều.
 
 ## Giữ ấm ao nuôi tôm: những biện pháp thực tế
 ### 1. Tăng mực nước
@@ -283,7 +283,7 @@ Cách đọc sàng ăn và điều chỉnh lượng thức ăn được hướng
 ## Dùng vi sinh, khoáng và hỗ trợ sức khỏe tôm mùa lạnh
 Vi khuẩn có lợi hoạt động chậm hơn khi nước lạnh, vì vậy nên tạt vào lúc trời có nắng, nước ấm hơn trong ngày, tránh ngày mưa rét. Điều này cũng phù hợp với hướng dẫn trên nhãn của một số sản phẩm vi sinh là sử dụng khi có nắng. Bà con xem thêm [dùng men vi sinh đúng cách](/vi/blog/dung-men-vi-sinh-dung-cach).
 
-- **US LACTO** là lợi khuẩn Bacillus trộn thức ăn, giúp tôm tiêu hóa và hấp thụ tốt thức ăn, hỗ trợ cải thiện đường ruột. Theo nhãn: bổ sung hằng ngày trộn 5 g/kg thức ăn, cho ăn 2 – 3 lần/ngày; hòa tan với nước sạch, trộn đều lên thức ăn, để yên 15 phút rồi cho tôm ăn.
+- **NB BIOBEST** là lợi khuẩn Bacillus (4 chủng) trộn thức ăn, hỗ trợ tiêu hóa và hấp thu thức ăn, hỗ trợ ngăn ngừa bệnh đường ruột. Theo nhãn: bổ sung hằng ngày trộn 10 g/kg thức ăn, cho ăn 2 – 3 lần/ngày; hòa tan với nước sạch, trộn đều lên thức ăn, để yên 15 phút rồi cho tôm ăn.
 - **MIX 79** là khoáng tạt ao, bổ sung khoáng chất vào môi trường ao nuôi, hỗ trợ tôm lột xác và tạo vỏ. Theo nhãn: dùng định kỳ 5 kg/3.000 m³ nước, 2 ngày/lần, hòa nước rồi tạt đều khắp ao, nên dùng vào lúc chiều tối.
 
 Các sản phẩm chỉ hỗ trợ, không thay thế việc giữ nhiệt, oxy và quản lý cho ăn. Nếu tôm có dấu hiệu bệnh, cần xét nghiệm và hỏi kỹ thuật viên. Thêm hướng dẫn về sức đề kháng giao mùa ở bài [tăng sức đề kháng cho tôm thời điểm giao mùa](/vi/blog/tang-suc-de-khang-cho-tom-thoi-diem-giao-mua).
@@ -324,7 +324,7 @@ Khó phân biệt bằng mắt thường vì lạnh làm tôm yếu và dễ nhi
     title: L('FCR là gì? Cách tính hệ số chuyển đổi thức ăn và giảm FCR cho tôm'),
     excerpt: L('FCR là gì? FCR bằng lượng thức ăn đã cho chia cho khối lượng tôm tăng thêm. Cách tính kèm ví dụ cụ thể, các yếu tố làm tăng FCR và cách giảm FCR cho tôm.'),
     body: L(
-`FCR (food conversion ratio, hệ số chuyển đổi thức ăn) cho biết cần bao nhiêu kg thức ăn để tôm tăng thêm 1 kg khối lượng. Công thức: FCR = tổng lượng thức ăn đã cho (kg) chia cho khối lượng tôm tăng thêm (kg). FCR càng thấp nghĩa là thức ăn được tận dụng càng hiệu quả, ít thất thoát và ít làm bẩn ao hơn. Muốn giảm FCR, bà con cần cho ăn đúng lượng theo sàng ăn, giữ môi trường nước ổn định, tôm khỏe và ghi chép số liệu.
+`FCR (feed conversion ratio, hệ số chuyển đổi thức ăn) cho biết cần bao nhiêu kg thức ăn để tôm tăng thêm 1 kg khối lượng. Công thức: FCR = tổng lượng thức ăn đã cho (kg) chia cho khối lượng tôm tăng thêm (kg). FCR càng thấp nghĩa là thức ăn được tận dụng càng hiệu quả, ít thất thoát và ít làm bẩn ao hơn. Muốn giảm FCR, bà con cần cho ăn đúng lượng theo sàng ăn, giữ môi trường nước ổn định, tôm khỏe và ghi chép số liệu.
 
 Thức ăn là khoản chi lớn nhất của nhiều ao nuôi tôm, nên FCR là một trong những chỉ số được quan tâm nhất. Nhưng nhiều người tính FCR sai, hoặc chỉ nhìn kết quả cuối vụ mà không theo dõi trong quá trình nuôi. Bài này hướng dẫn cách tính, đọc và cải thiện FCR một cách thực tế.
 
@@ -384,10 +384,10 @@ Nhiều nguyên nhân cùng lúc làm FCR cao. Bảng dưới đây liệt kê c
 Sàng ăn cho biết tôm ăn hết hay còn dư, từ đó điều chỉnh lượng cho bữa sau. Hướng dẫn chi tiết ở [cách đọc nhá sàng ăn và điều chỉnh lượng ăn tôm thẻ](/vi/blog/cach-doc-nha-sang-an-dieu-chinh-luong-an-tom-the) và [cách tính lượng thức ăn cho tôm thẻ](/vi/blog/cach-tinh-luong-thuc-an-cho-tom-the).
 
 ### 2. Giữ môi trường ổn định
-Khi oxy thấp, NH3 hoặc NO2 cao, pH dao động, tôm giảm ăn và tiêu hóa kém, thức ăn bị lãng phí. Đo nước đều đặn bằng test kit, giữ đáy sạch. Đáy ao nhiều thức ăn thừa tích tụ cũng sinh khí độc. Nếu NH3 cao, **SUPER YUCCA** có thể hỗ trợ hấp thụ khí độc NH3; liều theo nhãn: định kỳ 1 lít/5.000 m³ nước, 7 ngày/lần, hoặc 1 lít/3.000 m³ khi khí độc cao.
+Khi oxy thấp, NH3 hoặc NO2 cao, pH dao động, tôm giảm ăn và tiêu hóa kém, thức ăn bị lãng phí. Đo nước đều đặn bằng test kit, giữ đáy sạch. Đáy ao nhiều thức ăn thừa tích tụ cũng sinh khí độc. Nếu NH3 cao, **VH-YUCCA C** có thể hỗ trợ hấp thu khí độc NH3; liều theo nhãn: định kỳ 1 lít/4.000 – 6.000 m³ nước, 7 ngày/lần, hoặc 1 lít/3.000 – 4.000 m³ khi khí độc cao (pha loãng với 20 lít nước rồi tạt đều).
 
 ### 3. Hỗ trợ đường ruột và tiêu hóa
-Tôm tiêu hóa tốt thì hấp thụ thức ăn tốt hơn. Theo nhãn, **US LACTO** là lợi khuẩn Bacillus trộn thức ăn, hỗ trợ tiêu hóa và hấp thụ thức ăn, giảm hệ số FCR; liều bổ sung hằng ngày trộn 5 g/kg thức ăn, cho ăn 2 – 3 lần/ngày. Ngoài ra **AMIN CARE** bổ sung đạm cá, acid amin thiết yếu cho tôm, giúp tôm ham ăn; liều dùng theo hướng dẫn trên nhãn. Các sản phẩm này chỉ hỗ trợ, hiệu quả phụ thuộc vào cách quản lý ao tổng thể. Xem thêm [men tiêu hóa, lợi khuẩn trộn thức ăn cho tôm](/vi/blog/men-tieu-hoa-loi-khuan-tron-thuc-an-cho-tom).
+Tôm tiêu hóa tốt thì hấp thụ thức ăn tốt hơn. Theo nhãn, **NB BIOBEST** là lợi khuẩn Bacillus trộn thức ăn, hỗ trợ tiêu hóa và hấp thu thức ăn; liều bổ sung hằng ngày trộn 10 g/kg thức ăn, cho ăn 2 – 3 lần/ngày. Ngoài ra **AMIN CARE** bổ sung đạm cá, acid amin thiết yếu cho tôm, giúp tôm ham ăn; theo nhãn trộn 3 – 5 ml/kg thức ăn, cho ăn 3 lần/ngày. Các sản phẩm này chỉ hỗ trợ, hiệu quả phụ thuộc vào cách quản lý ao tổng thể. Xem thêm [men tiêu hóa, lợi khuẩn trộn thức ăn cho tôm](/vi/blog/men-tieu-hoa-loi-khuan-tron-thuc-an-cho-tom).
 
 ### 4. Cập nhật số lượng tôm thường xuyên
 Nếu tỷ lệ sống thực tế thấp hơn ước tính mà vẫn cho ăn theo số cũ thì chắc chắn dư thức ăn, FCR tăng. Cần chài, cân mẫu định kỳ để điều chỉnh.

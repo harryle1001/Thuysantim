@@ -28,7 +28,7 @@ module.exports = [
 | Độ mặn | 10 – 25‰ | Tôm chịu được 2–40‰ nhưng lớn tốt nhất ở khoảng này |
 | Nhiệt độ | 28 – 32 °C | Trên 33 °C tôm giảm ăn rõ rệt |
 | Oxy hòa tan | ≥ 5 mg/L | Không để dưới 4 mg/L, kể cả lúc rạng sáng |
-| NH₃ | < 0,1 mg/L | Độc hơn khi pH và nhiệt độ cao |
+| NH₃ tự do | < 0,1 mg/L | Tính từ TAN theo pH, nhiệt độ; độc hơn khi pH và nhiệt độ cao |
 | NO₂ | < 1 mg/L | Ao độ mặn thấp nên giữ dưới 0,5 |
 | H₂S | < 0,02 mg/L | Rất độc, sinh ra từ đáy ao yếm khí |
 | Độ trong | 30 – 40 cm | Màu xanh vỏ đậu hoặc nâu nhạt |
@@ -53,7 +53,7 @@ Thức ăn chiếm 50–60% giá thành nuôi, vì vậy cho ăn đúng là các
 ## Giai đoạn 5: Quản lý môi trường hằng ngày
 - **5–6 giờ sáng:** đo pH, oxy; quan sát tôm có nổi đầu, dạt bờ không.
 - **14–15 giờ:** đo lại pH (cao nhất trong ngày), nhiệt độ, độ trong.
-- **Mỗi tuần 2 lần:** đo kiềm, NH₃, NO₂; kiểm tra gan tụy và đường ruột tôm.
+- **Mỗi tuần 2 lần:** đo kiềm, TAN (NH₃/NH₄⁺), NO₂; kiểm tra gan tụy và đường ruột tôm.
 - **Định kỳ 5–7 ngày:** tạt men vi sinh để phân hủy chất hữu cơ; bổ sung **TÍM MINERAL PLUS** vào buổi tối để giữ kiềm và giúp tôm lột xác đều.
 - Ao bạt cần xi phông đáy hằng ngày từ tuần thứ 3; ao đất cần bố trí quạt gom chất thải vào giữa ao.
 
@@ -297,7 +297,7 @@ Ao độ mặn thấp (dưới 10‰) cần giữ kiềm cao hơn, 140–180 mg/
 - **Mưa lớn:** nước mưa có tính axit và pha loãng khoáng.
 - **Tôm lột xác:** tôm hấp thu canxi, bicarbonat để tạo vỏ mới; giai đoạn tôm lớn có thể làm kiềm giảm 5–10 mg/L mỗi ngày.
 - **Vi sinh nitrat hóa hoạt động mạnh:** quá trình chuyển NH₃ thành NO₃ tiêu tốn kiềm.
-- **Tảo phát triển quá mức:** quang hợp mạnh làm pH chiều tăng cao, kiềm carbonat bị tiêu thụ.
+- **Tảo phát triển quá mức:** quang hợp mạnh rút CO₂ làm pH chiều tăng cao; ở pH cao canxi carbonat dễ kết tủa nên kiềm giảm dần.
 - **Đất phèn:** ao đất mới, đất phèn tiềm tàng giải phóng axit khi mưa.
 
 ## Chọn đúng loại vôi, khoáng
@@ -750,7 +750,7 @@ Only partially — algae need light.`,
   /* ------------------------------------------------------------------ */
   {
     slug: 'tom-mem-vo-cham-lot-xac-nguyen-nhan-cach-xu-ly', topic: 'disease', daysAgo: 22,
-    title: L('Tôm mềm vỏ, chậm lột xác: nguyên nhân và cách xử lý dứt điểm',
+    title: L('Tôm mềm vỏ, chậm lột xác: nguyên nhân và cách khắc phục',
       'Soft-Shell and Slow-Moulting Shrimp: Causes and How to Fix Them',
       '虾软壳与蜕壳慢：原因与彻底解决方法'),
     excerpt: L('Tôm mềm vỏ kéo dài làm giảm giá bán, dễ bị đồng loại ăn thịt và nhiễm khuẩn. Phân tích 5 nguyên nhân chính, cách cân bằng tỷ lệ Ca – Mg – K và phác đồ khoáng giúp tôm cứng vỏ sau 2–3 ngày.',
@@ -797,7 +797,7 @@ Lưu ý: không thay nước nhiều trong thời gian tôm lột xác vì làm 
 Tôm thẻ khỏe mạnh cứng vỏ sau 1–2 ngày. Quá 3 ngày vỏ vẫn mềm là tôm đang thiếu khoáng hoặc có vấn đề về gan tụy.
 
 ### Tạt khoáng vào lúc nào tốt nhất?
-Từ 21 đến 22 giờ, khi pH thấp và tôm bắt đầu lột xác nhiều.
+Từ 21 đến 22 giờ, khi pH đã hạ so với buổi chiều và tôm bắt đầu lột xác nhiều.
 
 ### Tôm mềm vỏ có lây không?
 Không lây vì không do mầm bệnh trực tiếp, nhưng tôm mềm vỏ dễ bị vi khuẩn tấn công và bị đồng loại ăn, nên cần xử lý sớm.`,
@@ -870,9 +870,9 @@ Between 9 and 10 pm.`,
 ## Tổng quan 6 bệnh
 | Bệnh | Tác nhân | Giai đoạn hay gặp | Mức độ |
 |---|---|---|---|
-| Hoại tử gan tụy cấp (AHPND/EMS) | Vi khuẩn *Vibrio parahaemolyticus* mang độc tố | 10–45 ngày sau thả | Rất nguy hiểm |
+| Hoại tử gan tụy cấp (AHPND, trước gọi là EMS) | Vi khuẩn *Vibrio* (chủ yếu *V. parahaemolyticus*) mang plasmid sinh độc tố PirA/PirB | Thường trong 35 ngày đầu sau thả | Rất nguy hiểm |
 | Đốm trắng (WSSV) | Virus | Mọi giai đoạn, nhất là khi thời tiết thay đổi | Rất nguy hiểm |
-| Phân trắng (WFD) | *Vibrio*, nấm, ký sinh trùng đường ruột | Từ ngày 30 trở đi | Trung bình |
+| Phân trắng (WFD) | Đa nguyên nhân: *Vibrio*, trùng hai tế bào (gregarine), EHP | Từ ngày 30 trở đi | Trung bình |
 | Vi bào tử trùng (EHP) | Ký sinh trùng *Enterocytozoon hepatopenaei* | Suốt vụ | Trung bình, làm còi |
 | Đầu vàng (YHV) | Virus | 50–70 ngày | Nguy hiểm |
 | Mềm vỏ | Thiếu khoáng, môi trường | Sau lột xác | Thấp, gây hao hụt |
@@ -1087,9 +1087,9 @@ Some species produce toxins that damage the hepatopancreas.`,
 | Hạn chế *Vibrio* nhờ vi khuẩn có lợi chiếm ưu thế | Floc quá dày gây thiếu oxy, nghẹt mang |
 
 ## Nguyên lý tỷ lệ C:N
-Vi khuẩn dị dưỡng cần khoảng 15–20 phần carbon cho mỗi phần nitơ để hấp thu NH₃ tạo sinh khối. Thức ăn tôm có tỷ lệ C:N khoảng 9:1 nên cần bổ sung carbon.
+Vi khuẩn dị dưỡng cần khoảng 15–20 phần carbon cho mỗi phần nitơ để hấp thu đạm amôn (TAN) tạo sinh khối. Thức ăn tôm có tỷ lệ C:N khoảng 9:1 nên cần bổ sung carbon.
 
-**Cách tính nhanh:** khoảng **0,5–0,6 kg mật rỉ đường cho mỗi 1 kg thức ăn** đưa vào ao để nâng tỷ lệ C:N lên 15:1 (với thức ăn 35–40% đạm). Chia mật rỉ đường làm 2 lần/ngày, tạt sau cữ ăn 1–2 giờ.
+**Cách tính nhanh:** thường cần khoảng **0,5–1 kg mật rỉ đường cho mỗi 1 kg thức ăn** đưa vào ao (tùy hàm lượng đạm thức ăn và hàm lượng đường trong mật rỉ) để đạt C:N khoảng 15:1 (Avnimelech, 1999); điều chỉnh theo TAN thực đo. Chia mật rỉ đường làm 2 lần/ngày, tạt sau cữ ăn 1–2 giờ.
 
 ## Các bước tạo floc
 1. Cấp nước, diệt khuẩn, chờ hết dư lượng hóa chất.
@@ -1308,7 +1308,7 @@ Tỷ trọng thay đổi theo mô hình (ao đất, ao bạt, siêu thâm canh) 
 
 **Điểm hòa vốn:** giá bán tại ao phải lớn hơn giá thành. Ví dụ tổng chi phí 1,1 tỷ đồng, thu 12 tấn → giá thành khoảng 91.700 đồng/kg. Nếu giá bán cỡ tôm thu hoạch thấp hơn mức này, vụ nuôi lỗ.
 
-Vì thức ăn chiếm phần lớn chi phí, **giảm FCR từ 1,5 xuống 1,2 có thể giúp giảm giá thành 10–15%**.
+Vì thức ăn chiếm phần lớn chi phí, **giảm FCR từ 1,5 xuống 1,2 (giảm 20% lượng thức ăn) có thể giúp giảm giá thành đáng kể** — ví dụ nếu thức ăn chiếm 55% chi phí thì tổng chi phí giảm khoảng 11%.
 
 ## 7 cách giảm giá thành sản xuất
 **1. Hạ FCR:** cho ăn theo sàng, theo sinh khối thực tế ([bảng cho ăn](/vi/blog/cach-tinh-luong-thuc-an-cho-tom-the)); trộn **TÍM GUT-ZYME** để tôm hấp thu tốt hơn.

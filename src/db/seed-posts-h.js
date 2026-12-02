@@ -135,7 +135,7 @@ Không nên. Hóa chất sát trùng làm giảm cả vi khuẩn nitrat hóa có
 `Vibrio là nhóm vi khuẩn luôn có sẵn trong nước lợ, mặn và trong ao nuôi tôm. Phần lớn chúng không gây bệnh khi mật độ thấp, nhưng khi ao dư hữu cơ, đáy bẩn và tôm bị stress, một số loài như *Vibrio parahaemolyticus*, *V. harveyi* có thể tăng nhanh và gây bệnh. Kiểm soát Vibrio vì vậy không phải là "diệt sạch" mà là **giữ mật độ thấp và ổn định** bằng quản lý đáy, thức ăn và hệ vi sinh có lợi.
 
 ## Vibrio gây hại cho tôm như thế nào?
-- **Hoại tử gan tụy cấp (AHPND/EMS):** do một số chủng *V. parahaemolyticus* (và vài loài Vibrio khác) mang gen độc tố PirA/PirB. Xem [trang bệnh AHPND](/vi/diseases/hoai-tu-gan-tuy-cap-ahpnd) và bài [bệnh gan tụy trên tôm thẻ](/vi/blog/benh-gan-tuy-tren-tom-the-dau-hieu-nguyen-nhan-phong-ngua).
+- **Hoại tử gan tụy cấp (AHPND, trước đây gọi là EMS):** do một số chủng *V. parahaemolyticus* (và vài loài Vibrio khác) mang gen độc tố PirA/PirB. Xem [trang bệnh AHPND](/vi/diseases/hoai-tu-gan-tuy-cap-ahpnd) và bài [bệnh gan tụy trên tôm thẻ](/vi/blog/benh-gan-tuy-tren-tom-the-dau-hieu-nguyen-nhan-phong-ngua).
 - **Bệnh phát sáng:** thường liên quan *V. harveyi*, gặp nhiều ở trại giống và ao nuôi giai đoạn tôm nhỏ.
 - **Nhiễm khuẩn thứ phát:** đốm đen, hoại tử phụ bộ, đường ruột, khi tôm đã yếu vì môi trường xấu.
 
@@ -422,7 +422,7 @@ Có hai dạng thường gặp:
 | Tác nhân | Bệnh | Vì sao nên xét |
 |---|---|---|
 | WSSV | Đốm trắng | Gây chết nhanh, lây mạnh |
-| AHPND (Vibrio mang gen độc tố PirA/PirB) | Hoại tử gan tụy cấp, EMS | Gây chết sớm trong tháng đầu |
+| AHPND (Vibrio mang gen độc tố PirA/PirB) | Hoại tử gan tụy cấp (trước đây gọi là EMS) | Gây chết sớm trong tháng đầu |
 | EHP | Vi bào tử trùng | Làm tôm chậm lớn, lệch cỡ |
 | IHHNV | Hoại tử cơ quan tạo máu và biểu mô | Có thể gây còi, dị hình (hội chứng RDS) |
 
@@ -516,7 +516,7 @@ Có. Tôm vẫn có thể nhiễm bệnh từ nước cấp, giáp xác, chim, d
 | Thiếu oxy | Tôm cong thân kèm nổi đầu lúc rạng sáng | DO rạng sáng, quạt nước |
 | Mất cân bằng khoáng | Ao độ mặn thấp, kiềm thấp, tôm mềm vỏ kèm theo | Độ kiềm, Ca, Mg, K nếu có điều kiện |
 | Stress khi thao tác | Sau chài, cân mẫu, sang ao | Cách thao tác, thời điểm |
-| Virus (ví dụ IMNV) | Đục cơ lan rộng, tôm chết tăng dần | Xét nghiệm PCR |
+| Virus (ví dụ IMNV) | Đục cơ lan rộng, tôm chết tăng dần | Xét nghiệm RT-PCR (IMNV là virus RNA) |
 
 ### Vì sao khoáng quan trọng?
 Cơ và vỏ tôm cần các khoáng như canxi, magie, kali để co duỗi và lột xác bình thường. Ao độ mặn thấp thường thiếu hoặc lệch tỷ lệ các ion này, khiến tôm dễ cong thân, đục cơ, mềm vỏ. Xem thêm [độ mặn ao tôm: cách đo và điều chỉnh](/vi/blog/do-do-man-va-dieu-chinh-do-man-ao-tom) và [khoáng trộn thức ăn và khoáng tạt ao khác nhau thế nào](/vi/blog/khoang-tron-thuc-an-va-khoang-tat-ao-khac-nhau-the-nao).

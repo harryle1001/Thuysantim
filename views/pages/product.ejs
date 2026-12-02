@@ -5,16 +5,26 @@
   const images = [{ src: product.imageSrc, thumb: product.imageSrc, full: product.imageSrc, label: '' }]
     .concat((product.galleryList || []).map(function (g) { return { src: g, thumb: g, full: g, label: '' }; }))
     .concat(product.shopGallery || []);
-  const jsonld = {
+  let jsonld = {
     '@context': 'https://schema.org', '@type': 'Product', name: product.title, sku: product.sku, image: config.baseUrl + product.imageSrc,
     url: config.baseUrl + url('/products/' + product.slug),
     description: product.summaryText, brand: { '@type': 'Brand', name: 'Thủy Sản Tím' }, category: product.categoryTitle
   };
   // Sản phẩm "Liên hệ báo giá" không có giá → không khai báo offers (mảng rỗng làm schema không hợp lệ)
   const offers = product.variantList.filter(function (v) { return v.price > 0; }).map(function (v) {
-    return { '@type': 'Offer', priceCurrency: 'VND', price: String(v.price), name: v.label, availability: 'https://schema.org/InStock', url: config.baseUrl + url('/products/' + product.slug) };
+    return { '@type': 'Offer', priceCurrency: 'VND', price: String(v.price), name: v.label, availability: 'https://schema.org/InStock', itemCondition: 'https://schema.org/NewCondition', priceValidUntil: (new Date().getFullYear() + 1) + '-12-31', seller: { '@id': config.baseUrl + '/#org' }, url: config.baseUrl + url('/products/' + product.slug) };
   });
   if (offers.length) jsonld.offers = offers;
+  jsonld.manufacturer = { '@type': 'Organization', name: 'Công ty TNHH No Ben', url: 'https://thuysannoben.com' };
+  jsonld.seller = { '@id': config.baseUrl + '/#org' };
+  if (typeof pSeo !== 'undefined' && pSeo) jsonld.keywords = [pSeo.kw].concat(pSeo.kw2 || []).join(', ');
+  // FAQ hiển thị trên trang (bản tiếng Việt) → khai báo FAQPage cùng nội dung
+  const faqs = (typeof pSeo !== 'undefined' && pSeo && pSeo.faq) || [];
+  if (faqs.length) {
+    jsonld = { '@context': 'https://schema.org', '@graph': [Object.assign({}, jsonld, { '@context': undefined }), {
+      '@type': 'FAQPage', mainEntity: faqs.map(function (f) { return { '@type': 'Question', name: f[0], acceptedAnswer: { '@type': 'Answer', text: f[1] } }; })
+    }] };
+  }
 %>
 <%- include('../partials/head', { jsonld }) %>
 
@@ -138,6 +148,18 @@
         <p class="note"><%- icon('alert', '', 18) %> <%= t('product.disclaimer') %></p>
       </div>
     </div>
+
+    <% if (faqs.length) { %>
+      <section class="faq" id="faq" aria-labelledby="faq-title" style="margin-top:26px">
+        <h2 id="faq-title" class="faq__title">Hỏi đáp về <%= pSeo.kw %></h2>
+        <% faqs.forEach(function (f, i) { %>
+        <details class="faq__item" <%= i === 0 ? 'open' : '' %>>
+          <summary><span><%= f[0] %></span><i aria-hidden="true"></i></summary>
+          <div class="faq__a prose"><p><%= f[1] %></p></div>
+        </details>
+        <% }) %>
+      </section>
+    <% } %>
 
     <% if (diseases.length) { %>
       <div style="margin-top:20px">

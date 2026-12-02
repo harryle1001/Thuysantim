@@ -1,4 +1,11 @@
-<%- include('../partials/head') %>
+<%
+  // FAQPage từ chính nội dung hiển thị: dấu hiệu, nguyên nhân, cách phòng
+  const qd = { vi: ['Dấu hiệu nhận biết %s là gì?', 'Nguyên nhân gây %s?', 'Cách phòng %s thế nào?'], en: ['What are the signs of %s?', 'What causes %s?', 'How to prevent %s?'], zh: ['%s有哪些症状？', '%s的病因是什么？', '如何预防%s？'] }[locale] || [];
+  const dName = locale === 'vi' ? disease.title.charAt(0).toLowerCase() + disease.title.slice(1) : disease.title;
+  const qa = [disease.symptomsText, disease.causesText, disease.preventionText].map(function (a, i) { return a && qd[i] ? { '@type': 'Question', name: qd[i].replace('%s', dName), acceptedAnswer: { '@type': 'Answer', text: a.replace(/\s+/g, ' ').trim() } } : null; }).filter(Boolean);
+  const jsonld = qa.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: qa } : null;
+%>
+<%- include('../partials/head', { jsonld }) %>
 <%- include('../partials/page-hero', { title: disease.title, lead: disease.pathogenText, eyebrow: t('nav.diseases'), crumbs: [{ label: t('nav.diseases'), href: url('/diseases') }, { label: disease.title }] }) %>
 
 <section class="section section--tight">

@@ -76,7 +76,7 @@ Mở thêm quạt, nhất là từ 22 giờ đến sáng. Oxy đủ (tham khảo
 ### Bước 4: Dùng vi sinh phân hủy hữu cơ
 Đây là bước giúp ao "tự làm sạch" một cách bền vững. Nên chọn vi sinh chứa nhóm *Bacillus* có khả năng phân hủy đạm, tinh bột, chất béo.
 
-Ví dụ, **CLEAR 12H** là vi sinh xử lý đáy chứa *Bacillus licheniformis*, *B. megaterium*, *B. subtilis*, có công dụng giúp phân hủy mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm, giảm khí độc NH₃, H₂S và hỗ trợ làm sạch nhớt bạt, nhớt nước. Cách dùng theo nhãn:
+Ví dụ, **CLEAR 12H** là vi sinh xử lý đáy chứa *Bacillus licheniformis*, *B. megaterium*, *B. mesentericus*, có công dụng giúp phân hủy mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm, giảm khí độc NH₃, H₂S và hỗ trợ làm sạch nhớt bạt, nhớt nước. Cách dùng theo nhãn:
 
 - Ủ 1 gói **CLEAR 12H** với 3 kg đường cát (vàng hoặc trắng) và 50 lít nước, sục khí 12–24 giờ rồi đem sử dụng.
 - **Ao bạt:** dùng 15–20 lít dịch ủ cho 1.000 m³ nước, định kỳ 3 ngày một lần.
@@ -283,13 +283,13 @@ Từ bảng có thể rút ra: **buổi chiều nắng, pH lên cao là lúc NH�
 
 ## Cách dùng yucca hiệu quả
 ### Liều lượng theo nhãn
-Mỗi sản phẩm có nồng độ dịch chiết khác nhau nên liều khác nhau. Ví dụ **SUPER YUCCA** chứa dịch chiết *Yucca schidigera* (hàm lượng saponin trong dịch chiết 12%), nhãn hướng dẫn:
+Mỗi sản phẩm có nồng độ dịch chiết khác nhau nên liều khác nhau. Ví dụ **VH-YUCCA C** chứa saponin (dịch chiết *Yucca schidigera*) tối thiểu 3%, nhãn hướng dẫn:
 
-- **Định kỳ:** 1 lít cho 5.000 m³ nước, 7 ngày một lần.
-- **Khi khí độc cao:** 1 lít cho 3.000 m³ nước.
-- Hòa với nước sạch của ao một lượng vừa đủ, tạt đều khắp ao vào sáng sớm hoặc chiều mát, mở quạt nước để sản phẩm phân tán đều.
+- **Định kỳ:** 1 lít cho 4.000–6.000 m³ nước, 7 ngày một lần.
+- **Khi khí độc cao:** 1 lít cho 3.000–4.000 m³ nước.
+- Pha loãng sản phẩm với khoảng 20 lít nước rồi tạt đều khắp ao, nên tạt vào sáng sớm hoặc chiều mát khi quạt đang chạy.
 
-Bà con tính thể tích nước ao: diện tích (m²) × độ sâu nước (m). Ví dụ ao bạt 1.500 m², nước sâu 1,4 m là khoảng 2.100 m³; dùng định kỳ theo nhãn cần khoảng 0,42 lít mỗi lần.
+Bà con tính thể tích nước ao: diện tích (m²) × độ sâu nước (m). Ví dụ ao bạt 1.500 m², nước sâu 1,4 m là khoảng 2.100 m³; dùng định kỳ theo nhãn (1 lít cho 4.000–6.000 m³) cần khoảng 0,35–0,5 lít mỗi lần.
 
 ### Thời điểm tạt
 - Sáng sớm hoặc chiều mát, khi quạt đang chạy.
@@ -332,8 +332,8 @@ Yucca tác dụng tương đối nhanh với NH₃ trong nước. Tuy nhiên bà
 ### Ao mới thả giống có cần dùng yucca không?
 Giai đoạn đầu lượng thức ăn ít, khí độc thường thấp nên không nhất thiết dùng. Yucca thường cần hơn từ giữa vụ trở đi hoặc khi test thấy NH₃ tăng.
 
-### Có thể dùng SUPER YUCCA khi tôm đang nổi đầu không?
-Nhãn **SUPER YUCCA** có ghi công dụng cấp cứu khi tôm nổi đầu do khí độc, liều khi khí độc cao là 1 lít cho 3.000 m³ nước. Nhưng việc đầu tiên khi tôm nổi đầu vẫn là bật hết quạt, tăng oxy và tìm đúng nguyên nhân.
+### Có thể dùng VH-YUCCA C khi tôm đang nổi đầu không?
+Nhãn **VH-YUCCA C** có ghi công dụng cấp cứu khi tôm nổi đầu do khí độc, liều khi khí độc cao là 1 lít cho 3.000–4.000 m³ nước. Nhưng việc đầu tiên khi tôm nổi đầu vẫn là bật hết quạt, tăng oxy và tìm đúng nguyên nhân.
 
 ### Yucca dạng bột và dạng nước khác nhau thế nào?
 Cả hai đều từ dịch chiết yucca, khác nhau ở nồng độ và cách dùng. Dạng nước phân tán nhanh khi tạt. Liều lượng mỗi sản phẩm khác nhau, cần làm theo nhãn.`),
@@ -607,7 +607,7 @@ PVP-iodine là phức hợp iod với polyvinylpyrrolidone, giải phóng iod t�
 
 **Nhược điểm:** bị ánh nắng phân hủy, nên dùng vào chiều tối; hiệu quả giảm mạnh khi nước đục, nhiều chất hữu cơ; pH cao cũng làm giảm hiệu lực.
 
-Ví dụ: **VH-DIO 99** chứa PVP Iodine tối thiểu 100 g/lít, có công dụng sát trùng nguồn nước, giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại; xử lý môi trường ao nuôi, góp phần hạn chế các tác nhân gây cụt râu, sâu đuôi, hoại tử phụ bộ, phân trắng, đốm đen, đen mang, vàng mang. Liều dùng theo nhãn sản phẩm hoặc theo hướng dẫn của kỹ thuật viên.
+Ví dụ: **VH-DIO 99** chứa PVP Iodine tối thiểu 120 g/lít (iod 1%), có công dụng sát trùng nguồn nước, giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại; xử lý môi trường ao nuôi, góp phần hạn chế các tác nhân gây cụt râu, sâu đuôi, hoại tử phụ bộ, phân trắng, đốm đen, đen mang, vàng mang. Liều dùng theo nhãn sản phẩm hoặc theo hướng dẫn của kỹ thuật viên.
 
 ## Nhóm glutaraldehyde
 Glutaraldehyde là chất sát trùng phổ rộng, thường được phối hợp với các hoạt chất khác để tăng hiệu quả.
@@ -616,12 +616,12 @@ Glutaraldehyde là chất sát trùng phổ rộng, thường được phối h�
 
 **Nhược điểm:** mùi hắc, gây kích ứng da, mắt, đường hô hấp khi pha — cần đeo găng tay, khẩu trang; ở liều cao ảnh hưởng tảo và vi sinh.
 
-Ví dụ: **VH-GLUBENCO PRO** chứa Glutaraldehyde tối thiểu 15% và Bronopol, có công dụng sát trùng nguồn nước, giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại. Hướng dẫn trên nhãn:
+Ví dụ: **AQUA SQUICK** chứa Glutaraldehyde tối thiểu 15%, có công dụng sát trùng nguồn nước ao nuôi tôm, khử mùi hôi ở đáy ao, hỗ trợ quản lý mật độ tảo. Hướng dẫn trên nhãn:
 
-- Trong thời gian chuẩn bị ao: 1,5 lít cho 1.000 m³ nước, để 2–3 ngày.
-- Sát trùng nguồn nước trong quá trình nuôi: 1 lít cho 1.000 m³ nước.
-- Hòa tan với nước gấp 100 lần rồi phun hoặc tạt đều khắp ao; lắc đều trước khi dùng.
-- Ngưng sử dụng trước thu hoạch 15 ngày.
+- Trước khi thả giống: 1 lít cho 2.000 m³ nước, dùng trước khi thả giống 3–5 ngày.
+- Trong quá trình nuôi: 1 lít cho 3.000–5.000 m³ nước, định kỳ 7–10 ngày/lần; khi có bệnh: 1 lít cho 2.000 m³ nước, dùng 2 ngày liên tục.
+- Hòa với nước ao một lượng vừa đủ rồi tạt đều khắp ao, mở quạt nước để sản phẩm phân tán đều.
+- Không dùng khi trời ít nắng hoặc mưa; tùy tình trạng sức khỏe tôm để điều chỉnh liều cho phù hợp.
 
 ## Chọn loại nào cho trường hợp nào?
 | Tình huống | Gợi ý lựa chọn | Lưu ý |
@@ -645,7 +645,7 @@ Ví dụ: **VH-GLUBENCO PRO** chứa Glutaraldehyde tối thiểu 15% và Bronop
 9. **Tuân thủ thời gian ngưng sử dụng trước thu hoạch** ghi trên nhãn.
 
 ## Cách ly với vi sinh: chờ bao lâu?
-Thuốc sát trùng giết cả vi khuẩn có lợi, nên **không bao giờ tạt vi sinh cùng lúc hoặc ngay sau khi sát trùng**. Thời gian chờ thường được khuyến cáo là **2–3 ngày** sau khi sát trùng mới cấy vi sinh, tùy loại hoạt chất, liều và điều kiện ao. Với nhãn **VH-GLUBENCO PRO**, khi chuẩn bị ao hướng dẫn để 2–3 ngày sau khi dùng.
+Thuốc sát trùng giết cả vi khuẩn có lợi, nên **không bao giờ tạt vi sinh cùng lúc hoặc ngay sau khi sát trùng**. Thời gian chờ thường được khuyến cáo là **2–3 ngày** sau khi sát trùng mới cấy vi sinh, tùy loại hoạt chất, liều và điều kiện ao. Với nhãn **BEN BKC**, khi chuẩn bị ao hướng dẫn dùng 1,5 lít cho 1.000 m³ nước, để 2–3 ngày rồi thả giống; nhãn **AQUA SQUICK** hướng dẫn dùng trước khi thả giống 3–5 ngày.
 
 Sau thời gian chờ, nên cấy vi sinh lại để hệ vi sinh có lợi nhanh chóng chiếm ưu thế, tránh để vi khuẩn có hại tái phát triển trước. Bà con cũng nên tránh lấy nước ao vừa sát trùng để ủ vi sinh.
 
@@ -753,7 +753,7 @@ Xi phông lấy được phần lớn chất thải gom ở rốn, nhưng một 
 
 Ví dụ:
 
-- **CLEAR 12H** chứa *Bacillus licheniformis*, *B. megaterium*, *B. subtilis*, có công dụng giúp phân hủy mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm ở đáy ao, giảm khí độc NH₃, H₂S và hỗ trợ làm sạch nhớt bạt. Với **ao bạt**, nhãn hướng dẫn ủ 1 gói + 3 kg đường cát + 50 lít nước, sục khí 12–24 giờ, dùng 15–20 lít dịch ủ cho 1.000 m³ nước, **định kỳ 3 ngày một lần**; mở quạt liên tục, dùng khi có nắng, không dùng khi mưa.
+- **CLEAR 12H** chứa *Bacillus licheniformis*, *B. megaterium*, *B. mesentericus*, có công dụng giúp phân hủy mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm ở đáy ao, giảm khí độc NH₃, H₂S và hỗ trợ làm sạch nhớt bạt. Với **ao bạt**, nhãn hướng dẫn ủ 1 gói + 3 kg đường cát + 50 lít nước, sục khí 12–24 giờ, dùng 15–20 lít dịch ủ cho 1.000 m³ nước, **định kỳ 3 ngày một lần**; mở quạt liên tục, dùng khi có nắng, không dùng khi mưa.
 - **ROVAZYME** có công dụng phân hủy mùn bã hữu cơ, thức ăn thừa, phân tôm, hỗ trợ làm sạch nhớt bạt; dùng 454 g cho 3.000 m³ nước, hòa nước tạt đều vào sáng sớm hoặc chiều mát, định kỳ 5 ngày một lần; trường hợp tảo dày dùng liên tục 2 ngày.
 
 Hướng dẫn chi tiết cách ủ có trong bài [cách ủ vi sinh với đường, mật rỉ trước khi tạt ao](/vi/blog/cach-u-vi-sinh-voi-duong-mat-ri-truoc-khi-tat-ao).
@@ -843,7 +843,7 @@ Mục tiêu là diệt vi khuẩn, nấm, nguyên sinh động vật còn lại 
 
 Các nhóm hoạt chất thường dùng: chlorine (calcium hypochlorite), BKC, iodine, glutaraldehyde. Mỗi loại có ưu nhược điểm riêng — xem so sánh chi tiết tại bài [sát trùng nước ao nuôi: so sánh BKC, iodine, glutaraldehyde](/vi/blog/sat-trung-nuoc-ao-nuoi-bkc-iodine-glutaraldehyde).
 
-Ví dụ với **VH-GLUBENCO PRO** (Glutaraldehyde tối thiểu 15% và Bronopol), nhãn hướng dẫn cho thời gian chuẩn bị ao: **1,5 lít cho 1.000 m³ nước, để 2–3 ngày**. Hòa tan với nước gấp 100 lần rồi phun hoặc tạt đều khắp ao, lắc đều trước khi dùng.
+Ví dụ với **AQUA SQUICK** (Glutaraldehyde tối thiểu 15%), nhãn hướng dẫn trước khi thả giống: **1 lít cho 2.000 m³ nước, dùng trước khi thả giống 3–5 ngày**; hòa với nước ao một lượng vừa đủ rồi tạt đều khắp ao, mở quạt cho sản phẩm phân tán đều, không dùng khi trời ít nắng, mưa. Nếu chọn nhóm BKC, **BEN BKC** có liều chuẩn bị ao **1,5 lít cho 1.000 m³ nước, để 2–3 ngày rồi thả giống**; hòa tan với nước gấp 100 lần rồi phun hoặc tạt đều khắp ao, lắc đều trước khi dùng.
 
 Nếu dùng chlorine, cần chạy quạt cho clo bay hơi và **kiểm tra dư lượng clo bằng bộ test** trước khi cấy vi sinh hoặc thả giống. Clo dư dù rất thấp cũng gây hại cho tôm giống.
 
@@ -968,7 +968,7 @@ Ngưng cữ ăn sáng, chỉ cho ăn lại khi tôm đã lặn xuống, hoạt �
 Nếu có nước sạch đã xử lý ở ao lắng, thay 20–30% nước giúp giảm khí độc, xác tảo. Không cấp nước chưa xử lý trong lúc tôm yếu.
 
 ### Bước 5: Xử lý khí độc nếu có
-Nếu nguyên nhân có liên quan đến NH₃, có thể dùng sản phẩm hấp thu khí độc. Ví dụ **SUPER YUCCA** có công dụng hấp thu khí độc NH₃ và cấp cứu khi tôm nổi đầu do khí độc; nhãn hướng dẫn khi khí độc cao dùng **1 lít cho 3.000 m³ nước**, hòa với nước sạch của ao, tạt đều khắp ao và mở quạt để sản phẩm phân tán đều.
+Nếu nguyên nhân có liên quan đến NH₃, có thể dùng sản phẩm hấp thu khí độc. Ví dụ **VH-YUCCA C** có công dụng hấp thu khí độc NH₃ và cấp cứu khi tôm nổi đầu do khí độc; nhãn hướng dẫn khi khí độc cao dùng **1 lít cho 3.000–4.000 m³ nước**, pha loãng với 20 lít nước rồi tạt đều khắp ao, đồng thời chạy quạt.
 
 Nếu nghi H₂S ở đáy: tăng oxy đáy, xi phông, thay nước, không khuấy đáy khi oxy còn thấp.
 
@@ -1007,7 +1007,7 @@ Không nên tạt vôi liều cao đột ngột lúc tôm đang nổi đầu. Ư
 Tùy kích cỡ tôm, nhiệt độ và tình trạng sức khỏe. Thường khi oxy xuống dưới khoảng 3 mg/L, tôm bắt đầu stress rõ. Nên duy trì oxy từ khoảng 4–5 mg/L trở lên, kể cả lúc rạng sáng.
 
 ### Dùng yucca có cứu được tôm nổi đầu không?
-Yucca như **SUPER YUCCA** giúp hấp thu NH₃, hỗ trợ khi tôm nổi đầu do khí độc. Nhưng nếu nguyên nhân là thiếu oxy thì việc quan trọng nhất là bật quạt, cấp oxy ngay.
+Yucca như **VH-YUCCA C** giúp hấp thu NH₃, hỗ trợ khi tôm nổi đầu do khí độc. Nhưng nếu nguyên nhân là thiếu oxy thì việc quan trọng nhất là bật quạt, cấp oxy ngay.
 
 ### Tôm nổi đầu nhiều ngày dù oxy đủ là do đâu?
 Có thể do khí độc (NO₂, H₂S) hoặc bệnh ở mang, gan, đường ruột. Nên kiểm tra mẫu tôm và các chỉ tiêu nước, đồng thời liên hệ kỹ thuật viên để được tư vấn.`),
@@ -1061,9 +1061,9 @@ Ví dụ **CLEAR 12H**: ủ 1 gói + 3 kg đường cát (vàng hoặc trắng) 
 Lưu ý: không dùng trong vòng 2–3 ngày sau khi sát trùng nước.
 
 ### Vi sinh trộn thức ăn
-Ví dụ **US LACTO** (chứa *Bacillus licheniformis*, *B. megaterium*, *B. subtilis*):
-- Bổ sung hằng ngày: trộn **5 g/kg thức ăn**, cho ăn 2–3 lần/ngày và suốt vụ nuôi.
-- Khi có dấu hiệu phân trắng, phân lỏng, phân đứt khúc: trộn **10–15 g/kg thức ăn**, cho ăn 2–3 lần/ngày.
+Ví dụ **NB BIOBEST** (chứa 4 chủng *Bacillus subtilis*, *B. licheniformis*, *B. megaterium*, *B. mesentericus*):
+- Bổ sung hằng ngày: trộn **10 g/kg thức ăn**, cho ăn 2–3 lần/ngày và suốt vụ nuôi.
+- Khi có dấu hiệu phân trắng, phân lỏng, phân đứt khúc: trộn **15 g/kg thức ăn**, cho ăn 2–3 lần/ngày.
 - Hòa tan với nước sạch rồi trộn đều lên thức ăn, để yên 15 phút rồi cho tôm ăn.
 
 ### Khoáng tạt ao

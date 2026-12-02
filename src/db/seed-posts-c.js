@@ -87,7 +87,7 @@ Với ao nghi nhiễm bệnh nguy hiểm, bà con nên liên hệ cán bộ thú
 Chuẩn bị từ 7 đến 15 ngày trước thu sẽ giúp ngày thu suôn sẻ:
 
 1. **Chốt cỡ và lịch thu với đơn vị thu mua.** Hỏi rõ yêu cầu về size, giờ nhận, cách vận chuyển.
-2. **Rà soát sản phẩm đã dùng và thời gian ngưng.** Mỗi sản phẩm có thời gian ngưng sử dụng trước thu riêng ghi trên nhãn, bà con đọc kỹ từng nhãn. Ví dụ nhãn **VH-GLUBENCO PRO** ghi ngưng sử dụng trước thu hoạch 15 ngày. Với các sản phẩm khác, hãy đọc nhãn hoặc hỏi kỹ thuật viên.
+2. **Rà soát sản phẩm đã dùng và thời gian ngưng.** Mỗi sản phẩm có thời gian ngưng sử dụng trước thu riêng ghi trên nhãn, bà con đọc kỹ từng nhãn. Ví dụ nhãn **VH-DIO 99** ghi ngưng sử dụng trước thu hoạch 7 - 10 ngày. Với các sản phẩm khác, hãy đọc nhãn hoặc hỏi kỹ thuật viên.
 3. **Không dùng sản phẩm không rõ nguồn gốc, hạn chế mọi chất cấm.** Nhiều đơn vị thu mua yêu cầu kiểm tra mẫu trước khi nhận.
 4. **Giữ môi trường ổn định.** Duy trì quạt, oxy, tránh thay nước hoặc xử lý hóa chất mạnh trong những ngày cuối.
 5. **Kiểm tra độ cứng vỏ.** Tránh thu đúng lúc tôm lột xác rộ.
@@ -114,7 +114,7 @@ Thường chọn đêm, sáng sớm hoặc chiều mát để tôm ít bị số
 Nhiều đơn vị thu mua yêu cầu giảm hoặc ngưng cho ăn trong một khoảng thời gian trước khi thu để ruột tôm bớt thức ăn. Thời gian cụ thể nên thỏa thuận trước với nơi thu mua và thực hiện theo tình trạng ao.
 
 ### Có cần ngưng thuốc, chế phẩm trước khi thu hoạch không?
-Có thể cần, tùy từng sản phẩm. Thời gian ngưng được ghi trên nhãn. Ví dụ nhãn **VH-GLUBENCO PRO** ghi ngưng sử dụng trước thu hoạch 15 ngày. Với sản phẩm khác, bà con đọc kỹ nhãn hoặc hỏi kỹ thuật viên, đồng thời kiểm tra yêu cầu của đơn vị thu mua.`),
+Có thể cần, tùy từng sản phẩm. Thời gian ngưng được ghi trên nhãn. Ví dụ nhãn **VH-DIO 99** ghi ngưng sử dụng trước thu hoạch 7 - 10 ngày. Với sản phẩm khác, bà con đọc kỹ nhãn hoặc hỏi kỹ thuật viên, đồng thời kiểm tra yêu cầu của đơn vị thu mua.`),
   },
 
   /* ------------------------------------------------------------------ */
@@ -253,7 +253,7 @@ Trong thực tế, bà con thường gặp ba nhóm sản phẩm. Đây là các
 2. **Vi sinh xử lý đáy ao:** hướng đến phân hủy mùn bã, thức ăn thừa, phân tôm tích tụ ở đáy, giảm mùi hôi, hạn chế H₂S. Nhiều sản phẩm tạt ao vừa dùng cho nước vừa cho đáy.
 3. **Vi sinh (lợi khuẩn) trộn thức ăn:** bổ sung vi khuẩn có lợi vào đường ruột để hỗ trợ tiêu hóa, hấp thụ, cải thiện phân.
 
-Một số loại vi sinh dùng trong nuôi tôm gồm nhóm *Bacillus* (như *B. subtilis*, *B. licheniformis*, *B. megaterium*), một số loại men hoặc vi khuẩn lactic, vi khuẩn nitrate hóa... tùy mục đích sản phẩm. *Bacillus* phổ biến vì tạo bào tử, bền hơn khi bảo quản, nhưng mỗi chủng có vai trò riêng nên không thể nói chủng nào "tốt nhất" cho mọi tình huống.
+Một số loại vi sinh dùng trong nuôi tôm gồm nhóm *Bacillus* (như *B. subtilis*, *B. licheniformis*, *B. megaterium*), một số loại men hoặc vi khuẩn lactic, vi khuẩn nitrat hóa... tùy mục đích sản phẩm. *Bacillus* phổ biến vì tạo bào tử, bền hơn khi bảo quản, nhưng mỗi chủng có vai trò riêng nên không thể nói chủng nào "tốt nhất" cho mọi tình huống.
 
 ## Vi sinh xử lý nước, đáy dùng khi nào?
 Nhóm này được dùng định kỳ để giữ môi trường ổn định, và tăng khi ao có dấu hiệu dư hữu cơ. Các tình huống phù hợp:
@@ -261,9 +261,9 @@ Nhóm này được dùng định kỳ để giữ môi trường ổn định, 
 - **Đầu vụ, sau khi xử lý nước:** để cấy hệ vi sinh có lợi trước khi tôm lớn, ăn nhiều.
 - **Nước có nhớt, bọt nhiều, đáy có mùi:** dấu hiệu hữu cơ dư.
 
-Với **CLEAR 12H**, nhãn ghi công dụng giúp phân hủy mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm ở đáy ao; giảm khí độc NH₃, H₂S, giảm mùi hôi; hỗ trợ làm sạch nhớt bạt, nhớt nước. Thành phần: *Bacillus* spp. tối thiểu 1 × 10⁹ CFU/g (gồm *B. licheniformis*, *B. megaterium*, *B. subtilis*). Cách dùng theo nhãn: lấy 1 gói + 3 kg đường cát + 50 lít nước, sục khí 12 - 24 giờ rồi sử dụng. Ao bạt dùng 15 - 20 lít/1.000 m³, định kỳ 3 ngày một lần; ao đất dùng 10 - 15 lít/1.000 m³, định kỳ 5 ngày một lần. Mở quạt hoặc sục khí liên tục khi dùng, dùng khi có nắng, không dùng khi trời mưa.
+Với **CLEAR 12H**, nhãn ghi công dụng giúp phân hủy mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm ở đáy ao; giảm khí độc NH₃, H₂S, giảm mùi hôi; hỗ trợ làm sạch nhớt bạt, nhớt nước. Thành phần: *Bacillus* spp. tối thiểu 1 × 10⁹ CFU/g (gồm *B. licheniformis*, *B. megaterium*, *B. mesentericus*). Cách dùng theo nhãn: lấy 1 gói + 3 kg đường cát + 50 lít nước, sục khí 12 - 24 giờ rồi sử dụng. Ao bạt dùng 15 - 20 lít/1.000 m³, định kỳ 3 ngày một lần; ao đất dùng 10 - 15 lít/1.000 m³, định kỳ 5 ngày một lần. Mở quạt hoặc sục khí liên tục khi dùng, dùng khi có nắng, không dùng khi trời mưa.
 
-**ROVAZYME** cũng là vi sinh tạt ao (*B. licheniformis*, *B. megaterium*, *B. mesentericus*, tối thiểu 10⁹ CFU/kg), có công dụng tương tự về phân hủy mùn bã, giảm khí độc, hỗ trợ làm sạch nhớt, hỗ trợ giảm tảo độc. Điểm khác là cách dùng: nhãn hướng dẫn 454 g cho 3.000 m³ nước, hòa nước vừa đủ rồi tạt đều khắp ao vào sáng sớm hoặc chiều mát, định kỳ 5 ngày một lần, tảo dày thì dùng liên tục 2 ngày, mở máy sục khí để tăng hiệu quả.
+**ROVAZYME** cũng là vi sinh tạt ao (*B. licheniformis*, *B. megaterium*, *B. mesentericus*, tối thiểu 1 × 10⁹ CFU/g), có công dụng tương tự về phân hủy mùn bã, giảm khí độc, hỗ trợ làm sạch nhớt, hỗ trợ giảm tảo độc. Điểm khác là cách dùng: nhãn hướng dẫn 454 g cho 3.000 m³ nước, hòa nước vừa đủ rồi tạt đều khắp ao vào sáng sớm hoặc chiều mát, định kỳ 5 ngày một lần, tảo dày thì dùng liên tục 2 ngày, mở máy sục khí để tăng hiệu quả.
 
 Hướng dẫn ủ chi tiết xem bài [cách ủ vi sinh với đường mật rỉ trước khi tạt ao](/vi/blog/cach-u-vi-sinh-voi-duong-mat-ri-truoc-khi-tat-ao).
 
@@ -276,7 +276,7 @@ Nhóm này không xử lý nước mà hỗ trợ **đường ruột của tôm*
 
 Hai sản phẩm trộn ăn trong danh mục:
 
-- **US LACTO** (dạng bột, gói 500 g): thành phần *Bacillus* spp. tối thiểu 1,7 × 10⁹ CFU/g. Nhãn hướng dẫn trộn 5 g/kg thức ăn, cho ăn 2 - 3 lần/ngày và suốt vụ nuôi; khi có dấu hiệu phân trắng, phân lỏng, phân đứt khúc thì trộn 10 - 15 g/kg thức ăn. Hòa tan với nước sạch rồi trộn đều lên thức ăn, để yên 15 phút rồi cho tôm ăn.
+- **NB BIOBEST** (dạng bột): thành phần *Bacillus* spp. tối thiểu 1 × 10⁹ CFU/g, gồm 4 chủng *B. subtilis*, *B. licheniformis*, *B. megaterium*, *B. mesentericus*. Nhãn hướng dẫn trộn 10 g/kg thức ăn, cho ăn 2 - 3 lần/ngày và suốt vụ nuôi; khi có dấu hiệu phân trắng, phân lỏng, phân đứt khúc thì trộn 15 g/kg thức ăn. Hòa tan với nước sạch rồi trộn đều lên thức ăn, để yên 15 phút rồi cho tôm ăn.
 - **BIOTIC 99** (dạng nước, chai 1 lít): thành phần *Bacillus* spp. tối thiểu 1,0 × 10⁹ CFU/lít. Nhãn hướng dẫn 3 ml/kg thức ăn, trộn 3 - 4 lần/ngày liên tục suốt vụ; khi có dấu hiệu bệnh đường ruột trộn 5 - 10 ml/kg thức ăn, 3 - 4 lần/ngày liên tục 5 ngày. Nhãn ghi rõ không dùng chung với acid hữu cơ và kháng sinh.
 
 Cả hai đều ghi công dụng bổ sung lợi khuẩn vào thức ăn, hỗ trợ tiêu hóa, hấp thụ, hỗ trợ cải thiện đường ruột và phân. Bà con tham khảo thêm [men tiêu hóa, lợi khuẩn trộn thức ăn cho tôm](/vi/blog/men-tieu-hoa-loi-khuan-tron-thuc-an-cho-tom) và cách trộn đúng ở bài [cách trộn thuốc, chế phẩm vào thức ăn cho tôm](/vi/blog/cach-tron-thuoc-che-pham-vao-thuc-an-cho-tom).
@@ -330,7 +330,7 @@ Tùy tình trạng ao, mật độ, lượng hữu cơ và cách dùng nên khô
 Không nên dùng cùng lúc. Chất sát trùng có thể làm giảm vi sinh có lợi. Bà con đọc nhãn sát trùng, chờ khoảng thời gian phù hợp rồi mới tạt vi sinh, hoặc hỏi kỹ thuật viên để sắp xếp lịch.
 
 ### Vi sinh trộn ăn nên dùng thường xuyên hay chỉ khi tôm có vấn đề?
-Có thể dùng cả hai cách. Nhãn **US LACTO** hướng dẫn liều bổ sung hằng ngày 5 g/kg thức ăn suốt vụ, và liều cao hơn 10 - 15 g/kg khi có dấu hiệu phân trắng, phân lỏng, phân đứt khúc. Khi tôm có dấu hiệu bệnh, bà con nên kiểm tra thêm nguyên nhân và hỏi kỹ thuật viên.`),
+Có thể dùng cả hai cách. Nhãn **NB BIOBEST** hướng dẫn liều bổ sung hằng ngày 10 g/kg thức ăn suốt vụ, và liều cao hơn 15 g/kg khi có dấu hiệu phân trắng, phân lỏng, phân đứt khúc. Khi tôm có dấu hiệu bệnh, bà con nên kiểm tra thêm nguyên nhân và hỏi kỹ thuật viên.`),
   },
 
   /* ------------------------------------------------------------------ */
@@ -370,12 +370,12 @@ Hàm lượng cho biết trong một đơn vị sản phẩm có bao nhiêu ho�
 - **CFU/g, CFU/kg, CFU/lít:** số đơn vị vi sinh sống trong 1 g, 1 kg hoặc 1 lít sản phẩm.
 - **(min):** hàm lượng tối thiểu theo công bố, thực tế có thể cao hơn một chút.
 
-Ví dụ nhãn **SUPER YUCCA** ghi: dịch chiết *Yucca schidigera* tối thiểu 300 ml, hàm lượng saponin trong dịch chiết 12%, dung môi vừa đủ 1.000 ml. Nghĩa là trong mỗi 1.000 ml sản phẩm có tối thiểu 300 ml dịch chiết yucca. Nhãn **MIX 79** ghi P (dạng CaHPO₄) tối thiểu 2.500 mg/kg, Ca (dạng CaCO₃) tối thiểu 2.500 mg/kg, Mg (dạng MgO) tối thiểu 1.200 mg/kg: là các khoáng bổ sung với hàm lượng tính trên mỗi kg sản phẩm.
+Ví dụ nhãn **VH-YUCCA C** ghi: saponin (dịch chiết *Yucca schidigera*) tối thiểu 3%, dung môi (nước RO) vừa đủ 1 lít. Nghĩa là trong mỗi lít sản phẩm có tối thiểu 3% saponin chiết từ cây yucca. Nhãn **MIX 79** ghi P (dạng CaHPO₄) tối thiểu 2.500 mg/kg, Ca (dạng CaCO₃) tối thiểu 2.500 mg/kg, Mg (dạng MgO) tối thiểu 1.200 mg/kg: là các khoáng bổ sung với hàm lượng tính trên mỗi kg sản phẩm.
 
 Bà con không cần nhớ các con số này, nhưng cần so sánh đúng đơn vị khi cân nhắc các sản phẩm tương tự.
 
 ## Công dụng ghi trên nhãn nói lên điều gì?
-Công dụng cho biết mục đích sử dụng được công bố. Hãy chọn sản phẩm theo đúng nhu cầu và hiểu rằng đa số chế phẩm là hỗ trợ, không phải thuốc chữa bệnh. Ví dụ **SUPER YUCCA** ghi công dụng hấp thụ khí độc NH₃ trong ao nuôi, cải thiện chất lượng nước ao nuôi. Khi tôm có dấu hiệu bệnh, bà con nên xác định nguyên nhân (PCR, kỹ thuật viên, thú y) thay vì chỉ dựa vào chế phẩm.
+Công dụng cho biết mục đích sử dụng được công bố. Hãy chọn sản phẩm theo đúng nhu cầu và hiểu rằng đa số chế phẩm là hỗ trợ, không phải thuốc chữa bệnh. Ví dụ **VH-YUCCA C** ghi công dụng hấp thu khí độc NH₃ trong ao nuôi, cải thiện chất lượng nước ao nuôi. Khi tôm có dấu hiệu bệnh, bà con nên xác định nguyên nhân (PCR, kỹ thuật viên, thú y) thay vì chỉ dựa vào chế phẩm.
 
 ## Cách đọc hướng dẫn sử dụng: tỉ lệ "X lít/Y m³"
 Hướng dẫn tạt ao thường viết theo dạng "dùng X lít (hoặc kg) cho Y m³ nước". Đây là liều chuẩn, bà con cần quy đổi sang thể tích ao của mình. Phần tính thể tích ao xem bài [cách tính thể tích nước ao nuôi tôm](/vi/blog/cach-tinh-the-tich-nuoc-ao-nuoi-tom), nhưng để dễ hình dung, ta dùng một ao mẫu.
@@ -384,11 +384,11 @@ Hướng dẫn tạt ao thường viết theo dạng "dùng X lít (hoặc kg) c
 
 **Đổi đơn vị cần nhớ:** 1 lít = 1.000 ml; 1 kg = 1.000 g; 1 m³ nước = 1.000 lít.
 
-## Ví dụ tính liều tạt ao với SUPER YUCCA
-Nhãn **SUPER YUCCA** hướng dẫn:
-- Sử dụng định kỳ: 1 lít cho 5.000 m³ nước, 7 ngày một lần.
-- Khi khí độc cao: 1 lít cho 3.000 m³ nước.
-- Hòa với nước sạch ao nuôi một lượng vừa đủ rồi tạt đều khắp ao vào sáng sớm hoặc chiều mát, mở quạt nước.
+## Ví dụ tính liều tạt ao với VH-YUCCA C
+Nhãn **VH-YUCCA C** hướng dẫn:
+- Sử dụng định kỳ: 1 lít cho 4.000 - 6.000 m³ nước, 7 ngày một lần (các ví dụ dưới đây lấy mức giữa 1 lít/5.000 m³).
+- Khi khí độc cao: 1 lít cho 3.000 - 4.000 m³ nước (các ví dụ dưới đây lấy mức đậm nhất 1 lít/3.000 m³).
+- Pha loãng sản phẩm với 20 lít nước rồi tạt đều khắp ao.
 
 **Ví dụ 1:** ao có diện tích 2.000 m², mực nước 1,2 m, thể tích = 2.000 × 1,2 = 2.400 m³.
 - Liều định kỳ: 2.400 ÷ 5.000 × 1 = 0,48 lít = 480 ml.
@@ -411,10 +411,10 @@ Trong các trường hợp đặc biệt, nhãn có liều khác. Ví dụ để
 ## Cách tính liều trộn thức ăn theo kg
 Liều trộn ăn tính theo khối lượng thức ăn, không theo thể tích ao. Công thức: Lượng sản phẩm = Khối lượng thức ăn (kg) × liều mỗi kg.
 
-Ví dụ với **US LACTO**, nhãn hướng dẫn bổ sung hàng ngày 5 g/kg thức ăn, và 10 - 15 g/kg khi có dấu hiệu phân trắng, phân lỏng, phân đứt khúc:
-- Một cữ ăn 8 kg thức ăn, liều thường: 8 × 5 = 40 g.
-- Một cữ ăn 8 kg, liều cao: 8 × 10 = 80 g đến 8 × 15 = 120 g.
-- Trộn cho 30 kg thức ăn trong ngày, liều thường: 30 × 5 = 150 g.
+Ví dụ với **NB BIOBEST**, nhãn hướng dẫn bổ sung hàng ngày 10 g/kg thức ăn, và 15 g/kg khi có dấu hiệu phân trắng, phân lỏng, phân đứt khúc:
+- Một cữ ăn 8 kg thức ăn, liều thường: 8 × 10 = 80 g.
+- Một cữ ăn 8 kg, liều khi có dấu hiệu: 8 × 15 = 120 g.
+- Trộn cho 30 kg thức ăn trong ngày, liều thường: 30 × 10 = 300 g.
 
 Hòa với nước sạch rồi trộn đều lên thức ăn, để yên 15 phút rồi cho tôm ăn theo nhãn. Chi tiết cách trộn cho đều xem bài [cách trộn thuốc, chế phẩm vào thức ăn cho tôm](/vi/blog/cach-tron-thuoc-che-pham-vao-thuc-an-cho-tom). Lượng thức ăn mỗi cữ có thể ước tính theo [cách tính lượng thức ăn cho tôm thẻ](/vi/blog/cach-tinh-luong-thuc-an-cho-tom-the).
 
@@ -436,8 +436,8 @@ Cần tư vấn cho ao của mình? Gọi hotline 1900 252 667 để kỹ thuậ
 ### "1 lít/3.000 m³" nghĩa là gì?
 Nghĩa là cứ 3.000 m³ nước ao thì dùng 1 lít sản phẩm. Ao 1.500 m³ dùng 0,5 lít, ao 6.000 m³ dùng 2 lít. Công thức: thể tích ao chia cho 3.000 rồi nhân với 1 lít.
 
-### Tính liều cho ao 2.400 m³ với SUPER YUCCA như thế nào?
-Theo nhãn, liều định kỳ là 1 lít/5.000 m³ nên ao 2.400 m³ dùng 2.400 ÷ 5.000 = 0,48 lít (480 ml). Khi khí độc cao dùng liều 1 lít/3.000 m³, tức 2.400 ÷ 3.000 = 0,8 lít (800 ml). Bà con vẫn nên đọc thêm hướng dẫn ghi trên bao bì.
+### Tính liều cho ao 2.400 m³ với VH-YUCCA C như thế nào?
+Theo nhãn **VH-YUCCA C**, liều định kỳ là 1 lít/4.000 - 6.000 m³; lấy mức 1 lít/5.000 m³ thì ao 2.400 m³ dùng 2.400 ÷ 5.000 = 0,48 lít (480 ml). Khi khí độc cao, nhãn ghi 1 lít/3.000 - 4.000 m³; ở mức đậm nhất 1 lít/3.000 m³ thì cần 2.400 ÷ 3.000 = 0,8 lít (800 ml). Bà con vẫn nên đọc thêm hướng dẫn ghi trên bao bì.
 
 ### Có nên tăng liều gấp đôi cho nhanh có hiệu quả không?
 Không nên. Dùng vượt liều hướng dẫn trên nhãn có thể gây lãng phí, thay đổi môi trường đột ngột và làm tôm stress. Nếu thấy tình trạng ao nặng, hãy kiểm tra nguyên nhân gốc (cho ăn, oxy, đáy) và hỏi kỹ thuật viên thay vì tự tăng liều.
@@ -535,7 +535,7 @@ Thể tích tăng giảm tỉ lệ thuận với mực nước. Nếu mực nư�
 ## Áp dụng vào tính liều thuốc
 Khi đã có thể tích, bà con dùng công thức: Lượng dùng = Thể tích ao ÷ Y × X, với nhãn ghi "X cho Y m³".
 
-**Ví dụ với SUPER YUCCA** (nhãn: định kỳ 1 lít/5.000 m³, khi khí độc cao 1 lít/3.000 m³):
+**Ví dụ với VH-YUCCA C** (nhãn: định kỳ 1 lít/4.000 - 6.000 m³, khi khí độc cao 1 lít/3.000 - 4.000 m³; bảng dưới lấy mức 1 lít/5.000 m³ và 1 lít/3.000 m³):
 | Thể tích ao | Liều định kỳ | Liều khi khí độc cao |
 |---|---|---|
 | 1.300 m³ | 0,26 lít (260 ml) | 0,43 lít (khoảng 433 ml) |
@@ -543,7 +543,7 @@ Khi đã có thể tích, bà con dùng công thức: Lượng dùng = Thể tí
 | 4.200 m³ | 0,84 lít (840 ml) | 1,4 lít |
 | 6.000 m³ | 1,2 lít | 2 lít |
 
-Hướng dẫn trên nhãn **SUPER YUCCA**: hòa với nước sạch ao nuôi vừa đủ rồi tạt đều khắp ao lúc sáng sớm hoặc chiều mát, mở quạt nước. Với khoáng **MIX 79** (nhãn: dùng định kỳ 5 kg/3.000 m³), ao 2.400 m³ cần 2.400 ÷ 3.000 × 5 = 4 kg; ao 6.000 m³ cần 10 kg. Hướng dẫn chi tiết cách đọc nhãn và đổi đơn vị xem bài [cách đọc nhãn thuốc, chế phẩm thủy sản và tính liều dùng](/vi/blog/cach-doc-nhan-thuoc-thuy-san-va-tinh-lieu-dung).
+Hướng dẫn trên nhãn **VH-YUCCA C**: pha loãng sản phẩm với 20 lít nước rồi tạt đều khắp ao. Với khoáng **MIX 79** (nhãn: dùng định kỳ 5 kg/3.000 m³), ao 2.400 m³ cần 2.400 ÷ 3.000 × 5 = 4 kg; ao 6.000 m³ cần 10 kg. Hướng dẫn chi tiết cách đọc nhãn và đổi đơn vị xem bài [cách đọc nhãn thuốc, chế phẩm thủy sản và tính liều dùng](/vi/blog/cach-doc-nhan-thuoc-thuy-san-va-tinh-lieu-dung).
 
 ## Mẹo đo thực tế cho dễ và chính xác
 - **Đo kích thước ao bằng thước dây hoặc dây có đánh dấu.** Có thể dùng bản đồ vệ tinh hoặc ứng dụng đo diện tích trên điện thoại để ước tính ban đầu rồi đối chiếu bằng đo thực tế.
@@ -572,6 +572,6 @@ Tính diện tích mặt nước (đáy cộng phần nghiêng hai phía theo m�
 Có. Thể tích tỉ lệ thuận với mực nước. Khi mực nước giảm do bốc hơi, xi phông hoặc tăng do mưa, thay nước, bà con nên đo lại và tính lại trước khi dùng thuốc, chế phẩm, nhất là các sản phẩm nhạy cảm với liều.
 
 ### Dùng chế phẩm theo nhãn "1 lít/5.000 m³" cho ao 1.500 m³ thì cần bao nhiêu?
-Lấy 1.500 ÷ 5.000 = 0,3 lít, tức 300 ml. Đây là ví dụ cách quy đổi tỉ lệ trên nhãn. Với **SUPER YUCCA**, đó là liều định kỳ theo nhãn cho ao 1.500 m³; bà con vẫn nên đọc thêm hướng dẫn ghi trên bao bì.`),
+Lấy 1.500 ÷ 5.000 = 0,3 lít, tức 300 ml. Đây là ví dụ cách quy đổi tỉ lệ trên nhãn. Với **VH-YUCCA C** (nhãn: định kỳ 1 lít/4.000 - 6.000 m³), mức 1 lít/5.000 m³ nằm trong khoảng liều định kỳ cho ao 1.500 m³; bà con vẫn nên đọc thêm hướng dẫn ghi trên bao bì.`),
   },
 ];

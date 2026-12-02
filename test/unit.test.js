@@ -117,3 +117,23 @@ test('parseDosage turns label text into calculator rules', () => {
   assert.deepEqual([r[2].type, r[2].unit, r[2].min, r[2].max], ['feed', 'g', 3, 5]);
   assert.deepEqual(parseDosage('', ''), []);
 });
+
+test('SEO keyword map: lengths, coverage, no misleading claims', () => {
+  const S = require('../src/content/seo');
+  const slugs = require('../src/db/catalog-tim.json').map((p) => p.slug);
+  slugs.forEach((s) => assert.ok(S.products[s], `missing SEO for product ${s}`));
+  ['sat-trung', 'xu-ly-nuoc-day', 'khoang-vitamin', 'men-vi-sinh', 'gan-ruot'].forEach((c) => assert.ok(S.categories[c], `missing category ${c}`));
+  const diseaseSlugs = require('../src/db/seed-data').diseases.map((d) => d.slug);
+  for (const group of ['pages', 'categories', 'products', 'diseases']) {
+    for (const [k, v] of Object.entries(S[group])) {
+      assert.ok([...v.t].length <= 60, `${group}.${k}: title > 60`);
+      const dl = [...v.d].length;
+      assert.ok(dl >= 140 && dl <= 160, `${group}.${k}: description ${dl}`);
+      const text = JSON.stringify(v);
+      S.BANNED.forEach((re) => assert.ok(!re.test(text), `${group}.${k}: banned claim ${re}`));
+      (v.diseases || []).forEach((d) => assert.ok(diseaseSlugs.includes(d), `${group}.${k}: unknown disease ${d}`));
+    }
+  }
+  assert.equal(S.product('clear-12h', 'en'), null);
+  assert.equal(S.product('__proto__', 'vi'), null);
+});

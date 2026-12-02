@@ -302,7 +302,16 @@ Check pH (7.5–8.5), alkalinity, salinity and DO; test 50 post-larvae in a hapa
 1. **Cấp cứu oxy**: mở toàn bộ quạt khí, rải **TÍM DO-OXY** tại khu vực tôm tập trung.
 2. **Cắt khí độc**: tạt **TÍM YUCCA MAX** 1 lít/1.500 m³.
 3. **Ổn định pH và kiềm**: bổ sung khoáng, vôi CaCO₃.
-4. **Xử lý gốc**: sau 24 giờ, dùng men vi sinh và zeolite để phân hủy hữu cơ đáy ao.
+4. **Xử lý gốc**: sau 24 giờ, khi oxy đã ổn định, dùng vi sinh xử lý đáy theo nhãn (ví dụ **CLEAR 12H** hoặc **ROVAZYME**) để phân hủy hữu cơ đáy ao; xi phông nếu là ao bạt.
+
+## Ngưỡng an toàn cần nhớ
+| Khí độc | Ngưỡng tham khảo (ao tôm) | Ghi chú |
+|---|---|---|
+| NH₃ tự do | < 0,1 mg/L | Độc hơn khi pH và nhiệt độ cao; tính từ TAN |
+| NO₂⁻ | < 1 mg/L ở độ mặn > 15‰ | Ao độ mặn thấp (sau mưa) cần giữ thấp hơn, khoảng < 0,5 mg/L |
+| H₂S | < 0,05 mg/L | Độc hơn khi pH thấp – đúng lúc mưa làm pH tụt |
+
+Nguồn: QCVN 02-19:2014/BNNPTNT; Boyd & Tucker (1998). Bảng đầy đủ xem [bảng ngưỡng an toàn môi trường ao nuôi](/vi/blog/bang-nguong-an-toan-moi-truong-ao-nuoi-tom-ca); chi tiết từng khí xem [khí độc NO2](/vi/blog/khi-doc-no2-trong-ao-nuoi-tom) và [khí độc H₂S đáy ao](/vi/blog/khi-doc-h2s-day-ao-nuoi-tom-nhan-biet-xu-ly).
 
 ## Phòng ngừa
 Rải vôi quanh bờ trước cơn mưa, giảm 20–30% thức ăn trong ngày mưa và duy trì men vi sinh định kỳ.`,
@@ -346,7 +355,7 @@ Vi sinh sẽ bị tiêu diệt. Hãy cách tối thiểu 48 giờ sau khi dùng 
 Vi sinh hiếu khí cần oxy. Tạt vào buổi sáng 8–10 giờ và chạy quạt khí.
 
 ## 4. Dùng không đều đặn
-Hệ vi sinh cần được duy trì định kỳ 5–7 ngày/lần, không chỉ dùng khi nước đã xấu.
+Hệ vi sinh cần được duy trì định kỳ theo nhãn (ví dụ **CLEAR 12H**: ao bạt 3 ngày/lần, ao đất 5 ngày/lần; **ROVAZYME**: 5 ngày/lần), không chỉ dùng khi nước đã xấu.
 
 ## 5. Sai liều theo thể tích
 Tính theo **m³ nước** (diện tích × độ sâu), không chỉ theo diện tích mặt ao.`,
@@ -455,14 +464,14 @@ Send samples for an antibiogram. Any medication must follow a veterinarian’s p
 const settings = {
   company: {
     name: 'THỦY SẢN TÍM',
-    legal: L('Công ty TNHH Thuỷ Sản Tím', 'Purple Aquaculture Company Limited', 'Thuỷ Sản Tím 有限责任公司'),
+    legal: L('Công ty TNHH Thủy Sản Tím', 'Purple Aquaculture Company Limited', 'Thủy Sản Tím 有限责任公司'),
     tagline: L('Tinh hoa sinh học · Vững vàng mùa vụ', 'Refined bioscience · Assured harvests', '生物科技精粹 · 稳赢每一季'),
     address: L('295/30 Tân Kỳ Tân Quý, P. Tân Sơn Nhì, TP. Hồ Chí Minh', '295/30 Tan Ky Tan Quy Street, Tan Son Nhi Ward, Ho Chi Minh City, Vietnam', '越南胡志明市新山一坊新奇新贵路295/30号'),
     hotline: '1900 252 667',
     phone: '1900 252 667',
     zalo: '0869739679',
     messenger: 'thuysantim',
-    email: 'Thuysantim@gmail.com',
+    email: 'thuysantim@gmail.com',
     hours: L('Thứ 2 – Thứ 7: 7:30 – 17:30', 'Mon – Sat: 7:30 – 17:30', '周一至周六：7:30 – 17:30'),
     facebook: 'https://facebook.com/',
     youtube: 'https://youtube.com/',
@@ -480,8 +489,13 @@ const settings = {
 };
 
 const postFixes = require('./post-fixes');
-const allPosts = posts.concat(require('./seed-posts'), require('./seed-posts-a'), require('./seed-posts-b'), require('./seed-posts-c'), require('./seed-posts-d'), require('./seed-posts-e'), require('./seed-posts-f'), require('./seed-posts-g'), require('./seed-posts-h'), require('./seed-posts-i'))
+const allPosts = posts.concat(require('./seed-posts'), require('./seed-posts-a'), require('./seed-posts-b'), require('./seed-posts-c'), require('./seed-posts-d'), require('./seed-posts-e'), require('./seed-posts-f'), require('./seed-posts-g'), require('./seed-posts-h'), require('./seed-posts-i'), require('./seed-posts-j'))
   .filter((p) => !postFixes.RETIRED.includes(p.slug));
 allPosts.forEach(postFixes.applyToPost);
+// Kiểm định kiến thức 02/12/2026: vài câu nằm vắt qua chuỗi đã sửa trong post-fixes.js nên sửa tại đây (cùng dữ liệu với syncPostFixesV4).
+const fixesV4 = require('./post-fixes-v4.json').seed;
+for (const p of allPosts) {
+  for (const [from, to] of fixesV4[p.slug] || []) for (const f of ['title', 'excerpt', 'body']) if (p[f] && p[f].vi) p[f].vi = p[f].vi.split(from).join(to);
+}
 
 module.exports = { categories, products, diseases, posts: allPosts, settings };

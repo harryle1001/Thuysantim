@@ -125,7 +125,7 @@ function createApp() {
   });
 
   app.get('/robots.txt', (req, res) => {
-    res.type('text/plain').send(`User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /*/cart\nDisallow: /*/checkout\nDisallow: /*/order/\n\nSitemap: ${config.baseUrl}/sitemap.xml\n`);
+    res.type('text/plain').send(`User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /payment/\nDisallow: /*/cart\nDisallow: /*/checkout\nDisallow: /*/order/\nDisallow: /*/order-lookup\nDisallow: /*/search/\nDisallow: /*?*sort=\nDisallow: /*?*q=\n\nSitemap: ${config.baseUrl}/sitemap.xml\n`);
   });
 
   app.get('/sitemap.xml', async (req, res) => {

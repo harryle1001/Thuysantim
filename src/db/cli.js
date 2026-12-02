@@ -2,7 +2,7 @@
 /* Usage: node src/db/cli.js migrate | seed | reset */
 const { pool, query } = require('../config/db');
 const { migrate } = require('./migrate');
-const { seed } = require('./seed');
+const { seed, syncKnowledge } = require('./seed');
 const { syncCatalog } = require('./sync-catalog');
 
 const TABLES = ['media', 'settings', 'inquiries', 'orders', 'diseases', 'posts', 'products', 'categories', 'users', 'sessions'];
@@ -18,10 +18,12 @@ const TABLES = ['media', 'settings', 'inquiries', 'orders', 'diseases', 'posts',
       await migrate();
       await seed({ force: true });
       await syncCatalog({ force: true });
+      await syncKnowledge();
     } else if (cmd === 'seed') {
       await migrate();
       await seed({ force: process.argv.includes('--force') });
       await syncCatalog({ force: process.argv.includes('--force') });
+      await syncKnowledge();
     } else {
       await migrate();
     }

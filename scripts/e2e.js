@@ -22,11 +22,11 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ThuySanTim@2026';
   ok((await p.textContent('[data-price]')).includes('14.250.000'), 'variant switch updates price');
   await p.fill('input[name=qty]', '3');
   await p.click('.pd__buy [data-add-to-cart]');
-  await p.waitForFunction(() => document.querySelector('[data-cart-count]').textContent === '3');
+  await p.locator('[data-cart-count]', { hasText: /^3$/ }).first().waitFor();
   ok(true, 'add to cart updates badge (3)');
   await p.goto(`${B}/vi/products`);
   await p.click('.pcard [data-add-to-cart] >> nth=1');
-  await p.waitForFunction(() => document.querySelector('[data-cart-count]').textContent === '4');
+  await p.locator('[data-cart-count]', { hasText: /^4$/ }).first().waitFor();
   ok(true, 'add from listing card');
 
   // 2. Cart page qty update
@@ -165,7 +165,7 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ThuySanTim@2026';
   ok((await m.evaluate(() => document.documentElement.scrollWidth)) <= 390, 'no horizontal overflow on mobile product page');
   ok((await m.textContent('.pd__kits')).includes('725.000'), 'bundle price = sum of retail prices');
   await m.click('.pd__buy [data-add-to-cart]');
-  await m.waitForFunction(() => document.querySelector('[data-cart-count]').textContent === '1');
+  await m.locator('[data-cart-count]', { hasText: /^1$/ }).first().waitFor();
   await m.goto(`${B}/vi/cart`);
   ok((await m.$$('.upsell')).length === 1, 'cart suggests the missing bundle item');
   await Promise.all([m.waitForNavigation(), m.click('.upsell button')]);
@@ -173,7 +173,7 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ThuySanTim@2026';
   ok((await m.$$('.upsell')).length === 0 && await m.isVisible('.codtag'), 'upsell gone, COD tag shown');
   await m.goto(`${B}/vi/products`);
   await m.click('[data-add-bundle="bo-lot-xac"]');
-  await m.waitForFunction(() => document.querySelector('[data-cart-count]').textContent === '4');
+  await m.locator('[data-cart-count]', { hasText: /^4$/ }).first().waitFor();
   ok(true, 'add whole bundle from products page');
   await mctx.close();
 
