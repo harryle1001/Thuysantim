@@ -2191,7 +2191,13 @@ html[data-theme='dark'] .pcard__price strong { color: #fff; }
 @container (max-width: 140px) { .pcard__row { flex-wrap: wrap !important; } .pcard__row .pcard__buy { margin-left: auto; } }
 @media (max-width: 340px) { .pcard__row { flex-wrap: wrap !important; } .pcard__price { flex: 1 0 100%; } .pcard__row .pcard__buy { margin-left: auto; } }
 
-/* ===================================================================
+/* SEO: mô tả danh mục dưới lưới sản phẩm (khoảng cách thang φ 16/26/42) */
+.cat-intro { margin-top: 42px; padding: 26px; border: 1px solid var(--line); border-radius: var(--radius-lg); line-height: 1.618; color: var(--muted); max-width: 68ch; }
+.cat-intro__title { font-size: 20px; margin: 0 0 10px; color: var(--ink); }
+.cat-intro p { margin: 0 0 10px; }
+.cat-intro__links a { color: var(--violet); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ==========================================================================
    Web 4 — trải nghiệm mua hàng (thang φ: 6·10·16·26·42 px; 162·262·424 ms)
    ========================================================================== */
 /* Thư viện ảnh: dải ảnh nhỏ cuộn ngang, bộ đếm, vuốt trên ảnh lớn */
@@ -2265,9 +2271,3 @@ html[data-theme='dark'] .pcard__price strong { color: #fff; }
 @media (max-width: 380px) { .mbar__call span b { display: none; } }
 html[data-theme='dark'] .buybar { background: rgba(6, 17, 28, .94); }
 html[data-theme='dark'] .codtag { color: #34d399; }
-=======
-/* SEO: mô tả danh mục dưới lưới sản phẩm (khoảng cách thang φ 16/26/42) */
-.cat-intro { margin-top: 42px; padding: 26px; border: 1px solid var(--line); border-radius: var(--radius-lg); line-height: 1.618; color: var(--muted); max-width: 68ch; }
-.cat-intro__title { font-size: 20px; margin: 0 0 10px; color: var(--ink); }
-.cat-intro p { margin: 0 0 10px; }
-.cat-intro__links a { color: var(--violet); text-decoration: underline; text-underline-offset: 3px; }

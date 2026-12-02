@@ -10,8 +10,8 @@ const { analyzeArticle } = require('../services/article');
 const policies = require('../content/policies');
 const { insertFigures } = require('../services/illustrations');
 const { parseDosage } = require('../utils/dosage');
-const bundles = require('../content/bundles');
 const SEO = require('../content/seo');
+const bundles = require('../content/bundles');
 
 const router = express.Router({ mergeParams: true });
 
@@ -74,8 +74,8 @@ router.get('/products', async (req, res) => {
   const kw = catLoc ? SEO.category(cat.slug, L) : !species ? SEO.page('products', L) : null;
   seoKw(res, kw, catTitle || t('seo.productsTitle'), catLoc ? catLoc.desc : t('seo.productsDesc'), { noindex: Boolean(q || sort || form) });
   const catSeo = catLoc ? SEO.category(cat.slug, L) : null;
-  const catDiseases = catSeo ? (await M.diseases.all()).filter((d) => catSeo.diseases.includes(d.slug)).map((d) => M.localizeDisease(d, L)) : [];
   const kits = !category && !species && !form && !q ? await bundles.list(L) : [];
+  const catDiseases = catSeo ? (await M.diseases.all()).filter((d) => catSeo.diseases.includes(d.slug)).map((d) => M.localizeDisease(d, L)) : [];
   res.render('pages/products', { page: 'products', bundles: kits, categories: cats.map((c) => M.localizeCategory(c, L)), items, filters: { category, species, form, q, sort }, currentCategory: catLoc, catSeo, catDiseases });
 });
 
