@@ -51,6 +51,7 @@ function localeMiddleware(req, res, next) {
   res.locals.L = dict[lang];
   res.locals.tr = (field) => H.tr(field, lang);
   res.locals.money = (n) => H.money(n, lang);
+  res.locals.vlabel = (v) => H.variantLabel(v, lang);
   res.locals.date = (d) => H.formatDate(d, lang);
   res.locals.url = (p = '') => `/${lang}${p}`;
   // path without lang prefix — used by the language switcher & hreflang

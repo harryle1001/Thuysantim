@@ -23,7 +23,7 @@
         <a class="mline__img" href="<%= url('/products/' + l.product.slug) %>"><img src="<%= l.product.imageSrc %>" alt="" width="64" height="64" loading="lazy"></a>
         <div class="mline__info">
           <a class="mline__title" href="<%= url('/products/' + l.product.slug) %>"><%= l.product.title.split('—')[0].trim() %></a>
-          <span class="mline__variant"><%= l.variant %> · <%= money(l.price) %></span>
+          <span class="mline__variant"><%= vlabel(l.variant) %> · <%= money(l.price) %></span>
           <div class="mline__row">
             <span class="mline__qty">
               <button type="button" data-mqty="-1" aria-label="−"><%- icon('minus', '', 14) %></button>

@@ -39,7 +39,7 @@
         <h2><%= t('cart.summary') %></h2>
         <div class="summary__items">
           <% cart.lines.forEach(function (l) { %>
-            <div class="summary__item"><img src="<%= l.product.imageSrc %>" alt=""><span><b><%= l.product.title.split('—')[0].trim() %></b><small><%= l.variant %> × <%= l.qty %></small></span><b><%= money(l.amount) %></b></div>
+            <div class="summary__item"><img src="<%= l.product.imageSrc %>" alt=""><span><b><%= l.product.title.split('—')[0].trim() %></b><small><%= vlabel(l.variant) %> × <%= l.qty %></small></span><b><%= money(l.amount) %></b></div>
           <% }) %>
         </div>
         <div class="summary__row"><span><%= t('cart.subtotal') %></span><b><%= money(cart.subtotal) %></b></div>

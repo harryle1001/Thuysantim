@@ -65,7 +65,7 @@
             <% product.variantList.forEach(function (v, i) { %>
               <label class="variant">
                 <input type="radio" name="vi" value="<%= i %>" <%= i === 0 ? 'checked' : '' %> data-price-label="<%= v.price ? money(v.price) : t('product.requestQuote') %>">
-                <span><b><%= v.label %></b><% if (v.price) { %><small><%= money(v.price) %></small><% } %></span>
+                <span><b><%= vlabel(v.label) %></b><% if (v.price) { %><small><%= money(v.price) %></small><% } %></span>
               </label>
             <% }) %>
           </div>
@@ -94,7 +94,7 @@
           <% if (product.categoryTitle) { %><div><dt><%= t('product.category') %></dt><dd><%= product.categoryTitle %></dd></div><% } %>
           <div><dt><%= t('product.form') %></dt><dd><%= t('product.' + product.form) %></dd></div>
           <div><dt><%= t('product.species2') %></dt><dd><%= t('disease.species.' + product.species) %></dd></div>
-          <div><dt><%= t('product.packing') %></dt><dd><%= product.variantList.map(function (v) { return v.label; }).join(' · ') %></dd></div>
+          <div><dt><%= t('product.packing') %></dt><dd><%= product.variantList.map(function (v) { return vlabel(v.label); }).join(' · ') %></dd></div>
           <div><dt><%= t('product.sku') %></dt><dd><%= product.sku %></dd></div>
         </dl>
 

@@ -45,7 +45,7 @@ module.exports = {
     byCat: '按分类选购',
     all: '全部',
     add: '加入购物车',
-    choose: 'Chọn mua',
+    choose: '选购',
     contact: '询价',
     diseaseTitle: '虾、鱼出现异常？',
     diseaseLead: '30秒查询症状，或通过Zalo发送照片获取咨询。',
@@ -130,7 +130,7 @@ module.exports = {
     note: '仅供参考。需用药治疗的细菌性疾病，请咨询水产兽医并遵守当地兽药法规。',
     search: '输入症状，例如：白便、浮头…', readMore: '查看详情', askExpert: '咨询专家',
   },
-  blog: { title: '知识与资讯', lead: '来自Thủy Sản Tím专家的养殖技术、病害防控与行业资讯。', readMore: '阅读更多', minutes: '分钟阅读', topics: { all: '全部', technique: '养殖技术', disease: '病害防控', news: '新闻' }, related: '更多文章', share: '分享', toc: '目录', faq: '常见问题', updated: '更新于', by: '撰稿', authorBio: 'Thủy Sản Tím水产养殖工程师团队，依据通行的技术资料和产品标签说明编写。', reviewed: '仅供参考', expertTitle: '池塘出现问题？', expertText: '将虾的照片和水质数据发给Thủy Sản Tím技术员，15分钟内免费获得建议。', expertZalo: '通过Zalo咨询技术员', picksTitle: '文中提到的解决方案', picksLead: '借助Thủy Sản Tím生物制剂，更轻松地执行本文流程。', copyLink: '复制链接', copied: '链接已复制', featured: '精选文章', hubTitle: '对虾养殖手册', hubLead: '从最基础的文章开始', backToBlog: '全部文章', keyTakeaways: '要点', searchPlaceholder: '搜索文章：肥水、碱度、有毒气体…', noResults: '暂无匹配文章，请尝试其他关键词。' },
+  blog: { viOnly: '本文目前仅提供越南语版本。', title: '知识与资讯', lead: '来自Thủy Sản Tím专家的养殖技术、病害防控与行业资讯。', readMore: '阅读更多', minutes: '分钟阅读', topics: { all: '全部', technique: '养殖技术', disease: '病害防控', news: '新闻' }, related: '更多文章', share: '分享', toc: '目录', faq: '常见问题', updated: '更新于', by: '撰稿', authorBio: 'Thủy Sản Tím水产养殖工程师团队，依据通行的技术资料和产品标签说明编写。', reviewed: '仅供参考', expertTitle: '池塘出现问题？', expertText: '将虾的照片和水质数据发给Thủy Sản Tím技术员，15分钟内免费获得建议。', expertZalo: '通过Zalo咨询技术员', picksTitle: '文中提到的解决方案', picksLead: '借助Thủy Sản Tím生物制剂，更轻松地执行本文流程。', copyLink: '复制链接', copied: '链接已复制', featured: '精选文章', hubTitle: '对虾养殖手册', hubLead: '从最基础的文章开始', backToBlog: '全部文章', keyTakeaways: '要点', searchPlaceholder: '搜索文章：肥水、碱度、有毒气体…', noResults: '暂无匹配文章，请尝试其他关键词。' },
   contact: {
     title: '联系我们', lead: 'Thủy Sản Tím技术团队随时为您服务。',
     formTitle: '给我们留言', dealerTitle: '申请成为经销商',
