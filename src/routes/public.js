@@ -10,6 +10,7 @@ const { analyzeArticle } = require('../services/article');
 const policies = require('../content/policies');
 const { insertFigures } = require('../services/illustrations');
 const { parseDosage } = require('../utils/dosage');
+const SEO = require('../content/seo');
 
 const router = express.Router({ mergeParams: true });
 
@@ -18,6 +19,8 @@ const formLimiter = rateLimit({ windowMs: 15 * 60 * 1000, limit: 20, standardHea
 const seo = (res, title, description, extra = {}) => {
   res.locals.seo = { title, description, ...extra };
 };
+// Bản tiếng Việt dùng tiêu đề/mô tả đã tối ưu từ khóa (src/content/seo.js) khi có.
+const seoKw = (res, kw, title, description, extra = {}) => (kw ? seo(res, kw.t, kw.d, { keywords: [kw.kw].concat(kw.kw2 || []), ...extra }) : seo(res, title, description, extra));
 
 /* ---------------- Home ---------------- */
 router.get('/', async (req, res) => {
@@ -28,7 +31,7 @@ router.get('/', async (req, res) => {
     M.posts.list({ limit: 14 }),
     M.diseases.all(),
   ]);
-  seo(res, res.locals.t('meta.title'), res.locals.t('meta.description'));
+  seoKw(res, SEO.page('home', L), res.locals.t('meta.title'), res.locals.t('meta.description'));
   res.render('pages/home', {
     page: 'home',
     categories: cats.map((c) => M.localizeCategory(c, L)),
@@ -67,9 +70,11 @@ router.get('/products', async (req, res) => {
   const catLoc = cat ? M.localizeCategory(cat, L) : null;
   const t = res.locals.t;
   const catTitle = catLoc && (L === 'vi' ? `${catLoc.title} cho tôm, cá | Thủy Sản Tím` : `${catLoc.title} | Thủy Sản Tím`);
-  seo(res, catTitle || t('seo.productsTitle'),
-    catLoc ? catLoc.desc : t('seo.productsDesc'), { noindex: Boolean(q || sort || form) });
-  res.render('pages/products', { page: 'products', categories: cats.map((c) => M.localizeCategory(c, L)), items, filters: { category, species, form, q, sort }, currentCategory: catLoc });
+  const kw = catLoc ? SEO.category(cat.slug, L) : !species ? SEO.page('products', L) : null;
+  seoKw(res, kw, catTitle || t('seo.productsTitle'), catLoc ? catLoc.desc : t('seo.productsDesc'), { noindex: Boolean(q || sort || form) });
+  const catSeo = catLoc ? SEO.category(cat.slug, L) : null;
+  const catDiseases = catSeo ? (await M.diseases.all()).filter((d) => catSeo.diseases.includes(d.slug)).map((d) => M.localizeDisease(d, L)) : [];
+  res.render('pages/products', { page: 'products', categories: cats.map((c) => M.localizeCategory(c, L)), items, filters: { category, species, form, q, sort }, currentCategory: catLoc, catSeo, catDiseases });
 });
 
 // Instant search suggestions (accent-insensitive: "tom" finds "tôm")
@@ -103,19 +108,29 @@ router.get('/products/:slug', async (req, res, next) => {
     // Articles that mention this product (internal links both ways)
     query("SELECT * FROM posts WHERE is_published = 1 AND published_at <= NOW() AND body LIKE ? ORDER BY published_at DESC LIMIT 3", [`%${shortName}%`]),
   ]);
-  const diseases = allDiseases.map((d) => M.localizeDisease(d, L)).filter((d) => d.productIdList.includes(row.id));
+  const linked = (SEO.products[row.slug] && SEO.products[row.slug].diseases) || [];
+  const diseases = allDiseases.map((d) => M.localizeDisease(d, L)).filter((d) => d.productIdList.includes(row.id) || linked.includes(d.slug));
+  // Liên kết nội bộ sản phẩm ↔ bài viết: thiếu bài nhắc tên sản phẩm thì lấy bài theo từ khóa chính.
+  const kwSeo = SEO.products[row.slug];
+  if (guides.length < 3 && kwSeo) {
+    const catKw = SEO.categories[row.category_slug] || {};
+    const terms = [kwSeo.kw].concat(kwSeo.kw2 || [], catKw.kw || [], catKw.kw2 || []).slice(0, 10);
+    const more = await query(`SELECT * FROM posts WHERE is_published = 1 AND published_at <= NOW() AND (${terms.map(() => 'title LIKE ? OR body LIKE ?').join(' OR ')}) ORDER BY published_at DESC LIMIT 6`, terms.flatMap((w) => [`%${w}%`, `%${w}%`]));
+    more.filter((p) => !guides.some((g) => g.id === p.id)).slice(0, 3 - guides.length).forEach((p) => guides.push(p));
+  }
   const v0 = product.variantList[0];
   const metaDesc = `${product.title.split('—')[0].trim()} chính hãng: ${product.summaryText.replace(/…$/, '').replace(/\.?$/, '.')}${v0 ? ` ${v0.label}${product.minPrice ? ' – ' + res.locals.money(product.minPrice) : ''}.` : ''} Giao toàn quốc, kỹ thuật tư vấn miễn phí.`;
-  seo(res, `${product.title} | Thủy Sản Tím`, req.locale !== 'vi' ? product.summaryText.slice(0, 165) : metaDesc.length > 165 ? metaDesc.slice(0, 162).replace(/\s+\S*$/, '') + '…' : metaDesc, { image: `${res.locals.config.baseUrl}${product.imageSrc}`, type: 'product' });
+  const pSeo = SEO.product(row.slug, L);
+  seoKw(res, pSeo, `${product.title} | Thủy Sản Tím`, req.locale !== 'vi' ? product.summaryText.slice(0, 165) : metaDesc.length > 165 ? metaDesc.slice(0, 162).replace(/\s+\S*$/, '') + '…' : metaDesc, { image: `${res.locals.config.baseUrl}${product.imageSrc}`, type: 'product' });
   const doseRules = parseDosage(H.tr(row.dosage, 'vi'), product.dosageText);
-  res.render('pages/product', { page: 'products', product, doseRules, related: related.map((p) => M.localizeProduct(p, L)), diseases, guides: guides.map((p) => M.localizePost(p, L)) });
+  res.render('pages/product', { page: 'products', product, doseRules, pSeo, related: related.map((p) => M.localizeProduct(p, L)), diseases, guides: guides.map((p) => M.localizePost(p, L)) });
 });
 
 /* ---------------- Diseases ---------------- */
 router.get('/diseases', async (req, res) => {
   const L = req.locale;
   const rows = await M.diseases.all();
-  seo(res, res.locals.t('seo.diseasesTitle'), res.locals.t('seo.diseasesDesc'));
+  seoKw(res, SEO.page('diseases', L), res.locals.t('seo.diseasesTitle'), res.locals.t('seo.diseasesDesc'));
   res.render('pages/diseases', { page: 'diseases', items: rows.map((d) => M.localizeDisease(d, L)) });
 });
 
@@ -124,9 +139,12 @@ router.get('/diseases/:slug', async (req, res, next) => {
   const row = await M.diseases.bySlug(req.params.slug);
   if (!row) return next();
   const disease = M.localizeDisease(row, L);
-  const [prods, all] = await Promise.all([M.products.byIds(disease.productIdList), M.diseases.all()]);
+  // Bệnh ↔ sản phẩm: thêm sản phẩm hỗ trợ khai báo trong bản đồ từ khóa (src/content/seo.js)
+  const extraSlugs = Object.keys(SEO.products).filter((s) => (SEO.products[s].diseases || []).includes(row.slug));
+  const [prods0, all, extra] = await Promise.all([M.products.byIds(disease.productIdList), M.diseases.all(), Promise.all(extraSlugs.map((s) => M.products.bySlug(s)))]);
+  const prods = prods0.concat(extra.filter((p) => p && !prods0.some((q) => q.id === p.id)));
   const dTitle = { vi: `${disease.title}: dấu hiệu, nguyên nhân và cách phòng trị`, en: `${disease.title}: signs, causes and prevention`, zh: `${disease.title}：症状、病因与防治` }[L];
-  seo(res, `${dTitle} | Thủy Sản Tím`, `${disease.pathogenText}. ${disease.symptomsText}`.replace(/\s+/g, ' ').slice(0, 165));
+  seoKw(res, SEO.disease(row.slug, L), `${dTitle} | Thủy Sản Tím`, `${disease.pathogenText}. ${disease.symptomsText}`.replace(/\s+/g, ' ').slice(0, 165));
   res.render('pages/disease', {
     page: 'diseases',
     disease,
@@ -144,7 +162,8 @@ router.get('/blog', async (req, res) => {
   const [rows, total] = await Promise.all([M.posts.list({ topic, limit: per, offset: (pageNo - 1) * per }), M.posts.count({ topic })]);
   const t = res.locals.t;
   const base = topic ? `${t('seo.topicTitles.' + topic)} | Thủy Sản Tím` : t('seo.blogTitle');
-  seo(res, pageNo > 1 ? base.replace(' | ', ` – ${t('seo.page')} ${pageNo} | `) : base, t('seo.blogDesc'));
+  if (!topic && pageNo === 1) seoKw(res, SEO.page('blog', L), base, t('seo.blogDesc'));
+  else seo(res, pageNo > 1 ? base.replace(' | ', ` – ${t('seo.page')} ${pageNo} | `) : base, t('seo.blogDesc'));
   res.render('pages/blog', { page: 'blog', items: rows.map((p) => M.localizePost(p, L)), topic, pageNo, pages: Math.max(1, Math.ceil(total / per)) });
 });
 
@@ -210,7 +229,7 @@ router.get('/policies/:slug', (req, res, next) => {
 });
 
 router.get('/contact', (req, res) => {
-  seo(res, res.locals.t('seo.contactTitle'), res.locals.t('seo.contactDesc'));
+  seoKw(res, SEO.page('contact', req.locale), res.locals.t('seo.contactTitle'), res.locals.t('seo.contactDesc'));
   res.render('pages/contact', { page: 'contact', form: {}, sent: req.query.sent === '1', kind: req.query.kind === 'dealer' ? 'dealer' : 'contact' });
 });
 

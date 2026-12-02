@@ -2189,3 +2189,9 @@ html[data-theme='dark'] .pcard__price strong { color: #fff; }
 @container (max-width: 200px) { .pcard__row .pcard__buy svg { display: none; } }
 @container (max-width: 140px) { .pcard__row { flex-wrap: wrap !important; } .pcard__row .pcard__buy { margin-left: auto; } }
 @media (max-width: 340px) { .pcard__row { flex-wrap: wrap !important; } .pcard__price { flex: 1 0 100%; } .pcard__row .pcard__buy { margin-left: auto; } }
+
+/* SEO: mô tả danh mục dưới lưới sản phẩm (khoảng cách thang φ 16/26/42) */
+.cat-intro { margin-top: 42px; padding: 26px; border: 1px solid var(--line); border-radius: var(--radius-lg); line-height: 1.618; color: var(--muted); max-width: 68ch; }
+.cat-intro__title { font-size: 20px; margin: 0 0 10px; color: var(--ink); }
+.cat-intro p { margin: 0 0 10px; }
+.cat-intro__links a { color: var(--violet); text-decoration: underline; text-underline-offset: 3px; }

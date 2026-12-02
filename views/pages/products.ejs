@@ -8,7 +8,7 @@
   const total = categories.reduce(function (s, c) { return s + c.product_count; }, 0);
 %>
 <%- include('../partials/page-hero', {
-  title: currentCategory ? currentCategory.title : t('product.title'),
+  title: typeof catSeo !== 'undefined' && catSeo ? catSeo.h1 : currentCategory ? currentCategory.title : t('product.title'),
   lead: currentCategory ? currentCategory.desc : t('product.lead'),
   eyebrow: t('nav.products'),
   crumbs: currentCategory ? [{ label: t('nav.products'), href: url('/products') }, { label: currentCategory.title }] : [{ label: t('nav.products') }]
@@ -76,6 +76,13 @@
         <div class="pgrid pgrid--shop">
           <% items.forEach(function (p, i) { %><%- include('../partials/product-card', { p, eager: i < 2 ? 'high' : i < 4 }) %><% }) %>
         </div>
+        <% if (typeof catSeo !== 'undefined' && catSeo && !filters.q) { %>
+        <section class="cat-intro" aria-labelledby="cat-intro-title">
+          <h2 id="cat-intro-title" class="cat-intro__title"><%= catSeo.h1 %>: chọn sản phẩm thế nào?</h2>
+          <p><%= catSeo.intro %></p>
+          <% if (catDiseases.length) { %><p class="cat-intro__links"><b>Bệnh liên quan:</b> <% catDiseases.forEach(function (d, i) { %><%= i ? ' · ' : '' %><a href="<%= url('/diseases/' + d.slug) %>"><%= d.title %></a><% }) %> · <a href="<%= url('/blog') %>">Kỹ thuật nuôi tôm</a></p><% } %>
+        </section>
+        <% } %>
       <% } else { %>
         <div class="empty"><%- icon('search', '', 40) %><p><%= t('product.empty') %></p><a class="btn btn--outline" style="margin-top:18px" href="<%= url('/products') %>"><%= t('product.all') %></a></div>
       <% } %>
