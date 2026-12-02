@@ -18,10 +18,10 @@ const url = (p) => durl(path.resolve(HERE, p));
 const F = (n) => durl(`${TIM}/nhan/fonts/${n}`);
 const GIAM = 0.3;
 
-// Giá = giá đang đăng trên Shopee 02/12/2026 × số trong thùng (MIX 79, VITA C còn NET × 3; 4 SP kia NET × 3,3).
+// Giá = giá Shopee = NET × 3,3 (web = NET × 5), cả 14 SP từ 02/12/2026, × số trong thùng.
 const SP = [
-  ['mix-79', 'MIX 79', 'Khoáng tạt ao', 'Thùng 5 gói × 5 kg', 5 * 135000],
-  ['vita-c-tat-new', 'VITA C TAT NEW', 'Vitamin C tạt, chống sốc', 'Thùng 5 gói × 5 kg', 5 * 210000],
+  ['mix-79', 'MIX 79', 'Khoáng tạt ao', 'Thùng 5 gói × 5 kg', 5 * 148500],
+  ['vita-c-tat-new', 'VITA C TAT NEW', 'Vitamin C tạt, chống sốc', 'Thùng 5 gói × 5 kg', 5 * 231000],
   ['clear-12h', 'CLEAR 12H', 'Vi sinh xử lý đáy, nhớt bạt', 'Thùng 30 gói × 227 g', 30 * 313500],
   ['liver-max', 'LIVER - MAX', 'Hỗ trợ bồi bổ gan', 'Thùng 20 chai × 1 lít', 20 * 264000],
   ['ben-copper-500', 'BEN COPPER 500', 'Xử lý tảo, ổn định màu nước', 'Thùng 20 chai × 1 lít', 20 * 643500],
