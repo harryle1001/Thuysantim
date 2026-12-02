@@ -46,7 +46,7 @@ Nguồn: file DM-NHUONG.xlsx (21/11/2026), 19 sản phẩm — đã thay danh m�
 - Giá nhập = "Giá NET công ty giao" trong phụ lục bảng kê Danh mục 15SP Noben nhượng (xem `gia-nhap.js`).
 - Giá áp dụng riêng cho THỦY SẢN TÍM, không áp dụng cho công ty / đơn vị khác. (ghi rõ trên bảng giá nhập).
 - Giá bán lẻ = giá NET × 5 (đổi từ ×3 ngày 27/11/2026). Giá sỉ theo thùng = giá lẻ × số/thùng.
-- Số mỗi thùng (`so_moi_thung`): gói 227/250/500 g = 30 gói; gói 3 kg = 10 gói; gói 5 kg = 5 gói; chai 1 lít = 20 chai; chai 500 ml = 30 chai. VH-DIO 99: chai nhựa 20 chai/thùng, chai sành 15 chai/thùng. Không dùng giá MISA cũ (nhiều mã thấp hơn giá NET).
+- Số mỗi thùng (`so_moi_thung`): gói 227/250/500 g = 30 gói; gói 3 kg = 10 gói; gói 5 kg = 5 gói; chai 1 lít = 16 chai (người dùng xác nhận 03/12/2026: "thùng thì chỉ có 16 chai"); chai 500 ml = 16 chai; VH-DIO 99 chai sành cũng 16 chai. Gói 227/250/500 g = 30 gói, gói 3 kg = 10 gói (xác nhận 03/12/2026). Gói 5 kg (MIX 79, VITA C TAT NEW): không làm ảnh/ưu đãi "mua thùng 5 gói" (người dùng: "bỏ 5 gói"). Không dùng giá MISA cũ (nhiều mã thấp hơn giá NET).
 - Giá NET và hệ số nằm ở `nhan/gia-noi-bo.json` — chỉ để trên máy, KHÔNG commit (thông tin nội bộ). Quy cách ứng với giá: `quy_cach_gia` trong san-pham.json.
 
 ## Còn thiếu (chờ chủ dự án)
