@@ -4,7 +4,7 @@
 //   node nhan/video.js --chi vh-glubenco-pro --loai motion   video motion graphic 4K 30 fps (~21 s)
 //   node nhan/video.js --chi vh-glubenco-pro --loai xoay     xoay 360° 4K 60 fps (12 s, lặp liền mạch)
 //   --w 1920 --h 1080 --fps 30 --thu 40   (xem thử: khổ nhỏ, chỉ render khung 40)
-// Cần THREE_JS như mockup.js và ffmpeg (libx264).
+// Cần THREE_JS như mockup.js và ffmpeg (h264_nvenc).
 const fs = require('fs');
 const path = require('path');
 const { spawn } = require('child_process');
@@ -224,7 +224,7 @@ async function main() {
   }
   const file = path.join(OUT, `${slug}-video-${LOAI === 'xoay' ? 'xoay-360' : 'motion'}-${H >= 2160 ? '4k' : H + 'p'}.mp4`);
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', String(FPS), '-i', '-',
-    '-c:v', 'libx264', '-preset', 'slow', '-crf', '15', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-movflags', '+faststart', file], { stdio: ['pipe', 'inherit', 'inherit'] });
+    '-c:v', 'h264_nvenc', '-preset', 'p6', '-cq', '15', '-b:v', '0', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-movflags', '+faststart', file], { stdio: ['pipe', 'inherit', 'inherit'] });
   const t0 = Date.now();
   for (let i = 0; i < N; i++) {
     const url = await page.evaluate(([t, d]) => window.frame(t, d), [i / FPS, DUR]);

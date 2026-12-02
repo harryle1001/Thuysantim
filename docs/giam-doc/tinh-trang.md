@@ -1,0 +1,28 @@
+# Sổ giám đốc — Thủy sản Tím
+
+(Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
+
+## 2026-12-02 — báo cáo NGÀY
+- 1 commit 7d61581: email đơn hàng/form liên hệ luôn về thuysantim@gmail.com; cài Gmail + mật khẩu ứng dụng trong Quản trị, nút gửi thử.
+- Soát: form sau CSRF, ô mật khẩu không hiện lại (để trống = giữ), email khách đã escapeHtml. Không có .env trong git.
+- Rủi ro: commonLocals vẫn đưa cả `settings.mail` (mật khẩu) vào mọi trang; hiện không view nào in ra → chưa lộ, nhưng nên lọc như trang lỗi.
+- Mật khẩu lưu thô trong DB: ai đọc được DB/backup là có quyền gửi mail.
+- Web chạy 1,1 s. 8 thay đổi chưa commit của chủ (không đụng).
+
+## 2026-12-01 — báo cáo THÁNG
+- 0 commit mới; 2 thay đổi chưa commit của chủ (không đụng). Web chạy 1,2 s.
+- Viết lại định hướng 12 tháng + 3 mục tiêu Q1/2027 trong chien-luoc.md.
+- Tháng 11 không chấm được: chưa có mục tiêu đặt trước, chưa có số đơn.
+- Tin: XK tôm 9T/2026 3,7 tỷ USD +11% (VOV 22/10); giá tôm nguyên liệu giảm 10–25% (giả thuyết).
+- Thêm phương án #3 đại lý cao cấp chọn lọc.
+
+## 2026-11-30 — báo cáo TUẦN
+- 5 commit: CRM, VietQR HDBank, 12 bài SEO, địa chỉ NPP Tân Kỳ Tân Quý, Search Console.
+- CRM nằm sau requireAdmin + CSRF: ổn. Rủi ro nhỏ: file CSV chưa chặn công thức (=, +, -, @).
+- Không có .env trong git (chỉ .env.example). Web chạy 0,9 s (thuysantim.com; sổ ghi .vn — cần thống nhất).
+- Nhãn đổi địa chỉ: phải khớp hồ sơ công bố, chưa kiểm được.
+- Phương án #1 online+CRM; hành động tuần: gọi lại 100% khách CRM.
+
+## 2026-11-30 — nhận việc
+- Giám đốc `giam-doc-tim` (Opus) + `nv-nghien-cuu` (Haiku). Báo cáo chung lúc 3:33.
+- Repo sạch, commit mới nhất 30f3418 (hotline 1900 252 667).

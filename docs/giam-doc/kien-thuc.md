@@ -1,0 +1,19 @@
+# Sổ kiến thức — Thủy sản Tím
+
+## Bài học
+- 2026-11-30: Hotline chung 1900 252 667, Zalo giữ số di động.
+
+- 2026-11-30: Tìm web không ra giá lẻ đối thủ (Shopee không lộ qua tìm kiếm) → phải khảo sát tay trên Shopee/đại lý.
+
+- 2026-12-01: Mục tiêu quý không có số gốc thì không đo được → tháng đầu phải xin số đơn/doanh thu thật trước khi đặt chỉ tiêu.
+
+- 2026-12-02: Mật khẩu ứng dụng Gmail lưu trong bảng settings → mọi chỗ đưa `settings` ra trang (middleware commonLocals, trang lỗi) phải bỏ khóa `mail`; mới lọc ở trang lỗi, chưa lọc ở commonLocals.
+
+## Thị trường
+- 2026-12-01: XK tôm 9T/2026 3,7 tỷ USD, +11%; VASEP dự báo cả năm 5,1–5,2 tỷ USD (VOV, 22/10/2026). Mâu thuẫn số 10T ~4,21 tỷ bên dưới → dùng số VOV.
+- 2026-12-01: Thông tư 16/2026/TT-BNNMT (9/3/2026) quản lý giống, thức ăn, sản phẩm xử lý môi trường — chưa đọc nội dung. Dự thảo 10/2026 miễn công bố hợp quy cho thuốc thú y đã có GCN lưu hành (chưa kiểm chứng).
+- 2026-12-01: Giá tôm thẻ nguyên liệu miền Tây giảm 10–25% so với đầu năm (Tuổi Trẻ, 11/6/2026, giả thuyết).
+- 2026-11-30 (giả thuyết, chưa có link gốc): XK tôm 10T/2026 ~4,21 tỷ USD, +8,8%.
+- Giá XK tôm chân trắng sang Mỹ 12,8–14,1 USD/kg (VASEP, Q3, chưa mở được trang gốc).
+- Mỹ đã chốt thuế chống bán phá giá tôm VN (VietnamNews; sơ bộ tới 35,29%) → nhà nuôi bị ép giá, nhạy chi phí thuốc.
+- Quy mô thị trường probiotics thủy sản: nguồn mâu thuẫn (1,35 vs 12,98 tỷ USD) — không dùng.
