@@ -68,12 +68,22 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ThuySanTim@2026';
   ok(p.url().includes('/en/order/'), 'COD order placed (EN)');
 
   // 5. Contact form (ZH) + callback ajax
-  await p.goto(`${B}/zh/contact`);
+  // Trang liên hệ nhúng Google Maps: chỉ chờ DOM, không chờ iframe ngoài (CI mạng chậm làm "load" kéo dài)
+  await p.goto(`${B}/zh/contact`, { waitUntil: 'domcontentloaded' });
   await p.fill('#c-name', '王先生');
   await p.fill('#c-phone', '0988777666');
   await p.fill('#c-msg', '想了解经销政策');
-  await Promise.all([p.waitForNavigation(), p.click('.form-card button[type=submit]')]);
-  ok(await p.isVisible('[data-toast].toast--success'), 'contact form success toast (ZH)');
+  // Chờ trang GET sau chuyển hướng 302 từ POST /zh/inquiry
+  const [backRes] = await Promise.all([
+    p.waitForResponse((r) => { const from = r.request().redirectedFrom(); return Boolean(from && from.method() === 'POST' && from.url().endsWith('/zh/inquiry')); }),
+    p.click('.form-card button[type=submit]'),
+  ]);
+  await p.waitForLoadState('domcontentloaded');
+  // Chờ trang sau chuyển hướng hiện toast; nếu sai, in URL + nội dung toast để biết nguyên nhân
+  const flash = p.locator('[data-toast]');
+  await flash.waitFor({ state: 'attached', timeout: 8000 }).catch(() => {});
+  const flashCls = (await flash.getAttribute('class').catch(() => '')) || '';
+  ok(flashCls.includes('toast--success'), `contact form success toast (ZH)${flashCls.includes('toast--success') ? '' : ` → url=${p.url()} class="${flashCls}" text="${((await flash.textContent().catch(() => '')) || '').trim()}" back=${backRes.status()} name="${await p.inputValue('#c-name').catch(() => '?')}"`}`);
   await p.goto(`${B}/vi`);
   await p.fill('#cta-name', 'Chị Lan');
   await p.fill('#cta-phone', '0911222333');
@@ -117,8 +127,14 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ThuySanTim@2026';
   const rows = await p.$$('.variant-row');
   await (await rows[rows.length - 1].$('input[name=variant_label]')).fill('Thùng 25 kg');
   await (await rows[rows.length - 1].$('input[name=variant_price]')).fill('11500000');
-  await Promise.all([p.waitForNavigation(), p.click('button:has-text("Lưu thay đổi")')]);
-  ok(await p.isVisible('.flash--success'), 'product saved with new variant');
+  // Chờ đúng trang GET sau chuyển hướng 302 từ POST lưu sản phẩm (form multipart) rồi mới tìm thông báo
+  const [savedRes] = await Promise.all([
+    p.waitForResponse((r) => { const from = r.request().redirectedFrom(); return Boolean(from && from.method() === 'POST' && from.url().includes('/admin/products')); }),
+    p.click('button:has-text("Lưu thay đổi")'),
+  ]);
+  await p.waitForLoadState('domcontentloaded');
+  const savedFlash = await p.locator('.flash--success').first().waitFor({ timeout: 8000 }).then(() => true, () => false);
+  ok(savedFlash, `product saved with new variant${savedFlash ? '' : ` → url=${p.url()} back=${savedRes.status()} flash="${((await p.locator('.flash').first().textContent().catch(() => '')) || '').trim()}"`}`);
 
   await p.goto(`${B}/admin/posts/new`);
   const slug = `bai-test-${Date.now()}`;
@@ -165,7 +181,7 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ThuySanTim@2026';
   ok((await m.evaluate(() => document.documentElement.scrollWidth)) <= 390, 'no horizontal overflow on mobile product page');
   ok((await m.textContent('.pd__kits')).includes('725.000'), 'bundle price = sum of retail prices');
   await m.click('.pd__buy [data-add-to-cart]');
-  await m.waitForFunction(() => document.querySelector('[data-cart-count]').textContent === '1');
+  await m.locator('[data-cart-count]', { hasText: /^1$/ }).first().waitFor();
   await m.goto(`${B}/vi/cart`);
   ok((await m.$$('.upsell')).length === 1, 'cart suggests the missing bundle item');
   await Promise.all([m.waitForNavigation(), m.click('.upsell button')]);
@@ -173,7 +189,7 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ThuySanTim@2026';
   ok((await m.$$('.upsell')).length === 0 && await m.isVisible('.codtag'), 'upsell gone, COD tag shown');
   await m.goto(`${B}/vi/products`);
   await m.click('[data-add-bundle="bo-lot-xac"]');
-  await m.waitForFunction(() => document.querySelector('[data-cart-count]').textContent === '4');
+  await m.locator('[data-cart-count]', { hasText: /^4$/ }).first().waitFor();
   ok(true, 'add whole bundle from products page');
   await mctx.close();
 
