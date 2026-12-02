@@ -18,10 +18,10 @@ const url = (p) => durl(path.resolve(HERE, p));
 const F = (n) => durl(`${TIM}/nhan/fonts/${n}`);
 const GIAM = 0.3;
 
-// Giá = giá Shopee (NET × 3,3, web = NET × 5) × số trong thùng.
+// Giá = giá đang đăng trên Shopee 02/12/2026 × số trong thùng (MIX 79, VITA C còn NET × 3; 4 SP kia NET × 3,3).
 const SP = [
-  ['mix-79', 'MIX 79', 'Khoáng tạt ao', 'Thùng 5 gói × 5 kg', 5 * 148500],
-  ['vita-c-tat-new', 'VITA C TAT NEW', 'Vitamin C tạt, chống sốc', 'Thùng 5 gói × 5 kg', 5 * 231000],
+  ['mix-79', 'MIX 79', 'Khoáng tạt ao', 'Thùng 5 gói × 5 kg', 5 * 135000],
+  ['vita-c-tat-new', 'VITA C TAT NEW', 'Vitamin C tạt, chống sốc', 'Thùng 5 gói × 5 kg', 5 * 210000],
   ['clear-12h', 'CLEAR 12H', 'Vi sinh xử lý đáy, nhớt bạt', 'Thùng 30 gói × 227 g', 30 * 313500],
   ['liver-max', 'LIVER - MAX', 'Hỗ trợ bồi bổ gan', 'Thùng 20 chai × 1 lít', 20 * 264000],
   ['ben-copper-500', 'BEN COPPER 500', 'Xử lý tảo, ổn định màu nước', 'Thùng 20 chai × 1 lít', 20 * 643500],
@@ -97,7 +97,7 @@ const C = SP.length > 4 ? 3 : 2; // số cột lưới
       <div class="k" style="margin-top:68px">CHƯƠNG TRÌNH MÙA KHÔ</div>
       <div class="h" style="font-size:68px;margin-top:16px">Combo thùng<br>giá sỉ</div>
       <div style="display:flex;align-items:flex-end;gap:16px;margin-top:16px"><span style="font-size:42px;font-weight:700;color:var(--gold2);padding-bottom:26px">GIẢM</span><span class="pct" style="font-size:178px">30%</span></div>
-      <div class="ship" style="margin-top:26px;font-size:26px;padding:16px 26px">${TRUCK(32)}MIỄN PHÍ VẬN CHUYỂN</div>
+      <div class="ship" style="margin-top:26px;font-size:26px;padding:16px 26px">${TRUCK(32)}FREESHIP · GIẢM TỚI 150K PHÍ SHIP</div>
       <div class="note" style="position:absolute;left:68px;right:68px;bottom:68px;font-size:26px;line-height:1.618">Mua nguyên thùng, giá như đại lý.<br><span class="cta" style="font-size:26px;padding:10px 26px;margin-top:16px">Chat với shop để đặt</span></div>
     </div>${cards}`]);
 }
@@ -114,7 +114,7 @@ const C = SP.length > 4 ? 3 : 2; // số cột lưới
         <div><div class="k">CHƯƠNG TRÌNH MÙA KHÔ</div><div class="h" style="font-size:68px;margin-top:10px">Combo thùng<br>giá sỉ</div></div>
         <div style="text-align:right"><div style="font-size:26px;font-weight:700;color:var(--gold2);letter-spacing:.16em">GIẢM</div><div class="pct" style="font-size:178px">30%</div></div>
       </div>
-      <div class="ship" style="position:absolute;left:68px;bottom:26px;font-size:20px;padding:10px 26px">${TRUCK(26)}MIỄN PHÍ VẬN CHUYỂN</div>
+      <div class="ship" style="position:absolute;left:68px;bottom:26px;font-size:20px;padding:10px 26px">${TRUCK(26)}FREESHIP · GIẢM TỚI 150K PHÍ SHIP</div>
     </div>${cards}`]);
 }
 // 3) Ảnh bìa combo cho từng sản phẩm 1200×1200 (ảnh 1 của deal trên Shopee)
@@ -133,7 +133,7 @@ for (const p of SP) {
       <div class="old" style="font-size:26px;color:rgba(255,255,255,.6)">${vnd(p.gia)}</div>
       <div style="font-size:42px;font-weight:700;color:#fff">${vnd(p.moi)}</div>
       <div style="font-size:20px;font-weight:600;color:var(--gold2)">chỉ ${vnd(Math.round(p.moi / p.so / 100) * 100)}/${p.dv}</div>
-      <div class="ship" style="margin-top:auto;font-size:16px;padding:10px 16px;align-self:flex-start">${TRUCK(26)}FREESHIP</div>
+      <div class="ship" style="margin-top:auto;font-size:16px;padding:10px 16px;align-self:flex-start">${TRUCK(26)}FREESHIP · GIẢM TỚI 150K</div>
     </div>`]);
 }
 
