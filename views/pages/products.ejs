@@ -83,4 +83,13 @@
   </div>
 </section>
 
+<% if (typeof bundles !== 'undefined' && bundles.length) { %>
+<section class="section section--tint" id="bo-giai-phap">
+  <div class="container">
+    <div class="section__head"><span class="eyebrow"><%= t('ux.bundle.eyebrow') %></span><h2 class="section__title"><%= t('ux.bundle.title') %></h2><p class="section__lead"><%= t('ux.bundle.lead') %></p></div>
+    <div class="kits"><% bundles.forEach(function (b) { %><%- include('../partials/bundle-card', { b }) %><% }) %></div>
+  </div>
+</section>
+<% } %>
+
 <%- include('../partials/foot') %>

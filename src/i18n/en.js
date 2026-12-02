@@ -181,6 +181,9 @@ module.exports = {
     dose: { title: 'Pond dose calculator', lead: 'Enter your pond details to get the exact amount based on the label directions.', area: 'Pond area (m²)', depth: 'Water depth (m)', feed: 'Feed per day (kg)', need: 'Amount per application', volume: 'Water volume', perDay: 'per day', units: { kg: 'kg', g: 'g', l: 'L', ml: 'ml' } },
     recent: 'Recently viewed',
     fab: 'Quick contact',
+    bundle: { eyebrow: 'Solution kits', title: 'Buy as a kit – the right pair', lead: 'Products that are used together, added to cart in one tap. Kit price = sum of current retail prices.', inThis: 'This product is part of', total: 'Kit price', add: 'Add whole kit to cart', missing: 'Add {x} to complete the {b}' },
+    cod: 'Delivered to your farm – pay on delivery',
+    mbar: { call: 'Call', zalo: 'Zalo', cart: 'Cart' },
   },
   common: { chatZalo: 'Chat on Zalo', chatMessenger: 'Message on Messenger', themeDark: 'Switch to dark mode', themeLight: 'Switch to light mode', home: 'Home', back: 'Back', notFound: 'Page not found', notFoundLead: 'The page you are looking for may have moved or no longer exists.', error: 'Something went wrong', errorLead: 'Please try again in a few minutes.', callNow: 'Call now', backToTop: 'Back to top', loading: 'Processing…' },
 };

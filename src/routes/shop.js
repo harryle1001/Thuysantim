@@ -8,6 +8,7 @@ const pay = require('../services/payments');
 const { query, one } = require('../config/db');
 const { notifyNewOrder } = require('../services/mailer');
 const crm = require('../services/crm');
+const bundles = require('../content/bundles');
 const config = require('../config');
 
 const router = express.Router({ mergeParams: true });
@@ -55,6 +56,18 @@ router.post('/cart/add', async (req, res) => {
   res.json({ ok: true, count: summary.count, message: res.locals.t('product.added'), html: await miniCart(res, summary) });
 });
 
+// Thêm cả bộ giải pháp: mỗi sản phẩm 1 đơn vị, quy cách lẻ đầu tiên, giá lấy từ DB như mua lẻ
+router.post('/cart/add-bundle', async (req, res) => {
+  const b = bundles.bySlug(typeof req.body.bundle === 'string' ? req.body.bundle : '');
+  const list = b ? await bundles.list(req.locale) : [];
+  const ready = b && list.find((x) => x.slug === b.slug);
+  if (!ready) return res.status(404).json({ ok: false });
+  ready.products.forEach((p) => cart.add(req, p.id, 0, 1));
+  const summary = await cart.resolve(req, req.locale, res.locals.settings);
+  if (!req.xhr && !(req.get('accept') || '').includes('json')) return res.redirect(`/${req.locale}/cart`);
+  res.json({ ok: true, count: summary.count, message: res.locals.t('product.added'), html: await miniCart(res, summary) });
+});
+
 router.post('/cart/update', async (req, res) => {
   const pid = H.clampInt(req.body.pid, 1, 1e9, 0);
   const vi = H.clampInt(req.body.vi, 0, 50, 0);
@@ -81,7 +94,12 @@ router.post('/cart/update', async (req, res) => {
 router.get('/cart', async (req, res) => {
   const s = await cart.resolve(req, req.locale, res.locals.settings);
   res.locals.seo = { title: `${res.locals.t('cart.title')} — Thủy Sản Tím`, description: '', noindex: true };
-  res.render('pages/cart', { page: 'cart', cart: s });
+  // Gợi ý đủ bộ: giỏ đã có một phần của bộ giải pháp → gợi ý sản phẩm còn thiếu
+  const inCart = new Set(s.lines.map((l) => l.pid));
+  const upsell = s.lines.length ? (await bundles.list(req.locale))
+    .filter((b) => b.products.some((p) => inCart.has(p.id)) && b.products.some((p) => !inCart.has(p.id)))
+    .map((b) => ({ bundle: b, missing: b.products.filter((p) => !inCart.has(p.id)) })) : [];
+  res.render('pages/cart', { page: 'cart', cart: s, upsell });
 });
 
 router.get('/checkout', async (req, res) => {

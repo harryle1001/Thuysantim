@@ -181,6 +181,9 @@ module.exports = {
     dose: { title: '池塘用量计算器', lead: '输入池塘参数，按标签说明立即算出所需用量。', area: '池塘面积 (m²)', depth: '水深 (m)', feed: '每日投喂量 (kg)', need: '每次用量', volume: '水体积', perDay: '每天', units: { kg: 'kg', g: 'g', l: '升', ml: 'ml' } },
     recent: '最近浏览',
     fab: '快速联系',
+    bundle: { eyebrow: '解决方案套装', title: '按套购买 – 搭配使用', lead: '常搭配使用的产品，一键加入购物车。套装价 = 当前零售价之和。', inThis: '本产品所属套装', total: '套装价', add: '整套加入购物车', missing: '加入 {x} 即可凑齐{b}' },
+    cod: '送货到塘口 – 货到付款',
+    mbar: { call: '电话', zalo: 'Zalo', cart: '购物车' },
   },
   common: { chatZalo: 'Zalo咨询', chatMessenger: 'Messenger咨询', themeDark: '切换到深色模式', themeLight: '切换到浅色模式', home: '首页', back: '返回', notFound: '页面未找到', notFoundLead: '您访问的页面可能已移动或不存在。', error: '出现错误', errorLead: '请稍后再试。', callNow: '立即致电', backToTop: '返回顶部', loading: '处理中…' },
 };
