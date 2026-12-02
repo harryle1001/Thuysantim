@@ -9,6 +9,8 @@
 
 - 2026-12-02: Mật khẩu ứng dụng Gmail lưu trong bảng settings → mọi chỗ đưa `settings` ra trang (middleware commonLocals, trang lỗi) phải bỏ khóa `mail`; mới lọc ở trang lỗi, chưa lọc ở commonLocals.
 
+- 2026-12-03: Quy cách thùng có 2 nguồn (nhan/san-pham.json cho nhãn/Shopee, src/db/catalog-tim.json cho web). Sửa một nơi (16 chai/thùng, 03/12) mà quên nơi kia → web vẫn bán "Thùng 20 chai 12 tr". Mỗi lần đổi quy cách/giá phải grep cả hai file.
+
 ## Thị trường
 - 2026-12-01: XK tôm 9T/2026 3,7 tỷ USD, +11%; VASEP dự báo cả năm 5,1–5,2 tỷ USD (VOV, 22/10/2026). Mâu thuẫn số 10T ~4,21 tỷ bên dưới → dùng số VOV.
 - 2026-12-01: Thông tư 16/2026/TT-BNNMT (9/3/2026) quản lý giống, thức ăn, sản phẩm xử lý môi trường — chưa đọc nội dung. Dự thảo 10/2026 miễn công bố hợp quy cho thuốc thú y đã có GCN lưu hành (chưa kiểm chứng).
