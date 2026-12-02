@@ -127,8 +127,14 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ThuySanTim@2026';
   const rows = await p.$$('.variant-row');
   await (await rows[rows.length - 1].$('input[name=variant_label]')).fill('Thùng 25 kg');
   await (await rows[rows.length - 1].$('input[name=variant_price]')).fill('11500000');
-  await Promise.all([p.waitForNavigation(), p.click('button:has-text("Lưu thay đổi")')]);
-  ok(await p.isVisible('.flash--success'), 'product saved with new variant');
+  // Chờ đúng trang GET sau chuyển hướng 302 từ POST lưu sản phẩm (form multipart) rồi mới tìm thông báo
+  const [savedRes] = await Promise.all([
+    p.waitForResponse((r) => { const from = r.request().redirectedFrom(); return Boolean(from && from.method() === 'POST' && from.url().includes('/admin/products')); }),
+    p.click('button:has-text("Lưu thay đổi")'),
+  ]);
+  await p.waitForLoadState('domcontentloaded');
+  const savedFlash = await p.locator('.flash--success').first().waitFor({ timeout: 8000 }).then(() => true, () => false);
+  ok(savedFlash, `product saved with new variant${savedFlash ? '' : ` → url=${p.url()} back=${savedRes.status()} flash="${((await p.locator('.flash').first().textContent().catch(() => '')) || '').trim()}"`}`);
 
   await p.goto(`${B}/admin/posts/new`);
   const slug = `bai-test-${Date.now()}`;
