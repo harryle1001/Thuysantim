@@ -133,7 +133,7 @@ function createApp() {
       query('SELECT slug, image, updated_at FROM products WHERE is_active = 1'),
       query('SELECT slug, cover, topic, updated_at FROM posts WHERE is_published = 1 AND published_at <= NOW()'),
       query('SELECT slug FROM diseases'),
-      query('SELECT slug FROM categories'),
+      query('SELECT c.slug, (SELECT COUNT(*) FROM products p WHERE p.category_id = c.id AND p.is_active = 1) AS product_count FROM categories c'),
     ]);
     const newest = (rows) => rows.reduce((m, r) => (r.updated_at && new Date(r.updated_at) > m ? new Date(r.updated_at) : m), new Date(0));
     const abs = (src) => (/^https?:/.test(src) ? src : config.baseUrl + src);
@@ -148,7 +148,7 @@ function createApp() {
       { p: '/policies', pr: '0.4', f: 'yearly' },
     ]
       .concat(require('./content/policies').slugs.map((s) => ({ p: `/policies/${s}`, pr: '0.4', f: 'yearly' })))
-      .concat(cats.map((c) => ({ p: `/products?category=${c.slug}`, pr: '0.7', f: 'weekly' })))
+      .concat(cats.filter((c) => c.product_count > 0).map((c) => ({ p: `/products?category=${c.slug}`, pr: '0.7', f: 'weekly' })))
       .concat(['technique', 'disease', 'news'].map((t) => ({ p: `/blog?topic=${t}`, pr: '0.7', f: 'weekly' })))
       .concat(products.map((r) => ({ p: `/products/${r.slug}`, m: r.updated_at, pr: '0.8', f: 'weekly', i: r.image ? (r.image.startsWith('/') || /^https?:/.test(r.image) ? r.image : `/media/${r.image}`) : `/pack/${r.slug}.svg` })))
       .concat(posts.map((r) => ({ p: `/blog/${r.slug}`, m: r.updated_at, pr: '0.8', f: 'monthly', i: r.cover ? (r.cover.startsWith('/') || /^https?:/.test(r.cover) ? r.cover : `/media/${r.cover}`) : `/cover/${r.slug}.svg` })))

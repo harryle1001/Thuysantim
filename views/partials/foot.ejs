@@ -51,7 +51,7 @@
         <h3><%= t('nav.contact') %></h3>
         <ul>
           <li><%- icon('pin', '', 18) %><span><%= tr(company.address) %></span></li>
-          <li><%- icon('phone', '', 18) %><a href="tel:<%= (company.hotline || '').replace(/\s/g, '') %>"><%= company.hotline %></a> · <a href="tel:<%= (company.phone || '').replace(/\s/g, '') %>"><%= company.phone %></a></li>
+          <li><%- icon('phone', '', 18) %><a href="tel:<%= (company.hotline || '').replace(/\s/g, '') %>"><%= company.hotline %></a><% if (company.phone && company.phone.replace(/\D/g, '') !== (company.hotline || '').replace(/\D/g, '')) { %> · <a href="tel:<%= company.phone.replace(/\s/g, '') %>"><%= company.phone %></a><% } %></li>
           <li><%- icon('mail', '', 18) %><a href="mailto:<%= company.email %>"><%= company.email %></a></li>
           <li><%- icon('clock', '', 18) %><span><%= tr(company.hours) %></span></li>
         </ul>
@@ -78,7 +78,6 @@
 
     <div class="footer__bottom">
       <span>© <%= new Date().getFullYear() %> <%= tr(company.legal) || 'Thủy Sản Tím' %>. <%= t('footer.rights') %></span>
-      <span class="footer__sample"><%= t('footer.sample') %></span>
     </div>
   </div>
 </footer>

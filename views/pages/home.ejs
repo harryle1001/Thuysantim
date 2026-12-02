@@ -69,7 +69,7 @@
   <div class="container shop-hero__grid">
     <nav class="shop-cats" aria-label="<%= t('store.allCats') %>">
       <ul>
-        <% categories.forEach(function (c) { %>
+        <% tabCats.forEach(function (c) { %>
           <li><a href="<%= url('/products?category=' + c.slug) %>"><span class="catmenu__ic"><%- icon(c.icon, '', 18) %></span><span><%= c.title %></span><%- icon('chevron', '', 16) %></a></li>
         <% }) %>
         <li><a class="catmenu__all" href="<%= url('/products') %>"><span class="catmenu__ic"><%- icon('grid', '', 18) %></span><span><%= t('home.viewAll') %></span><%- icon('chevron', '', 16) %></a></li>

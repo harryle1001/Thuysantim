@@ -2,13 +2,13 @@ module.exports = {
   lang: { name: 'English', short: 'EN', html: 'en' },
   meta: {
     title: 'Premium Aquaculture Health Products & Shrimp Probiotics | Thủy Sản Tím',
-    description: 'Probiotics, minerals, herbal extracts and water treatment for whiteleg shrimp, tiger shrimp and pangasius. Farming guides, disease library and and free expert support.',
+    description: 'Probiotics, minerals, vitamins and pond treatment for whiteleg shrimp, tiger shrimp and pangasius. Farming guides, disease library and and free expert support.',
   },
   seo: {
     contactTitle: 'Contact Thuy San Tim – Hotline 1900 252 667, shrimp farming support',
     contactDesc: 'Contact Thuy San Tim Co., Ltd.: hotline 1900 252 667, 295/30 Tan Ky Tan Quy, Tan Son Nhi, Ho Chi Minh City. Technical advice for shrimp and fish farming, dealer quotes.',
     productsTitle: 'Shrimp & Fish Probiotics, Minerals and Water Treatment | Thủy Sản Tím',
-    productsDesc: 'Premium aquaculture products: water-treatment probiotics, minerals, liver tonics, herbal extracts and disinfectants for shrimp and fish. Dealer pricing, nationwide delivery.',
+    productsDesc: 'Premium aquaculture products: water-treatment probiotics, minerals, liver tonics, algae control and disinfectants for shrimp and fish. Dealer pricing, nationwide delivery.',
     diseasesTitle: 'Shrimp & Fish Disease Library: Symptoms and Prevention | Thủy Sản Tím',
     diseasesDesc: 'Common diseases of whiteleg shrimp, tiger shrimp and pangasius — AHPND, white spot, white feces, EHP, soft shell, BNP — with prevention and treatment protocols.',
     blogTitle: 'Shrimp Farming Guides from Aquaculture Experts | Thủy Sản Tím',
@@ -35,7 +35,7 @@ module.exports = {
     slides: [
       { tag: 'Next-generation probiotics', title: 'Clean bottoms, clear water, fast growth', lead: 'Breaks down sludge, cuts NH3, NO2 and H2S, and keeps water colour stable all crop long.', cta: 'Shop now', cat: 'men-vi-sinh', pid: 'clear-12h' },
       { tag: 'Minerals & vitamins', title: 'Hard shells, even moulting', lead: 'Macro- and trace minerals plus vitamin C help shrimp ride out sudden weather changes.', cta: 'View products', cat: 'khoang-vitamin', pid: 'mix-79' },
-      { tag: 'Liver & gut care', title: 'Healthy liver, full gut, strong appetite', lead: 'Herbal extracts and digestive enzymes help prevent hepatopancreas and white-faeces problems.', cta: 'View products', cat: 'gan-ruot', pid: 'liver-max' },
+      { tag: 'Liver & gut care', title: 'Healthy liver, full gut, strong appetite', lead: 'Liver tonics and digestive probiotics help prevent hepatopancreas and white-faeces problems.', cta: 'View products', cat: 'gan-ruot', pid: 'liver-max' },
     ],
     side: [
       { t: 'Free technician advice', d: 'Send shrimp photos and water data via Zalo', href: '#consult', i: 'headset' },
@@ -98,7 +98,7 @@ module.exports = {
     faqEyebrow: 'FAQ',
     faqTitle: 'Questions farmers often ask',
     faq: [
-      { q: 'Do Thủy Sản Tím products contain antibiotics?', a: 'The range consists of probiotics, minerals, nutrition, herbal, disinfectant and water-treatment products — not antibiotics. Read the label, use the right dose and respect the withdrawal period before harvest.' },
+      { q: 'Do Thủy Sản Tím products contain antibiotics?', a: 'The range consists of probiotics, minerals, nutrition, vitamin, disinfectant and water-treatment products — not antibiotics. Read the label, use the right dose and respect the withdrawal period before harvest.' },
       { q: 'I am not sure which product suits my pond.', a: 'Call our hotline or message us on Zalo with shrimp photos and water readings (pH, alkalinity, salinity). A Thủy Sản Tím technician will suggest suitable products for free within about 15 minutes.' },
       { q: 'How long does delivery take?', a: 'Orders arrive within 24–72 hours depending on the region. Shipping is free from 2,000,000 VND; smaller orders cost 35,000 VND.' },
       { q: 'Which payment methods are available?', a: 'Cash on delivery, MoMo, ATM cards via VNPay, or leave your phone number and we will call to confirm.' },
@@ -120,7 +120,7 @@ module.exports = {
     badges: { bestseller: 'Bestseller', new: 'New', premium: 'Premium' },
     perks: ['Free technical advice', 'Nationwide delivery in 2–4 days', 'Genuine, lot-coded products', 'Wholesale pricing for dealers'],
     disclaimer: 'Use according to the label or a Thủy Sản Tím technician’s advice. Dosage may be adjusted to pond conditions.',
-    title: 'Products', lead: 'Probiotics, minerals, vitamins, herbal extracts and environmental solutions for shrimp and fish.',
+    title: 'Products', lead: 'Probiotics, minerals, vitamins, nutrition and environmental solutions for shrimp and fish.',
     added: 'Added to cart', zalo: 'Chat on Zalo',
   },
   disease: {

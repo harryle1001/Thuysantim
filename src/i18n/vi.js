@@ -2,13 +2,13 @@ module.exports = {
   lang: { name: 'Tiếng Việt', short: 'VI', html: 'vi' },
   meta: {
     title: 'Thuốc thủy sản cao cấp, men vi sinh nuôi tôm | Thủy Sản Tím',
-    description: 'Thuốc thủy sản, men vi sinh, khoáng và thảo dược cho tôm thẻ, tôm sú, cá tra. Kỹ thuật nuôi tôm, tra cứu bệnh, tư vấn miễn phí, giao toàn quốc.',
+    description: 'Thuốc thủy sản, men vi sinh, khoáng, vitamin và chế phẩm xử lý ao cho tôm thẻ, tôm sú, cá tra. Kỹ thuật nuôi tôm, tra cứu bệnh, tư vấn miễn phí, giao toàn quốc.',
   },
   seo: {
     contactTitle: 'Liên hệ Thủy Sản Tím – Hotline 1900 252 667, tư vấn kỹ thuật nuôi tôm',
     contactDesc: 'Liên hệ Công ty TNHH Thủy Sản Tím: hotline 1900 252 667, 295/30 Tân Kỳ Tân Quý, Tân Sơn Nhì, TP.HCM. Tư vấn kỹ thuật nuôi tôm cá, báo giá đại lý.',
     productsTitle: 'Thuốc thủy sản, men vi sinh, khoáng cho tôm cá | Thủy Sản Tím',
-    productsDesc: 'Danh mục thuốc thủy sản cao cấp: men vi sinh xử lý nước, khoáng tạt, bổ gan, thảo dược, sát trùng cho tôm thẻ, tôm sú, cá. Giá đại lý, giao hàng toàn quốc.',
+    productsDesc: 'Danh mục thuốc thủy sản cao cấp: men vi sinh xử lý nước, khoáng tạt, vitamin, bổ gan, xử lý tảo, sát trùng cho tôm thẻ, tôm sú, cá. Giá đại lý, giao hàng toàn quốc.',
     diseasesTitle: 'Tra cứu bệnh tôm, cá: triệu chứng và cách phòng trị | Thủy Sản Tím',
     diseasesDesc: 'Cẩm nang bệnh thường gặp trên tôm thẻ chân trắng, tôm sú, cá tra: hoại tử gan tụy, đốm trắng, phân trắng, EHP, mềm vỏ, gan thận mủ… kèm phác đồ phòng trị.',
     blogTitle: 'Kỹ thuật nuôi tôm thẻ, tôm sú: cẩm nang từ chuyên gia | Thủy Sản Tím',
@@ -20,7 +20,7 @@ module.exports = {
   hero: {
     eyebrow: 'Aqua Bioscience',
     title: 'Tinh hoa <em>sinh&nbsp;học</em>,<br/>vững vàng <em>mùa&nbsp;vụ</em>.',
-    lead: 'Từ phòng Lab đến từng ao nuôi: men vi sinh, khoáng chất và thảo dược tuyển chọn giúp tôm cá khỏe từ gốc, lớn đều, sạch kháng sinh và đạt chuẩn xuất khẩu.',
+    lead: 'Từ phòng Lab đến từng ao nuôi: men vi sinh, khoáng chất và vitamin tuyển chọn giúp tôm cá khỏe từ gốc, lớn đều, sạch kháng sinh và đạt chuẩn xuất khẩu.',
     cta1: 'Khám phá sản phẩm',
     cta2: 'Tư vấn miễn phí',
     trust: 'Kỹ thuật viên tư vấn miễn phí cho từng ao',
@@ -98,7 +98,7 @@ module.exports = {
     faqEyebrow: 'Hỏi đáp',
     faqTitle: 'Câu hỏi bà con thường gặp',
     faq: [
-      { q: 'Sản phẩm Thủy Sản Tím có chứa kháng sinh không?', a: 'Danh mục hiện gồm men vi sinh, khoáng, dinh dưỡng, thảo dược, sát trùng và xử lý nước — không phải thuốc kháng sinh. Bà con đọc kỹ nhãn, dùng đúng liều và tuân thủ thời gian ngưng sử dụng trước thu hoạch.' },
+      { q: 'Sản phẩm Thủy Sản Tím có chứa kháng sinh không?', a: 'Danh mục hiện gồm men vi sinh, khoáng, vitamin, dinh dưỡng, sát trùng và xử lý nước — không phải thuốc kháng sinh. Bà con đọc kỹ nhãn, dùng đúng liều và tuân thủ thời gian ngưng sử dụng trước thu hoạch.' },
       { q: 'Tôi chưa biết dùng sản phẩm nào cho ao của mình?', a: 'Gọi hotline hoặc nhắn Zalo, gửi ảnh tôm và chỉ số nước (pH, kiềm, độ mặn). Kỹ thuật viên Thủy Sản Tím sẽ tư vấn sản phẩm phù hợp miễn phí trong khoảng 15 phút.' },
       { q: 'Giao hàng mất bao lâu và phí vận chuyển thế nào?', a: 'Đơn hàng được giao trong 24–72 giờ tùy khu vực. Miễn phí vận chuyển cho đơn từ 2.000.000 đ; đơn nhỏ hơn phí 35.000 đ.' },
       { q: 'Có những hình thức thanh toán nào?', a: 'Bạn có thể thanh toán khi nhận hàng (COD), ví MoMo, thẻ ATM/VNPay hoặc để lại số điện thoại để nhân viên gọi xác nhận.' },
@@ -120,7 +120,7 @@ module.exports = {
     badges: { bestseller: 'Bán chạy', new: 'Mới', premium: 'Cao cấp' },
     perks: ['Tư vấn kỹ thuật miễn phí', 'Giao hàng toàn quốc 2–4 ngày', 'Hàng chính hãng, có mã lô', 'Giá sỉ cho đại lý'],
     disclaimer: 'Sử dụng theo hướng dẫn trên nhãn hoặc theo tư vấn của kỹ thuật viên Thủy Sản Tím. Liều dùng có thể điều chỉnh theo điều kiện ao nuôi.',
-    title: 'Sản phẩm', lead: 'Danh mục chế phẩm sinh học, khoáng, vitamin, thảo dược và xử lý môi trường cho tôm, cá.',
+    title: 'Sản phẩm', lead: 'Danh mục chế phẩm sinh học, khoáng, vitamin, dinh dưỡng và xử lý môi trường cho tôm, cá.',
     added: 'Đã thêm vào giỏ hàng', zalo: 'Chat Zalo',
   },
   disease: {

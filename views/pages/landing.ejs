@@ -246,7 +246,7 @@
     <p><b><%= tr(company.legal) || 'Công ty TNHH Thủy Sản Tím' %></b><% if (legalInfo.taxCode) { %> · MST <%= legalInfo.taxCode %><% } %></p>
     <p><%= tr(company.address) %> · <a href="tel:<%= tel %>"><%= company.hotline %></a> · <a href="mailto:<%= company.email %>"><%= company.email %></a></p>
     <p class="lp-foot__links"><a href="<%= url('') %>">Trang chủ</a><a href="<%= url('/products') %>">Sản phẩm</a><% (policyLinks || []).slice(0, 2).forEach(function (p) { %><a href="<%= url('/policies/' + p.slug) %>"><%= p.title %></a><% }) %></p>
-    <p class="lp-foot__note">Sản phẩm dùng trong nuôi trồng thủy sản, đọc kỹ hướng dẫn trước khi dùng. <%= t('footer.sample') %></p>
+    <p class="lp-foot__note">Sản phẩm dùng trong nuôi trồng thủy sản, đọc kỹ hướng dẫn trước khi dùng.</p>
   </div>
 </footer>
 
