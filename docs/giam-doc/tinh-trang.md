@@ -2,6 +2,12 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-04 — báo cáo NGÀY
+- 5 commit: dịch EN/ZH 19 sản phẩm (catalog-tim-i18n.json) + 13 bệnh tiếng Trung; Zalo 0325527045; tên "Thuy San Tim Company Limited"; quy cách dịch theo ngôn ngữ; 4 ảnh bìa + mở rộng 2 bài.
+- Soát dịch 19 sp: liều, số đăng ký, TCCS giữ nguyên; công dụng nhìn chung cùng nghĩa. Nhỏ: EN bỏ "Giúp" ở BEN BKC, VH-DIO 99 ("Reduces…").
+- CẦN SỬA (còn từ 03/12): catalog-tim.json vẫn 10 biến thể "Thùng 20 chai" (chủ chốt 16) → nay hiện thêm "Case of 20 bottles"/"每箱20瓶".
+- Không có .env trong git. Web chạy 2,0 s (chậm dần: 0,9 → 1,9 → 2,0).
+
 ## 2026-12-03 — báo cáo NGÀY
 - 20 commit: web-4 (thư viện 6 ảnh, 3 bộ giải pháp, nhãn COD, thanh Gọi/Zalo mobile), SEO tiếng Việt, kiểm định 60 bài + 5 bệnh, sửa e2e CI.
 - CẦN SỬA: chủ xác nhận 16 chai/thùng (san-pham.json) nhưng web catalog-tim.json còn 10 biến thể "Thùng 20 chai" (vd BEN BKC 12 tr) → sai số lượng/giá khi khách mua thùng. DB thật chưa kiểm.

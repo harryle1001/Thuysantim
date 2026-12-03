@@ -9,6 +9,8 @@
 
 - 2026-12-02: Mật khẩu ứng dụng Gmail lưu trong bảng settings → mọi chỗ đưa `settings` ra trang (middleware commonLocals, trang lỗi) phải bỏ khóa `mail`; mới lọc ở trang lỗi, chưa lọc ở commonLocals.
 
+- 2026-12-04: Dịch máy tiếng Anh hay bỏ chữ đệm "Giúp/Hỗ trợ" ("Giúp làm giảm vi khuẩn" → "Reduces bacteria") → công dụng bản EN mạnh hơn VI. Soát dịch: đếm đủ từ đệm hỗ trợ ở cả 3 ngôn ngữ. Lỗi dữ liệu gốc (Thùng 20 chai) khi dịch sẽ nhân lên 3 ngôn ngữ → sửa gốc trước khi dịch.
+
 - 2026-12-03: Quy cách thùng có 2 nguồn (nhan/san-pham.json cho nhãn/Shopee, src/db/catalog-tim.json cho web). Sửa một nơi (16 chai/thùng, 03/12) mà quên nơi kia → web vẫn bán "Thùng 20 chai 12 tr". Mỗi lần đổi quy cách/giá phải grep cả hai file.
 
 ## Thị trường
