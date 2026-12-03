@@ -274,17 +274,32 @@ async function syncNameV1() {
  * no longer matches and is left alone.
  */
 async function syncPostFixesV4() {
-  if (await one("SELECT `value` FROM settings WHERE `key` = 'post_fixes_v4'")) return;
-  const { db } = require('./post-fixes-v4.json');
+  await applyPostFixFile('post_fixes_v4', './post-fixes-v4.json');
+}
+
+/**
+ * One-time follow-up (settings key `post_fixes_v5`, src/db/post-fixes-v5.json): the two thin guides
+ * (`replace`) get the expanded seed body while the stored body is still the short original (< 1.500 characters,
+ * so a version rewritten in /admin is kept); `db` holds line fixes (AHPND name, Penaeus vannamei, cross-links).
+ */
+async function syncPostFixesV5() {
+  await applyPostFixFile('post_fixes_v5', './post-fixes-v5.json');
+}
+
+async function applyPostFixFile(key, file) {
+  if (await one('SELECT `value` FROM settings WHERE `key` = ?', [key])) return;
+  const { db = {}, replace = [] } = require(file);
+  const seedBody = Object.fromEntries(data.posts.map((p) => [p.slug, p.body.vi]));
   let fixed = 0;
-  for (const [slug, pairs] of Object.entries(db)) {
+  for (const slug of new Set([...Object.keys(db), ...replace])) {
     const row = await one('SELECT title, excerpt, body FROM posts WHERE slug = ?', [slug]);
     if (!row) continue;
     const out = {};
     for (const f of ['title', 'excerpt', 'body']) {
       let o; try { o = JSON.parse(row[f]); } catch (e) { o = { vi: String(row[f] || '') }; }
       if (!o || typeof o !== 'object') o = { vi: String(o || '') };
-      for (const [field, from, to] of pairs) {
+      if (f === 'body' && replace.includes(slug) && String(o.vi || '').length < 1500 && seedBody[slug]) o.vi = seedBody[slug];
+      for (const [field, from, to] of db[slug] || []) {
         const cur = String(o.vi || '');
         if (field !== f || (to.includes(from) && cur.includes(to))) continue; // already up to date (pair only appends text)
         o.vi = cur.split(from).join(to);
@@ -295,8 +310,8 @@ async function syncPostFixesV4() {
     await query('UPDATE posts SET title = ?, excerpt = ?, body = ? WHERE slug = ?', [out.title, out.excerpt, out.body, slug]);
     fixed += 1;
   }
-  await query("INSERT INTO settings (`key`, `value`) VALUES ('post_fixes_v4', ?)", [J(new Date().toISOString())]);
-  console.log(`[db] Kiểm định kiến thức: sửa ${fixed} bài viết.`);
+  await query('INSERT INTO settings (`key`, `value`) VALUES (?, ?)', [key, J(new Date().toISOString())]);
+  console.log(`[db] Kiểm định kiến thức (${key}): sửa ${fixed} bài viết.`);
 }
 
 /**
@@ -368,9 +383,41 @@ async function syncDiseasesZhV1() {
 }
 
 /** Knowledge syncs that need the real catalogue in place: called after syncCatalog (server.js, cli.js). */
+/**
+ * One-time (settings key `diseases_v3`): Chinese text for the fields written by diseases-v2.js. Only a field whose
+ * Vietnamese still equals that file (not edited in /admin) and has no Chinese yet is filled.
+ */
+async function syncDiseasesV3() {
+  if (await one("SELECT `value` FROM settings WHERE `key` = 'diseases_v3'")) return;
+  const { FIXES, ADDED } = require('./diseases-v2');
+  const all = { ...FIXES, ...Object.fromEntries(ADDED.map((d) => [d.slug, d])) };
+  const FIELDS = ['name', 'pathogen', 'symptoms', 'causes', 'prevention', 'treatment'];
+  let n = 0;
+  for (const [slug, d] of Object.entries(all)) {
+    const row = await one(`SELECT ${FIELDS.join(', ')} FROM diseases WHERE slug = ?`, [slug]);
+    if (!row) continue;
+    const sets = [];
+    const vals = [];
+    for (const f of FIELDS) {
+      if (!d[f] || !d[f].zh) continue;
+      let cur; try { cur = JSON.parse(row[f]); } catch (e) { cur = null; }
+      if (!cur || cur.vi !== d[f].vi || cur.zh) continue;
+      sets.push(`${f} = ?`);
+      vals.push(J({ ...cur, zh: d[f].zh }));
+    }
+    if (!sets.length) continue;
+    await query(`UPDATE diseases SET ${sets.join(', ')} WHERE slug = ?`, [...vals, slug]);
+    n += 1;
+  }
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('diseases_v3', ?)", [J(new Date().toISOString())]);
+  console.log(`[db] Tra cứu bệnh: thêm bản tiếng Trung cho ${n} bệnh.`);
+}
+
 async function syncKnowledge() {
   await syncPostFixesV4();
   await syncDiseasesV2();
+  await syncPostFixesV5();
+  await syncDiseasesV3();
   await syncDiseasesZhV1();
 }
 

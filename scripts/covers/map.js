@@ -9,8 +9,13 @@ const PHOTO = {
   aerator: 14024725, aerator2: 14024728, aeratorHouse: 6416344, scope: 4033019, slide: 8325939,
   vannamei: 16521538, vannamei2: 16582780, aerialPonds: 15712332, raceway: 7509423, dikes: 29994589,
   phutho: 39043216, algae: 28451983, mekongFields: 35383540,
+  // lô J (02/12/2026)
+  fishFeed: 7509417,
 };
 const RULES = [
+  // lô J (02/12/2026): khớp đúng slug
+  [/^bang-nguong-an-toan/, 'cyl', 40, 50], [/^lich-cham-soc-tom-the/, 'vannamei2', 40, 50],
+  [/^cac-benh-thuong-gap-tren-ca-tra/, 'fishFeed', 50, 50], [/^su-dung-khang-sinh/, 'scope', 45, 45],
   // lô H, I (29/11/2026): khớp đúng slug
   [/^khi-doc-no2-trong-ao/, 'aerator', 60, 50], [/^kiem-soat-vibrio/, 'slide', 55, 50], [/^benh-ehp-vi-bao-tu/, 'vannamei', 50, 50],
   [/^phong-benh-dom-trang/, 'aeratorHouse', 60, 55], [/^xet-nghiem-pcr-tom-giong/, 'scope', 50, 45], [/^tom-cong-than-duc-co/, 'vannamei2', 50, 50],

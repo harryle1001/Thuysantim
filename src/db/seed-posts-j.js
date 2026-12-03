@@ -4,7 +4,7 @@
  * bảng ngưỡng an toàn môi trường, lịch chăm sóc tôm thẻ theo ngày tuổi,
  * bệnh thường gặp trên cá tra – cá rô phi, dùng kháng sinh đúng luật.
  * Same conventions as seed-posts-a..i.js (see src/services/article.js). Doses only from product labels (catalog-tim.json).
- * Vietnamese only: en/zh fall back to vi. No cover file yet: the SVG fallback is shown until one is built.
+ * Vietnamese only: en/zh fall back to vi. Covers: scripts/covers/map.js (lô J), assigned by syncNewCovers.
  */
 const L = (vi, en, zh) => ({ vi, en, zh });
 const DAY = '2026-12-02T';
