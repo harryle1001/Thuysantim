@@ -343,10 +343,48 @@ async function syncDiseasesV2() {
   console.log(`[db] Tra cứu bệnh: sửa ${fixed} bệnh, thêm ${added} bệnh mới.`);
 }
 
+/** One-time sync (key `diseases_zh_v1`, src/db/diseases-zh.js): fill the Chinese text that diseases-v2 left empty. */
+async function syncDiseasesZhV1() {
+  if (await one("SELECT `value` FROM settings WHERE `key` = 'diseases_zh_v1'")) return;
+  const { ZH } = require('./diseases-zh');
+  let n = 0;
+  for (const [slug, fields] of Object.entries(ZH)) {
+    const row = await one(`SELECT ${Object.keys(fields).join(', ')} FROM diseases WHERE slug = ?`, [slug]);
+    if (!row) continue;
+    const sets = [];
+    const vals = [];
+    for (const [f, zh] of Object.entries(fields)) {
+      let cur; try { cur = JSON.parse(row[f]); } catch (e) { cur = null; }
+      if (!cur || typeof cur !== 'object' || cur.zh) continue;
+      sets.push(`${f} = ?`);
+      vals.push(J({ ...cur, zh }));
+    }
+    if (!sets.length) continue;
+    await query(`UPDATE diseases SET ${sets.join(', ')} WHERE slug = ?`, [...vals, slug]);
+    n += 1;
+  }
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('diseases_zh_v1', ?)", [J(new Date().toISOString())]);
+  console.log(`[db] Tra cứu bệnh: thêm bản tiếng Trung cho ${n} bệnh.`);
+}
+
 /** Knowledge syncs that need the real catalogue in place: called after syncCatalog (server.js, cli.js). */
 async function syncKnowledge() {
   await syncPostFixesV4();
   await syncDiseasesV2();
+  await syncDiseasesZhV1();
+}
+
+/** One-time sync (key `contact_v7`): Zalo 0325527045; English legal name follows the registered name. */
+async function syncContactV7() {
+  if (await one("SELECT `value` FROM settings WHERE `key` = 'contact_v7'")) return;
+  const r = await one("SELECT `value` FROM settings WHERE `key` = 'company'");
+  let company = {};
+  try { company = r ? JSON.parse(r.value) : {}; } catch (e) { company = {}; }
+  company.zalo = data.settings.company.zalo;
+  company.legal = Object.assign({}, company.legal, { en: data.settings.company.legal.en });
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('company', ?) ON DUPLICATE KEY UPDATE `value` = VALUES(`value`)", [J(company)]);
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('contact_v7', ?)", [J(new Date().toISOString())]);
+  console.log('[db] Đã đổi Zalo sang 0325527045 và tên tiếng Anh theo tên đăng ký.');
 }
 
 async function seed({ force = false } = {}) {
@@ -369,6 +407,7 @@ async function seed({ force = false } = {}) {
     await syncBankV1();
     await syncGscV1();
     await syncNameV1();
+    await syncContactV7();
     return false;
   }
 
@@ -412,6 +451,7 @@ async function seed({ force = false } = {}) {
   await syncContactV6();
   await syncNewCovers();
   await syncNameV1();
+  await syncContactV7();
   console.log('[db] Đã nạp dữ liệu mẫu.');
   return true;
 }

@@ -87,7 +87,27 @@ function isEmail(v) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(v || '').trim());
 }
 
+/** Localize a packing label stored in Vietnamese ("Chai 1 lít", "Thùng 20 chai", "Gói 250 g") for en/zh. */
+const UNIT = {
+  en: { chai: ['bottle', 'bottles'], 'gói': ['pack', 'packs'], can: ['can', 'cans'], bao: ['bag', 'bags'] },
+  zh: { chai: '瓶', 'gói': '袋', can: '桶', bao: '包' },
+};
+function variantLabel(label, locale) {
+  const s = String(label || '').trim();
+  if (!s || locale === 'vi' || !UNIT[locale]) return s;
+  const unit = (w) => UNIT[locale][w.toLowerCase()];
+  const qty = (x) => x.replace(/\s*lít\b/gi, ' L').replace(/(\d),(\d)/g, '$1.$2');
+  let m = /^Thùng\s+(\d+)\s+(chai|gói|can|bao)$/i.exec(s);
+  if (m) { const u = unit(m[2]); return locale === 'zh' ? `每箱${m[1]}${u}` : `Case of ${m[1]} ${u[1]}`; }
+  m = /^(Chai|Gói|Can|Bao)\s+(.+)$/i.exec(s);
+  if (m) { const u = unit(m[1]); const q = qty(m[2]); return locale === 'zh' ? `${q}/${u}` : `${q} ${u[0]}`; }
+  m = /^Thùng\s+(.+)$/i.exec(s);
+  if (m) return locale === 'zh' ? `${qty(m[1])}/箱` : `Case ${qty(m[1])}`;
+  return qty(s);
+}
+
 module.exports = {
+  variantLabel,
   LOCALES,
   DEFAULT_LOCALE,
   slugify,

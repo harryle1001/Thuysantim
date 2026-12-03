@@ -45,7 +45,7 @@ module.exports = {
     byCat: 'Shop by category',
     all: 'All',
     add: 'Add to cart',
-    choose: 'Chọn mua',
+    choose: 'Buy',
     contact: 'Request a quote',
     diseaseTitle: 'Shrimp or fish acting strangely?',
     diseaseLead: 'Look up symptoms in 30 seconds, or send photos on Zalo to get advice.',
@@ -130,7 +130,7 @@ module.exports = {
     note: 'For reference only. Bacterial diseases requiring medication must be diagnosed and prescribed by an aquatic veterinarian, in line with local regulations.',
     search: 'Type a symptom, e.g. white faeces, gasping…', readMore: 'View details', askExpert: 'Ask an expert',
   },
-  blog: { title: 'Insights & News', lead: 'Farming techniques, disease prevention and industry news from Thủy Sản Tím experts.', readMore: 'Read more', minutes: 'min read', topics: { all: 'All', technique: 'Techniques', disease: 'Disease prevention', news: 'News' }, related: 'More articles', share: 'Share', toc: 'Contents', faq: 'Frequently asked questions', updated: 'Updated', by: 'Written by', authorBio: 'Thủy Sản Tím’s aquaculture engineers, who write from established technical references and the guidance printed on our product labels.', reviewed: 'For reference', expertTitle: 'Problem in your pond?', expertText: 'Send shrimp photos and water readings to a Thủy Sản Tím technician. Free advice with a reply within 15 minutes.', expertZalo: 'Ask a technician on Zalo', picksTitle: 'Solutions mentioned in this article', picksLead: 'Thủy Sản Tím biological products that make this protocol easier to apply.', copyLink: 'Copy link', copied: 'Link copied', featured: 'Featured', hubTitle: 'Shrimp farming handbook', hubLead: 'Start with the essentials', backToBlog: 'All articles', keyTakeaways: 'Key takeaways', searchPlaceholder: 'Search articles: water colour, alkalinity, toxic gas…', noResults: 'No matching articles yet. Try another keyword.' },
+  blog: { viOnly: 'This article is currently available in Vietnamese only.', title: 'Insights & News', lead: 'Farming techniques, disease prevention and industry news from Thủy Sản Tím experts.', readMore: 'Read more', minutes: 'min read', topics: { all: 'All', technique: 'Techniques', disease: 'Disease prevention', news: 'News' }, related: 'More articles', share: 'Share', toc: 'Contents', faq: 'Frequently asked questions', updated: 'Updated', by: 'Written by', authorBio: 'Thủy Sản Tím’s aquaculture engineers, who write from established technical references and the guidance printed on our product labels.', reviewed: 'For reference', expertTitle: 'Problem in your pond?', expertText: 'Send shrimp photos and water readings to a Thủy Sản Tím technician. Free advice with a reply within 15 minutes.', expertZalo: 'Ask a technician on Zalo', picksTitle: 'Solutions mentioned in this article', picksLead: 'Thủy Sản Tím biological products that make this protocol easier to apply.', copyLink: 'Copy link', copied: 'Link copied', featured: 'Featured', hubTitle: 'Shrimp farming handbook', hubLead: 'Start with the essentials', backToBlog: 'All articles', keyTakeaways: 'Key takeaways', searchPlaceholder: 'Search articles: water colour, alkalinity, toxic gas…', noResults: 'No matching articles yet. Try another keyword.' },
   contact: {
     title: 'Contact', lead: 'Thủy Sản Tím technicians are ready to help.',
     formTitle: 'Send us a message', dealerTitle: 'Become a dealer',

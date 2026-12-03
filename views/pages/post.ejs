@@ -66,6 +66,7 @@
     </aside>
 
     <article class="apost__body">
+      <% if (post.viOnly && t('blog.viOnly')) { %><p class="legal__lang" lang="<%= locale %>"><%= t('blog.viOnly') %></p><% } %>
       <div class="prose prose--article"><%- article.html %></div>
 
       <% if (article.faq.length) { %>

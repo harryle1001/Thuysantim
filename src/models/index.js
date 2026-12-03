@@ -120,7 +120,9 @@ function coverSet(row) {
 
 function localizePost(row, locale) {
   if (!row) return null;
-  return { ...row, titleText: tr(row.title, locale), excerptText: tr(row.excerpt, locale), bodyText: tr(row.body, locale), ...coverSet(row) };
+  const own = parseJSON(row.body, null);
+  const viOnly = locale !== 'vi' && !(own && typeof own === 'object' && own[locale]);
+  return { ...row, titleText: tr(row.title, locale), excerptText: tr(row.excerpt, locale), bodyText: tr(row.body, locale), viOnly, ...coverSet(row) };
 }
 
 function localizeDisease(row, locale) {

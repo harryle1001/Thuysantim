@@ -19,7 +19,7 @@
                 <img src="<%= l.product.imageSrc %>" alt="" loading="lazy">
                 <div>
                   <a class="cline__title" href="<%= url('/products/' + l.product.slug) %>"><%= l.product.title.split('—')[0].trim() %></a>
-                  <div class="cline__variant"><%= l.variant %> · <%= money(l.price) %></div>
+                  <div class="cline__variant"><%= vlabel(l.variant) %> · <%= money(l.price) %></div>
                 </div>
                 <form class="qty qty--sm" action="<%= url('/cart/update') %>" method="post">
                   <input type="hidden" name="_csrf" value="<%= csrfToken %>">

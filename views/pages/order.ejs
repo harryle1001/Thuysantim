@@ -35,7 +35,7 @@
       <div class="summary" style="position:static">
         <h2><%= t('order.items') %></h2>
         <div class="summary__items" style="max-height:none">
-          <% items.forEach(function (i) { %><div class="summary__item" style="grid-template-columns:1fr auto"><span><b><%= i.name.split('—')[0].trim() %></b><small><%= i.variant %> × <%= i.qty %></small></span><b><%= money(i.amount) %></b></div><% }) %>
+          <% items.forEach(function (i) { %><div class="summary__item" style="grid-template-columns:1fr auto"><span><b><%= i.name.split('—')[0].trim() %></b><small><%= vlabel(i.variant) %> × <%= i.qty %></small></span><b><%= money(i.amount) %></b></div><% }) %>
         </div>
         <div class="summary__row"><span><%= t('cart.subtotal') %></span><b><%= money(order.subtotal) %></b></div>
         <div class="summary__row"><span><%= t('cart.shipping') %></span><b><%= order.shipping_fee ? money(order.shipping_fee) : t('cart.free') %></b></div>
