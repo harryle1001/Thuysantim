@@ -2,6 +2,12 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-05 — báo cáo NGÀY
+- 1 commit 3e3e1e5 "Tự lưu": chỉ sổ giám đốc (kien-thuc, tinh-trang) → không có thay đổi web/code để soát.
+- CẦN SỬA (tồn ngày thứ 3): catalog-tim.json còn 10 biến thể "Thùng 20 chai" (chủ chốt 16), hiện ở cả VI/EN/ZH → sai số lượng/giá khi khách mua thùng.
+- Còn tồn: commonLocals đưa settings.mail ra mọi trang (chưa lộ); EN bỏ "Giúp" ở BEN BKC, VH-DIO 99.
+- Không có .env trong git. Web chạy 1,4 s (nhanh lại từ 2,0 s). 0 thay đổi chưa commit.
+
 ## 2026-12-04 — báo cáo NGÀY
 - 5 commit: dịch EN/ZH 19 sản phẩm (catalog-tim-i18n.json) + 13 bệnh tiếng Trung; Zalo 0325527045; tên "Thuy San Tim Company Limited"; quy cách dịch theo ngôn ngữ; 4 ảnh bìa + mở rộng 2 bài.
 - Soát dịch 19 sp: liều, số đăng ký, TCCS giữ nguyên; công dụng nhìn chung cùng nghĩa. Nhỏ: EN bỏ "Giúp" ở BEN BKC, VH-DIO 99 ("Reduces…").

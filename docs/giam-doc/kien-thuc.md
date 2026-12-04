@@ -1,6 +1,8 @@
 # Sổ kiến thức — Thủy sản Tím
 
 ## Bài học
+- 2026-12-05: Ngày chỉ có commit "Tự lưu" (chỉ sổ giám đốc) = không có việc web mới → lỗi CẦN SỬA cũ (Thùng 20 chai, 3 ngày) không ai sửa. Lỗi tồn quá 2 ngày phải đưa lên dòng đầu báo cáo kèm việc cụ thể + người làm, không chỉ nhắc lại.
+
 - 2026-11-30: Hotline chung 1900 252 667, Zalo giữ số di động.
 
 - 2026-11-30: Tìm web không ra giá lẻ đối thủ (Shopee không lộ qua tìm kiếm) → phải khảo sát tay trên Shopee/đại lý.
