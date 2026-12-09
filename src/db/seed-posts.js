@@ -30,7 +30,7 @@ module.exports = [
 | Oxy hòa tan | ≥ 5 mg/L | Không để dưới 4 mg/L, kể cả lúc rạng sáng |
 | NH₃ tự do | < 0,1 mg/L | Tính từ TAN theo pH, nhiệt độ; độc hơn khi pH và nhiệt độ cao |
 | NO₂ | < 1 mg/L | Ao độ mặn thấp nên giữ dưới 0,5 |
-| H₂S | < 0,02 mg/L | Rất độc, sinh ra từ đáy ao yếm khí |
+| H₂S | < 0,05 mg/L | Rất độc, sinh ra từ đáy ao yếm khí |
 | Độ trong | 30 – 40 cm | Màu xanh vỏ đậu hoặc nâu nhạt |
 
 ## Giai đoạn 1: Chuẩn bị ao nuôi (10–15 ngày)

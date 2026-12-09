@@ -1,0 +1,9 @@
+{
+ "note": "09/12/2026: ngưỡng H2S theo QCVN 02-19:2014/BNNPTNT (< 0,05 mg/L); bỏ đoạn lặp trong bản dịch bài gan tụy.",
+ "db": [
+  ["quy-trinh-nuoi-tom-the-chan-trang-tu-a-den-z", "vi", "| H₂S | < 0,02 mg/L |", "| H₂S | < 0,05 mg/L |"],
+  ["quy-trinh-nuoi-tom-the-chan-trang-tu-a-den-z", "en", "| H₂S | < 0.02 mg/L |", "| H₂S | < 0.05 mg/L |"],
+  ["quy-trinh-nuoi-tom-the-chan-trang-tu-a-den-z", "zh", "| H₂S | < 0.02 mg/L |", "| H₂S | < 0.05 mg/L |"]
+ ],
+ "dedupe": [["benh-gan-tuy-tren-tom-the-dau-hieu-nguyen-nhan-phong-ngua", "bo-gan-cho-tom-khi-nao-can"]]
+}
