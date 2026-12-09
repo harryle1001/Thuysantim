@@ -155,6 +155,21 @@ async function syncLabelV3() {
 }
 
 /** One-time sync (key `contact_v6`): hotline 1900 252 667 (Zalo stays on the mobile number: 1900 numbers cannot use Zalo). */
+/** One-time sync (key `social_v1`): real Facebook, TikTok, Instagram links replace the placeholders. */
+async function syncSocialV1() {
+  if (await one("SELECT `value` FROM settings WHERE `key` = 'social_v1'")) return;
+  const row = await one("SELECT `value` FROM settings WHERE `key` = 'company'");
+  let company = {};
+  try { company = row ? JSON.parse(row.value) : {}; } catch (e) { company = {}; }
+  const fresh = data.settings.company;
+  for (const k of ['facebook', 'youtube', 'tiktok', 'instagram']) {
+    if (!company[k] || /^https?:\/\/[^/]+\/?$/.test(company[k])) company[k] = fresh[k];
+  }
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('company', ?) ON DUPLICATE KEY UPDATE `value` = VALUES(`value`)", [J(company)]);
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('social_v1', ?)", [J(new Date().toISOString())]);
+  console.log('[db] Đã gắn link Facebook, TikTok, Instagram.');
+}
+
 async function syncContactV6() {
   if (await one("SELECT `value` FROM settings WHERE `key` = 'contact_v6'")) return;
   const row = await one("SELECT `value` FROM settings WHERE `key` = 'company'");
@@ -476,6 +491,8 @@ async function seed({ force = false } = {}) {
     await syncLabelV3();
     await syncCovers();
     await syncContactV6();
+  await syncSocialV1();
+    await syncSocialV1();
     await syncNewCovers();
     await syncBankV1();
     await syncGscV1();

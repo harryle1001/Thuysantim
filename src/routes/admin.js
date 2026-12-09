@@ -495,6 +495,7 @@ router.post('/settings', csrfProtect, async (req, res) => {
     facebook: str(c.facebook, 255),
     youtube: str(c.youtube, 255),
     tiktok: str(c.tiktok, 255),
+    instagram: str(c.instagram, 255),
     taxCode: str(c.taxCode, 40),
     licenseDate: str(c.licenseDate, 40),
     licenseIssuer: str(c.licenseIssuer, 190),
