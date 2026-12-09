@@ -419,6 +419,32 @@ async function syncKnowledge() {
   await syncPostFixesV5();
   await syncDiseasesV3();
   await syncDiseasesZhV1();
+  await syncPostI18n();
+}
+
+/**
+ * Every start: English and Chinese translations of the blog (src/db/post-i18n.json) are added to stored posts
+ * that do not have that language yet. The Vietnamese text and translations edited in /admin are never overwritten.
+ */
+async function syncPostI18n() {
+  const tr = require('./post-i18n.json');
+  let added = 0;
+  for (const [slug, t] of Object.entries(tr)) {
+    const row = await one('SELECT title, excerpt, body FROM posts WHERE slug = ?', [slug]);
+    if (!row) continue;
+    const out = {};
+    let changed = false;
+    for (const f of ['title', 'excerpt', 'body']) {
+      let o; try { o = JSON.parse(row[f]); } catch (e) { o = { vi: String(row[f] || '') }; }
+      if (!o || typeof o !== 'object') o = { vi: String(o || '') };
+      for (const l of ['en', 'zh']) if (!o[l] && t[f] && t[f][l]) { o[l] = t[f][l]; changed = true; }
+      out[f] = o;
+    }
+    if (!changed) continue;
+    await query('UPDATE posts SET title = ?, excerpt = ?, body = ? WHERE slug = ?', [J(out.title), J(out.excerpt), J(out.body), slug]);
+    added++;
+  }
+  if (added) console.log(`[db] Đã thêm bản dịch EN/ZH cho ${added} bài viết.`);
 }
 
 /** One-time sync (key `contact_v7`): Zalo 0325527045; English legal name follows the registered name. */

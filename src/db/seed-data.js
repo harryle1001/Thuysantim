@@ -564,5 +564,11 @@ const fixesV4 = require('./post-fixes-v4.json').seed;
 for (const p of allPosts) {
   for (const [from, to] of fixesV4[p.slug] || []) for (const f of ['title', 'excerpt', 'body']) if (p[f] && p[f].vi) p[f].vi = p[f].vi.split(from).join(to);
 }
+// Bản dịch EN/ZH của bài blog (thay bản dịch cũ chỉ có ở tiêu đề, tóm tắt).
+const postI18n = require('./post-i18n.json');
+for (const p of allPosts) {
+  const t = postI18n[p.slug];
+  if (t) for (const f of ['title', 'excerpt', 'body']) p[f] = { ...p[f], en: t[f].en, zh: t[f].zh };
+}
 
 module.exports = { categories, products, diseases, posts: allPosts, settings };
