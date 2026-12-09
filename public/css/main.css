@@ -1902,7 +1902,7 @@ html.has-ocean .ncard > :not(.ncard__cover) { padding-inline: 6px; }
 @media (max-width: 640px) {
   .fab__toggle { display: grid; order: 9; }
   .fab__btn--top { order: 8; transition: opacity .2s; }
-  .fab > .fab__btn--messenger, .fab > .fab__btn--zalo, .fab > .fab__btn--call { position: absolute; right: 0; bottom: 0; opacity: 0; transform: translateY(0) scale(.5); pointer-events: none; animation: none; transition: opacity .2s, transform .28s var(--ease); }
+  .fab > .fab__btn--zalo, .fab > .fab__btn--call { position: absolute; right: 0; bottom: 0; opacity: 0; transform: translateY(0) scale(.5); pointer-events: none; animation: none; transition: opacity .2s, transform .28s var(--ease); }
   .fab.is-open > .fab__btn--call { opacity: 1; transform: translateY(-62px); pointer-events: auto; }
   .fab.is-open > .fab__btn--zalo { opacity: 1; transform: translateY(-124px); pointer-events: auto; }
   .fab.is-open > .fab__btn--messenger { opacity: 1; transform: translateY(-186px); pointer-events: auto; }
