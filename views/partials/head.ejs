@@ -1,7 +1,9 @@
 <%
   const company = (settings && settings.company) || {};
   const seoData = (typeof seo !== 'undefined' && seo) || {};
-  const pageTitle = seoData.title || t('meta.title');
+  // Google cắt tiêu đề quá ~65 ký tự: tiêu đề dài thì bỏ đuôi " | Thủy Sản Tím" để giữ phần nội dung
+  let pageTitle = seoData.title || t('meta.title');
+  if (pageTitle.length > 65) pageTitle = pageTitle.replace(/\s+[|–—-]\s+Thủy Sản Tím\s*$/, '');
   const pageDesc = seoData.description || t('meta.description');
   // Self-referencing canonical that keeps the parameters that really change the page
   const canonQs = (typeof canonicalQuery !== 'undefined' && canonicalQuery) || '';
