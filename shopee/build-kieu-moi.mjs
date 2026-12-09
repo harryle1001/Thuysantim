@@ -273,11 +273,11 @@ for (const s of Object.keys(SP)) {
     <div style="position:absolute;left:42px;top:42px">${brand(t, 68)}</div>
     ${p.nhan_phu.length ? `<div style="position:absolute;right:42px;top:52px" class="chip">${p.nhan_phu.join(' · ')}</div>` : ''}
     ${floor(540, 790, 760)}${prod(s, 540, 800, H)}
-    <div style="position:absolute;left:0;right:0;bottom:0;height:226px;padding:26px 68px;display:flex;flex-direction:column;justify-content:center;gap:6px;background:${frameBand(t)};color:#fff;border-top:3px solid #c9a45c">
-      <div style="display:flex;align-items:baseline;justify-content:space-between;gap:26px"><div style="font-weight:700;font-size:58px;letter-spacing:.02em;line-height:1.1">${p.ten}</div>
-        ${/^\d/.test(p.the_tich) ? `<div style="font-family:CG,serif;font-weight:600;font-size:52px;color:#e8cf8f;white-space:nowrap">${p.the_tich}</div>` : ''}</div>
-      <div style="font-size:26px;line-height:1.45;color:rgba(255,255,255,.88)">${p.phu_de}</div>
-      <div style="font-size:16px;letter-spacing:.16em;color:#e8cf8f;font-weight:600;margin-top:4px">CHÍNH HÃNG · SẢN XUẤT TẠI VIỆT NAM</div>
+    <div style="position:absolute;left:68px;right:68px;bottom:42px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;color:var(--fg)">
+      <div style="display:flex;align-items:baseline;justify-content:center;gap:16px"><div style="font-weight:700;font-size:42px;letter-spacing:.02em;line-height:1.1">${p.ten}</div>
+        ${/^\d/.test(p.the_tich) ? `<div style="font-family:CG,serif;font-weight:600;font-size:42px;color:var(--acc);white-space:nowrap">${p.the_tich}</div>` : ''}</div>
+      <div style="font-size:21px;line-height:1.45;color:var(--fg2)">${p.phu_de}</div>
+      <div style="font-size:14px;letter-spacing:.16em;color:var(--acc);font-weight:600;margin-top:4px">CHÍNH HÃNG · SẢN XUẤT TẠI VIỆT NAM</div>
     </div>`;
   });
   add('5-anh-san-pham', `sp-${s}-2-cong-dung`, 1080, 1080, 1200, (t) => {
