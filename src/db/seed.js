@@ -435,6 +435,34 @@ async function syncKnowledge() {
   await syncDiseasesV3();
   await syncDiseasesZhV1();
   await syncPostI18n();
+  await syncPostFixesV6();
+}
+
+/** One-time (settings key `post_fixes_v6`): per-language line fixes and removal of a paragraph repeated twice in a row (src/db/post-fixes-v6.json). */
+async function syncPostFixesV6() {
+  if (await one("SELECT `value` FROM settings WHERE `key` = 'post_fixes_v6'")) return;
+  const { db = [], dedupe = [] } = require('./post-fixes-v6.json');
+  const slugs = new Set([...db.map((x) => x[0]), ...dedupe.map((x) => x[0])]);
+  let fixed = 0;
+  for (const slug of slugs) {
+    const row = await one('SELECT body FROM posts WHERE slug = ?', [slug]);
+    if (!row) continue;
+    let o; try { o = JSON.parse(row.body); } catch (e) { o = { vi: String(row.body || '') }; }
+    if (!o || typeof o !== 'object') o = { vi: String(o || '') };
+    for (const [s, l, from, to] of db) if (s === slug && o[l]) o[l] = o[l].split(from).join(to);
+    for (const [s, mark] of dedupe) {
+      if (s !== slug) continue;
+      for (const l of Object.keys(o)) {
+        o[l] = String(o[l]).split('\n\n').filter((p, i, a) => !(i > 0 && p === a[i - 1] && p.includes(mark))).join('\n\n');
+      }
+    }
+    const body = J(o);
+    if (body === row.body) continue;
+    await query('UPDATE posts SET body = ? WHERE slug = ?', [body, slug]);
+    fixed++;
+  }
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('post_fixes_v6', ?)", [J(new Date().toISOString())]);
+  console.log(`[db] Kiểm định kiến thức (post_fixes_v6): sửa ${fixed} bài viết.`);
 }
 
 /**
