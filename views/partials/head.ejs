@@ -4,10 +4,15 @@
   // Google cắt tiêu đề quá ~65 ký tự: tiêu đề dài thì bỏ đuôi " | Thủy Sản Tím" để giữ phần nội dung
   let pageTitle = seoData.title || t('meta.title');
   if (pageTitle.length > 65) pageTitle = pageTitle.replace(/\s+[|–—-]\s+Thủy Sản Tím\s*$/, '');
-  const pageDesc = seoData.description || t('meta.description');
+  // Mô tả dài quá ~160 ký tự thì cắt ở ranh giới từ cho khỏi bị Google cắt giữa chừng
+  let pageDesc = seoData.description || t('meta.description');
+  if (pageDesc.length > 160) pageDesc = pageDesc.slice(0, 157).replace(/[\s,.;:–-]+\S*$/, '') + '…';
+  // Bài chưa dịch (chỉ có tiếng Việt): canonical và hreflang chỉ trỏ về bản /vi để tránh trùng nội dung
+  const onlyLocale = seoData.onlyLocale || null;
+  const hrefLocales = onlyLocale ? [onlyLocale] : LOCALES;
   // Self-referencing canonical that keeps the parameters that really change the page
   const canonQs = (typeof canonicalQuery !== 'undefined' && canonicalQuery) || '';
-  const canonical = config.baseUrl + '/' + locale + pathRest + canonQs;
+  const canonical = config.baseUrl + '/' + (onlyLocale || locale) + pathRest + canonQs;
   const ogImage = seoData.image || (config.baseUrl + '/img/og-cover.jpg?v=2');
   const navItems = [
     { k: 'products', href: url('/products') },
@@ -26,7 +31,7 @@
   <% const gscCode = (typeof settings !== 'undefined' && settings.company && settings.company.gsc) || process.env.GOOGLE_SITE_VERIFICATION; if (gscCode) { %><meta name="google-site-verification" content="<%= gscCode %>"><% } %>
   <meta name="robots" content="<%= seoData.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' %>">
   <link rel="canonical" href="<%= canonical %>">
-  <% LOCALES.forEach(function (l) { %><link rel="alternate" hreflang="<%= dicts[l].lang.html %>" href="<%= config.baseUrl %>/<%= l %><%= pathRest %><%= canonQs %>">
+  <% hrefLocales.forEach(function (l) { %><link rel="alternate" hreflang="<%= dicts[l].lang.html %>" href="<%= config.baseUrl %>/<%= l %><%= pathRest %><%= canonQs %>">
   <% }) %><link rel="alternate" hreflang="x-default" href="<%= config.baseUrl %>/vi<%= pathRest %><%= canonQs %>">
   <meta property="og:type" content="<%= seoData.type || 'website' %>">
   <meta property="og:site_name" content="Thủy Sản Tím">

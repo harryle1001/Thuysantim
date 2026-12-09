@@ -1,0 +1,13 @@
+# Thủy Sản Tím
+
+> Thủy Sản Tím bán lẻ thuốc và chế phẩm thủy sản (men vi sinh, khoáng, xử lý nước và đáy ao, diệt khuẩn, bổ gan, vitamin) cho người nuôi tôm, cá tại Việt Nam. Website có 3 ngôn ngữ: tiếng Việt (/vi), tiếng Anh (/en), tiếng Trung (/zh).
+
+## Trang chính
+- [Sản phẩm](https://thuysantim.com/vi/products): danh mục sản phẩm, quy cách, giá lẻ và giá thùng
+- [Tra cứu bệnh](https://thuysantim.com/vi/diseases): dấu hiệu, nguyên nhân, cách phòng bệnh tôm, cá
+- [Kiến thức nuôi](https://thuysantim.com/vi/blog): kỹ thuật nuôi, quản lý ao, khí độc NH3/NO2/H2S
+- [Báo giá đại lý](https://thuysantim.com/vi/quote)
+- [Liên hệ](https://thuysantim.com/vi/contact): hotline 1900 252 667, Zalo 0325 527 045
+
+## Optional
+- [Sitemap](https://thuysantim.com/sitemap.xml)
