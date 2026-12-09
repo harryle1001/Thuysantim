@@ -436,6 +436,30 @@ async function syncKnowledge() {
   await syncDiseasesZhV1();
   await syncPostI18n();
   await syncPostFixesV6();
+  await syncPostI18nZhV2();
+}
+
+/** One-time (settings key `post_i18n_zh_v2`): refresh the Chinese text of the first 20 translated posts (bold/italic markers that did not render). */
+async function syncPostI18nZhV2() {
+  if (await one("SELECT `value` FROM settings WHERE `key` = 'post_i18n_zh_v2'")) return;
+  const tr = require('./post-i18n.json');
+  let fixed = 0;
+  for (const [slug, t] of Object.entries(tr)) {
+    const row = await one('SELECT title, excerpt, body FROM posts WHERE slug = ?', [slug]);
+    if (!row) continue;
+    const out = {};
+    for (const f of ['title', 'excerpt', 'body']) {
+      let o; try { o = JSON.parse(row[f]); } catch (e) { o = { vi: String(row[f] || '') }; }
+      if (!o || typeof o !== 'object') o = { vi: String(o || '') };
+      if (t[f] && t[f].zh) o.zh = t[f].zh;
+      out[f] = J(o);
+    }
+    if (out.title === row.title && out.excerpt === row.excerpt && out.body === row.body) continue;
+    await query('UPDATE posts SET title = ?, excerpt = ?, body = ? WHERE slug = ?', [out.title, out.excerpt, out.body, slug]);
+    fixed++;
+  }
+  await query("INSERT INTO settings (`key`, `value`) VALUES ('post_i18n_zh_v2', ?)", [J(new Date().toISOString())]);
+  console.log(`[db] Làm mới bản tiếng Trung (post_i18n_zh_v2): ${fixed} bài viết.`);
 }
 
 /** One-time (settings key `post_fixes_v6`): per-language line fixes and removal of a paragraph repeated twice in a row (src/db/post-fixes-v6.json). */
