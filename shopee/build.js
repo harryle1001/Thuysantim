@@ -228,7 +228,7 @@ for (const p of D.san_pham) {
     ${card(p.slug, 420, 420, 26, 'position:absolute;right:68px;top:350px')}
     ${p.quy_cach ? `<div style="position:absolute;right:68px;top:800px;width:420px;text-align:center"><div class="up" style="font-size:16px;color:#5a4a60">Quy cách</div><div style="font-size:${p.quy_cach.length > 28 ? 20 : 24}px;font-weight:700;color:var(--tim);margin-top:6px;line-height:1.35">${p.quy_cach}</div></div>` : ''}
     <div style="position:absolute;left:0;right:0;bottom:0;height:120px;background:var(--tim);display:flex;align-items:center;justify-content:space-between;padding:0 68px;color:#fff">
-      <span style="font-size:22px">Thủy Sản Tím · Chính hãng · Sản xuất tại Việt Nam</span><span style="font-size:16px;letter-spacing:.04em;color:rgba(255,255,255,.38)">Hotline ${HOT}</span></div></div>`);
+      <span style="font-size:22px">Thủy Sản Tím · Chính hãng · Sản xuất tại Việt Nam</span><span style="font-size:16px;letter-spacing:.04em;color:rgba(255,255,255,.38)">Hotline ${HOT} - 0325 527 045</span></div></div>`);
 }
 
 // 9. Quảng cáo / landing: hero 1920×1080, vuông 1080, dọc 1080×1350, story 1080×1920
