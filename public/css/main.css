@@ -2271,3 +2271,19 @@ html[data-theme='dark'] .pcard__price strong { color: #fff; }
 @media (max-width: 380px) { .mbar__call span b { display: none; } }
 html[data-theme='dark'] .buybar { background: rgba(6, 17, 28, .94); }
 html[data-theme='dark'] .codtag { color: #34d399; }
+
+/* ---- Nút Zalo nổi riêng ở góc trái: vòng sóng lặp + rung nhẹ định kỳ ---- */
+.fab > .fab__btn--zalo { display: none; }
+.zfab { position: fixed; left: calc(18px + env(safe-area-inset-left, 0px)); bottom: calc(18px + env(safe-area-inset-bottom, 0px)); z-index: 45; display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.zfab__ic { position: relative; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: #0068ff; box-shadow: 0 12px 24px -8px rgba(0, 104, 255, .55); transition: transform .262s var(--ease); animation: fabIn .6s var(--ease) both; }
+.zfab__ic::before, .zfab__ic::after { content: ''; position: absolute; inset: 0; border-radius: 50%; border: 2px solid #0068ff; opacity: 0; animation: ping 2.618s 1.618s infinite; pointer-events: none; }
+.zfab__ic::after { animation-delay: 2.927s; }
+.zfab__ic svg { animation: fabNudge 4.236s ease-in-out 1s infinite; }
+.zfab:hover .zfab__ic, .zfab:focus-visible .zfab__ic { transform: scale(1.08); }
+.zfab:focus-visible { outline: none; }
+.zfab:focus-visible .zfab__ic { outline: 2px solid var(--p-500); outline-offset: 3px; }
+.zfab__tip { padding: 7px 12px; border-radius: 10px; background: var(--p-900); color: #fff; font-size: 13px; font-weight: 600; white-space: nowrap; opacity: 0; transform: translateX(-8px); pointer-events: none; transition: opacity .162s, transform .262s var(--ease); }
+.zfab__tip b { color: #7fb2ff; }
+@media (hover: hover) { .zfab:hover .zfab__tip, .zfab:focus-visible .zfab__tip { opacity: 1; transform: none; } }
+@media (max-width: 960px) { .zfab { bottom: calc(64px + 14px + env(safe-area-inset-bottom, 0px)); } .zfab__ic { width: 52px; height: 52px; } }
+@media (prefers-reduced-motion: reduce) { .zfab__ic, .zfab__ic svg, .zfab__ic::before, .zfab__ic::after { animation: none !important; } }

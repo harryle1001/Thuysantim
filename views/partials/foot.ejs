@@ -105,6 +105,8 @@
   <button class="fab__btn fab__btn--top" type="button" data-to-top aria-label="<%= t('common.backToTop') %>" hidden><%- icon('arrow', 'rot-up', 20) %></button>
 </div>
 
+<% if (company.zalo) { %><a class="zfab" href="https://zalo.me/<%= company.zalo %>" target="_blank" rel="noopener" aria-label="<%= t('common.chatZalo') %> <%= company.zalo %>"><span class="zfab__ic" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 30 30"><path fill="#fff" d="M15 4C8.4 4 3 8.6 3 14.3c0 3.1 1.6 5.9 4.2 7.8-.2 1.3-.8 2.6-1.8 3.6 2 .1 3.8-.6 5.1-1.6 1.4.4 2.9.6 4.5.6 6.6 0 12-4.6 12-10.4S21.6 4 15 4z"/><text x="15" y="17.6" fill="#0068ff" font-family="Arial, sans-serif" font-size="7.6" font-weight="700" text-anchor="middle">Zalo</text></svg></span><span class="zfab__tip" aria-hidden="true">Zalo <b><%= company.zalo %></b></span></a><% } %>
+
 <nav class="mbar" aria-label="<%= t('ux.fab') %>">
   <a class="mbar__call" href="tel:<%= (company.hotline || '').replace(/\s/g, '') %>"><%- icon('phone', '', 20) %><span><%= t('ux.mbar.call') %> <b><%= company.hotline %></b></span></a>
   <% if (company.zalo) { %><a class="mbar__zalo" href="https://zalo.me/<%= company.zalo %>" target="_blank" rel="noopener"><%- icon('zalo', '', 20) %><span><%= t('ux.mbar.zalo') %></span></a><% } %>
