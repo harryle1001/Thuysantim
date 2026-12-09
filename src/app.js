@@ -131,7 +131,7 @@ function createApp() {
   app.get('/sitemap.xml', async (req, res) => {
     const [products, posts, diseases, cats] = await Promise.all([
       query('SELECT slug, image, updated_at FROM products WHERE is_active = 1'),
-      query('SELECT slug, cover, topic, updated_at FROM posts WHERE is_published = 1 AND published_at <= NOW()'),
+      query('SELECT slug, cover, topic, body, updated_at FROM posts WHERE is_published = 1 AND published_at <= NOW()'),
       query('SELECT slug FROM diseases'),
       query('SELECT c.slug, (SELECT COUNT(*) FROM products p WHERE p.category_id = c.id AND p.is_active = 1) AS product_count FROM categories c'),
     ]);
@@ -151,13 +151,19 @@ function createApp() {
       .concat(cats.filter((c) => c.product_count > 0).map((c) => ({ p: `/products?category=${c.slug}`, pr: '0.7', f: 'weekly' })))
       .concat(['technique', 'disease', 'news'].map((t) => ({ p: `/blog?topic=${t}`, pr: '0.7', f: 'weekly' })))
       .concat(products.map((r) => ({ p: `/products/${r.slug}`, m: r.updated_at, pr: '0.8', f: 'weekly', i: r.image ? (r.image.startsWith('/') || /^https?:/.test(r.image) ? r.image : `/media/${r.image}`) : `/pack/${r.slug}.svg` })))
-      .concat(posts.map((r) => ({ p: `/blog/${r.slug}`, m: r.updated_at, pr: '0.8', f: 'monthly', i: r.cover ? (r.cover.startsWith('/') || /^https?:/.test(r.cover) ? r.cover : `/media/${r.cover}`) : `/cover/${r.slug}.svg` })))
+      .concat(posts.map((r) => ({ p: `/blog/${r.slug}`, ls: postLocales(r), m: r.updated_at, pr: '0.8', f: 'monthly', i: r.cover ? (r.cover.startsWith('/') || /^https?:/.test(r.cover) ? r.cover : `/media/${r.cover}`) : `/cover/${r.slug}.svg` })))
       .concat(diseases.map((r) => ({ p: `/diseases/${r.slug}`, m: r.updated_at, pr: '0.7', f: 'monthly' })));
+    // Bài blog chỉ đưa vào sitemap ở ngôn ngữ đã có bản dịch thật
+    function postLocales(r) {
+      let b = null;
+      try { b = typeof r.body === 'string' ? JSON.parse(r.body) : r.body; } catch (e) { b = null; }
+      return H.LOCALES.filter((l) => l === 'vi' || (b && typeof b === 'object' && b[l]));
+    }
     const loc = (l, p) => H.escapeHtml(`${config.baseUrl}/${l}${p}`);
     const urls = entries
-      .map(({ p, m, pr, f, i }) =>
-        H.LOCALES.map(
-          (l) => `<url><loc>${loc(l, p)}</loc>${m && +new Date(m) > 0 ? `<lastmod>${new Date(m).toISOString().slice(0, 10)}</lastmod>` : ''}<changefreq>${f}</changefreq><priority>${pr}</priority>${H.LOCALES.map((a) => `<xhtml:link rel="alternate" hreflang="${dict[a].lang.html}" href="${loc(a, p)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${loc('vi', p)}"/>${img(i)}</url>`
+      .map(({ p, m, pr, f, i, ls = H.LOCALES }) =>
+        ls.map(
+          (l) => `<url><loc>${loc(l, p)}</loc>${m && +new Date(m) > 0 ? `<lastmod>${new Date(m).toISOString().slice(0, 10)}</lastmod>` : ''}<changefreq>${f}</changefreq><priority>${pr}</priority>${ls.map((a) => `<xhtml:link rel="alternate" hreflang="${dict[a].lang.html}" href="${loc(a, p)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${loc('vi', p)}"/>${img(i)}</url>`
         ).join('')
       )
       .join('')

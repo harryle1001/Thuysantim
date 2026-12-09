@@ -198,6 +198,7 @@ router.get('/blog/:slug', async (req, res, next) => {
     image: /^\/img\/blog\//.test(post.coverHero || '') ? `${res.locals.config.baseUrl}${post.coverHero}` : `${res.locals.config.baseUrl}/img/og-cover.jpg?v=2`,
     published: row.published_at,
     modified: row.updated_at,
+    onlyLocale: post.viOnly ? 'vi' : null,
   });
   res.render('pages/post', { page: 'blog', post, article, picks: picks.slice(0, 3), others: others.map((p) => M.localizePost(p, L)) });
 });
