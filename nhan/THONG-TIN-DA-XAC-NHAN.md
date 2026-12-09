@@ -24,7 +24,7 @@ Cập nhật 20/11/2026. Dữ liệu máy đọc nằm ở `san-pham.json`; file
 
 ## Danh mục sản phẩm (CHỈ làm nhãn cho các sản phẩm này)
 Nguồn: file DM-NHUONG.xlsx (21/11/2026), 19 sản phẩm — đã thay danh mục 15 sản phẩm cũ.
-- Xử lý môi trường (MT-01…11): BEN BKC, AQUA SQUICK, VH-DIO 99, BEN COPPER 500, SUPER CUT ALGA (gói 250 g), EDTA 99 (gói 3 kg), CLEAR 12H, ROVAZYME, VH-YUCCA C, MIX 79, VITA C TAT NEW (gói 5 kg).
+- Xử lý môi trường (MT-01…11): BEN BKC, AQUA SQUICK, VH-DIO 99, BEN COPPER 500, SUPER CUT ALGA (gói 227 g; anh chốt 09/12/2026 không có gói 250 g), EDTA 99 (gói 3 kg), CLEAR 12H, ROVAZYME, VH-YUCCA C, MIX 79, VITA C TAT NEW (gói 5 kg).
 - Thức ăn bổ sung (TA-12…19): NB BIOBEST (gói 500 g), PROZYM (gói 500 g), BIOTIC 99, AMIN CARE, LIVER - MAX, VH-LIVER PRO, VH-CANCI MILK, DAVI CID LIQUID (chai 500 ml).
 - ĐÃ BỎ, không làm nhãn: VH-GLUBENCO PRO, SUPER YUCCA, US LACTO, HEPALIVER-FS, PREMIX ORA.
 - Công dụng/liều dùng sản phẩm mới lấy từ dữ liệu web Noben; VH-LIVER PRO dùng chung LIVER - MAX (cùng công thức).
@@ -47,7 +47,7 @@ Nguồn: file DM-NHUONG.xlsx (21/11/2026), 19 sản phẩm — đã thay danh m�
 - Giá nhập = "Giá NET công ty giao" trong phụ lục bảng kê Danh mục 15SP Noben nhượng (xem `gia-nhap.js`).
 - Giá áp dụng riêng cho THỦY SẢN TÍM, không áp dụng cho công ty / đơn vị khác. (ghi rõ trên bảng giá nhập).
 - Giá bán lẻ = giá NET × 5 (đổi từ ×3 ngày 27/11/2026). Giá sỉ theo thùng = giá lẻ × số/thùng.
-- Số mỗi thùng (`so_moi_thung`), anh chốt 09/12/2026, áp dụng cho cả Noben và Tím: chai 1 lít = 20 chai (VH-DIO 99 chai sành 15 chai); chai 500 ml = 30 chai; gói 5 kg = 6 gói; gói 3 kg (EDTA 99) = 10 gói; gói 500 g = 30 gói; gói 227 g có 2 loại thùng 30 gói và 50 gói (`so_moi_thung` ghi 30). Gói 250 g tạm 30 gói, chờ anh xác nhận. Thay quy cách 16 chai ngày 03/12. Không dùng giá MISA cũ (nhiều mã thấp hơn giá NET).
+- Số mỗi thùng (`so_moi_thung`), anh chốt 09/12/2026, áp dụng cho cả Noben và Tím: chai 1 lít = 20 chai (VH-DIO 99 chai sành 15 chai); chai 500 ml = 30 chai; gói 5 kg = 6 gói; gói 3 kg (EDTA 99) = 10 gói; gói 500 g = 30 gói; gói 227 g có 2 loại thùng 30 gói và 50 gói (`so_moi_thung` ghi 30). Không có gói 250 g. Thay quy cách 16 chai ngày 03/12. Không dùng giá MISA cũ (nhiều mã thấp hơn giá NET).
 - Giá NET và hệ số nằm ở `nhan/gia-noi-bo.json` — chỉ để trên máy, KHÔNG commit (thông tin nội bộ). Quy cách ứng với giá: `quy_cach_gia` trong san-pham.json.
 
 ## Còn thiếu (chờ chủ dự án)
