@@ -114,12 +114,16 @@
   "dosage": "Dùng diệt tảo trong ao có tôm, cá: Dùng 100g/1.000m³ nước, dùng vào lúc 10 - 11 giờ trưa, lúc có nắng gắt và không có mưa.\nDùng diệt rong rêu, rong nhớt, rong đuôi chồn... khi trong ao không có tôm, cá: Dùng 200g/ 1.000m³ nước, dùng vào lúc nắng gắt, không có mưa.\nBảo quản: Nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp.\nCảnh báo: Đậy kín sản phẩm sau khi sử dụng.\nMã số tiếp nhận: 02-000889 · TCCS: 23:2020/NOBEN",
   "variants": [
    [
-    "Gói 250 g",
+    "Gói 227 g",
     450000
    ],
    [
     "Thùng 30 gói",
     13500000
+   ],
+   [
+    "Thùng 50 gói",
+    22500000
    ]
   ],
   "image": "/images/sp/super-cut-alga.webp"
@@ -170,6 +174,10 @@
    [
     "Thùng 30 gói",
     14250000
+   ],
+   [
+    "Thùng 50 gói",
+    23750000
    ]
   ],
   "image": "/images/sp/clear-12h.webp"
@@ -195,6 +203,10 @@
    [
     "Thùng 30 gói",
     14250000
+   ],
+   [
+    "Thùng 50 gói",
+    23750000
    ]
   ],
   "image": "/images/sp/rovazyme.webp"
@@ -243,8 +255,8 @@
     225000
    ],
    [
-    "Thùng 5 gói",
-    1125000
+    "Thùng 6 gói",
+    1350000
    ]
   ],
   "image": "/images/sp/mix-79.webp"
@@ -268,8 +280,8 @@
     350000
    ],
    [
-    "Thùng 5 gói",
-    1750000
+    "Thùng 6 gói",
+    2100000
    ]
   ],
   "image": "/images/sp/vita-c-tat-new.webp"

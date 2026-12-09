@@ -58,7 +58,7 @@
       "loai": "sat-trung",
       "cach_dung": "tat-ao",
       "quy_cach_gia": "Chai 1 lít",
-      "so_moi_thung": 16,
+      "so_moi_thung": 20,
       "don_vi": "chai",
       "che_bien": "san chiết",
       "canh_bao": "Đậy kín sản phẩm sau khi sử dụng."
@@ -99,7 +99,7 @@
       "quy_cach": "Chai 1 lít",
       "the_tich": "1 lít",
       "don_vi": "chai",
-      "so_moi_thung": 16,
+      "so_moi_thung": 20,
       "che_bien": "san chiết",
       "canh_bao": "Đậy kín sản phẩm sau khi sử dụng."
     },
@@ -141,9 +141,9 @@
       "loai": "sat-trung",
       "cach_dung": "tat-ao",
       "quy_cach_gia": "Chai 1 lít",
-      "so_moi_thung": 16,
+      "so_moi_thung": 20,
       "don_vi": "chai",
-      "ghi_chu_thung": "Chai nhựa 16 chai/thùng · chai sành 16 chai/thùng",
+      "ghi_chu_thung": "Chai nhựa 20 chai/thùng · chai sành 15 chai/thùng",
       "che_bien": "san chiết",
       "canh_bao": "Đậy kín sản phẩm sau khi sử dụng."
     },
@@ -181,7 +181,7 @@
       "loai": "xu-ly-tao",
       "cach_dung": "tat-ao",
       "quy_cach_gia": "Chai 1 lít",
-      "so_moi_thung": 16,
+      "so_moi_thung": 20,
       "don_vi": "chai",
       "che_bien": "san chiết",
       "canh_bao": "Đậy kín sản phẩm sau khi sử dụng."
@@ -206,19 +206,19 @@
         "Dùng diệt tảo trong ao có tôm, cá: Dùng 100g/1.000m³ nước, dùng vào lúc 10 - 11 giờ trưa, lúc có nắng gắt và không có mưa.",
         "Dùng diệt rong rêu, rong nhớt, rong đuôi chồn... khi trong ao không có tôm, cá: Dùng 200g/ 1.000m³ nước, dùng vào lúc nắng gắt, không có mưa."
       ],
-      "quy_cach": "Gói 250 g",
+      "quy_cach": "Gói 227 g",
       "bao_quan": "Nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp.",
       "tccs": "23:2020/NOBEN",
       "ma_so": "02-000889",
       "nhom": "moi-truong",
       "dang": "goi",
-      "the_tich": "250g",
+      "the_tich": "227g",
       "hsd": "In trên bao bì",
       "ma_vach": "",
       "mau": "#13906b",
       "loai": "xu-ly-tao",
       "cach_dung": "tat-ao",
-      "quy_cach_gia": "Gói 250 g",
+      "quy_cach_gia": "Gói 227 g",
       "so_moi_thung": 30,
       "don_vi": "gói",
       "che_bien": "phối trộn",
@@ -386,7 +386,7 @@
       "quy_cach": "Chai 1 lít",
       "the_tich": "1 lít",
       "don_vi": "chai",
-      "so_moi_thung": 16,
+      "so_moi_thung": 20,
       "che_bien": "san chiết",
       "canh_bao": "Đậy kín sản phẩm sau khi sử dụng."
     },
@@ -427,7 +427,7 @@
       "loai": "khoang",
       "cach_dung": "tat-ao",
       "quy_cach_gia": "Gói 5 kg",
-      "so_moi_thung": 5,
+      "so_moi_thung": 6,
       "don_vi": "gói",
       "che_bien": "phối trộn",
       "canh_bao": "Đậy kín sản phẩm sau khi sử dụng."
@@ -467,7 +467,7 @@
       "quy_cach": "Gói 5 kg",
       "the_tich": "5kg",
       "don_vi": "gói",
-      "so_moi_thung": 5,
+      "so_moi_thung": 6,
       "che_bien": "phối trộn",
       "canh_bao": "Đậy kín sản phẩm sau khi sử dụng."
     },
@@ -588,7 +588,7 @@
       "loai": "loi-khuan",
       "cach_dung": "tron-an",
       "quy_cach_gia": "Chai 1 lít",
-      "so_moi_thung": 16,
+      "so_moi_thung": 20,
       "don_vi": "chai",
       "che_bien": "san chiết",
       "canh_bao": "Đậy kín sản phẩm sau khi sử dụng."
@@ -627,7 +627,7 @@
       "loai": "dinh-duong",
       "cach_dung": "tron-an",
       "quy_cach_gia": "Chai 1 lít",
-      "so_moi_thung": 16,
+      "so_moi_thung": 20,
       "don_vi": "chai",
       "che_bien": "san chiết",
       "canh_bao": "Đậy kín sản phẩm sau khi sử dụng."
@@ -674,7 +674,7 @@
       "loai": "gan",
       "cach_dung": "tron-an",
       "quy_cach_gia": "Chai 1 lít",
-      "so_moi_thung": 16,
+      "so_moi_thung": 20,
       "don_vi": "chai",
       "che_bien": "san chiết",
       "canh_bao": "Đậy kín sản phẩm sau khi sử dụng."
@@ -721,7 +721,7 @@
       "quy_cach": "Chai 1 lít",
       "the_tich": "1 lít",
       "don_vi": "chai",
-      "so_moi_thung": 16,
+      "so_moi_thung": 20,
       "che_bien": "san chiết",
       "canh_bao": "Đậy kín sản phẩm sau khi sử dụng."
     },
@@ -761,7 +761,7 @@
       "quy_cach": "Chai 1 lít",
       "the_tich": "1 lít",
       "don_vi": "chai",
-      "so_moi_thung": 16,
+      "so_moi_thung": 20,
       "che_bien": "san chiết",
       "canh_bao": "Đậy kín sản phẩm sau khi sử dụng."
     },
@@ -801,7 +801,7 @@
       "quy_cach": "Chai 500 ml",
       "the_tich": "500 ml",
       "don_vi": "chai",
-      "so_moi_thung": 16,
+      "so_moi_thung": 30,
       "che_bien": "san chiết",
       "canh_bao": "Đậy kín sản phẩm sau khi sử dụng."
     }
