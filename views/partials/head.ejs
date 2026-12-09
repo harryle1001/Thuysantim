@@ -74,7 +74,7 @@
         areaServed: { '@type': 'Country', name: 'Vietnam' },
         openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '07:30', closes: '17:30' }],
         contactPoint: [{ '@type': 'ContactPoint', telephone: company.hotline, contactType: 'customer service', areaServed: 'VN', availableLanguage: ['Vietnamese', 'English', 'Chinese'] }],
-        sameAs: [company.facebook, company.youtube, company.tiktok].filter(function (u) { return u && !/^https?:\/\/[^/]+\/?$/.test(u); })
+        sameAs: [company.facebook, company.youtube, company.tiktok, company.instagram].filter(function (u) { return u && !/^https?:\/\/[^/]+\/?$/.test(u); })
       },
       {
         '@type': 'WebSite', '@id': config.baseUrl + '/#website', url: config.baseUrl + '/' + locale, name: 'Thủy Sản Tím', inLanguage: L.lang.html,
