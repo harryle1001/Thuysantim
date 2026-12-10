@@ -2,6 +2,13 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-10 — báo cáo NGÀY
+- 18 commit: blog đủ 81 bài EN/ZH; SEO canonical + llms.txt; link MXH thật ở chân trang; ngưỡng H₂S theo QCVN 02-19; ảnh Shopee 19 SP (hotline 1900 252 667); nút nổi Messenger + Zalo trái, bỏ nút gọi; src/phi.js.
+- ĐÓNG lỗi "Thùng 20 chai": anh chốt 09/12 chai 1 L = 20 chai/thùng (THONG-TIN-DA-XAC-NHAN.md) → catalog đúng. SUPER CUT ALGA sửa 250 g → 227 g, thùng 6 gói 5 kg, thêm thùng 50 gói.
+- Còn tồn (ngày thứ 8): commonLocals vẫn đưa cả `settings` (có `mail` mật khẩu Gmail) ra mọi trang, chưa lọc. Chưa lộ vì không view nào in.
+- Không có .env trong git (chỉ .env.example). Web chạy 1,2 s. 0 thay đổi chưa commit.
+- Chưa soát nghĩa 61 bài dịch mới (881 dòng post-i18n) — để nhịp TUẦN lấy mẫu.
+
 ## 2026-12-05 — báo cáo NGÀY
 - 1 commit 3e3e1e5 "Tự lưu": chỉ sổ giám đốc (kien-thuc, tinh-trang) → không có thay đổi web/code để soát.
 - CẦN SỬA (tồn ngày thứ 3): catalog-tim.json còn 10 biến thể "Thùng 20 chai" (chủ chốt 16), hiện ở cả VI/EN/ZH → sai số lượng/giá khi khách mua thùng.
