@@ -11,3 +11,7 @@ Khai báo biến --phi: 1.61803 trong CSS/code để dùng thống nhất.
 
 # Nhãn sản phẩm
 Trước khi làm nhãn, bao bì, catalogue, bảng giá: đọc `nhan/THONG-TIN-DA-XAC-NHAN.md` (thông tin đã xác nhận, không hỏi lại).
+
+# Lõi code φ (khóa cứng 10/12/2026)
+- Hằng số và thang token dùng chung: `src/phi.js` (PHI, SPACE, TYPE, DURATION, BREAKPOINT, SPLIT, RATIO, step, split, xpForLevel). CSS: biến `--phi` và các thang trong `:root` của `public/css/main.css`.
+- Code mới (server, script, ảnh, animation, game) lấy số từ thang này, không viết số tùy tiện. Không ghi chữ nhắc quy tắc lên trang khách.
