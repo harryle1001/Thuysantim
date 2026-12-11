@@ -2,6 +2,12 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-12 — báo cáo NGÀY
+- 4 commit: 063a3d7 SEO (www → tên miền chuẩn 301; mô tả riêng chủ đề blog VI/EN/ZH; mô tả SP EN/ZH có tên SP); 3 "Tự lưu" = ảnh Shopee studio 13 SP + combo, script render, .codex/agents.
+- Soát: chuyển hướng 301 đích là config.baseUrl cố định → không bị lợi dụng chuyển hướng ngoài. 3 bản topicDescs cùng nghĩa, không hứa "trị" thêm. Không .env trong git.
+- CẦN SỬA (ngày thứ 10): src/middleware/index.js:72 `res.locals.settings = settings` vẫn kèm `mail` (mật khẩu Gmail). Sửa: gán bản sao bỏ khóa `mail` — giao Anti/thi-cong.
+- Web chạy 0,6 s. 0 thay đổi chưa commit.
+
 ## 2026-12-11 — báo cáo NGÀY
 - 1 commit 0e78671 "Tự lưu": chỉ sổ giám đốc → không có thay đổi web/code để soát.
 - CẦN SỬA (ngày thứ 9): middleware/index.js:72 commonLocals vẫn gán nguyên `settings` (có `mail` mật khẩu Gmail) vào mọi trang. Việc: bỏ khóa `mail` trước khi gán (1 dòng) — giao Anti/thi-cong.

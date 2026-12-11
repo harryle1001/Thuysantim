@@ -1,6 +1,8 @@
 # Sổ kiến thức — Thủy sản Tím
 
 ## Bài học
+- 2026-12-12: Chuyển hướng www→gốc an toàn khi đích lấy từ config.baseUrl, không từ header Host. Soát mọi redirect: đích phải cố định hoặc đường dẫn nội bộ, không ghép từ dữ liệu khách gửi.
+
 - 2026-12-11: Lỗi bảo mật "chưa lộ" (settings.mail ở commonLocals) đã nhắc 9 ngày mà không ai sửa vì không gây hỏng ngay. Lỗi bảo mật dù nhỏ phải ghi kèm vị trí file:dòng + cách sửa 1 dòng để giao thẳng, không xếp chung với lỗi nội dung.
 
 - 2026-12-10: Lỗi "Thùng 20 chai" tồn 3 ngày hóa ra đúng sau khi anh đổi quy cách (09/12: 1 L = 20 chai). Trước khi báo CẦN SỬA về quy cách/giá, đọc lại nhan/THONG-TIN-DA-XAC-NHAN.md mới nhất — nguồn chốt có thể đổi, sổ giám đốc phải theo.
