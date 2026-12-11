@@ -7,6 +7,8 @@ import path from 'node:path';
 
 const [canh, ra, js] = process.argv.slice(2);
 const o = JSON.parse(js);
+o.ten = o.ten.replace(/ - /g, '\u00a0\u2011\u00a0').replace(/-/g, '\u2011').replace(/ (\S{1,2})$/, '\u00a0$1'); // không ngắt dòng giữa tên
+o.phu = o.phu.replace(/ (\S+)$/, '\u00a0$1'); // tránh 1 chữ mồ côi cuối dòng
 const PHI = 1.61803;
 const W = 1200, COL = Math.round(W * (1 - 1 / PHI)); // 458 = 38,2%
 const F = path.resolve('nhan/fonts');
