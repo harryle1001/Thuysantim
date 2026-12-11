@@ -14,6 +14,7 @@ module.exports = {
     blogTitle: '对虾养殖技术：来自专家的实战指南 | Thủy Sản Tím',
     blogDesc: '对虾养殖全流程知识：清塘、肥水、pH与碱度、有毒气体、投喂与病害预防，来自Thủy Sản Tím的技术文章。',
     topicTitles: { technique: '虾鱼养殖技术', disease: '虾鱼病害防治', news: 'Thủy Sản Tím 新闻' },
+    topicDescs: { technique: '分阶段虾鱼养殖技术：清塘、肥水、pH与碱度管理、氨氮NH3、亚硝酸盐NO2、硫化氢H2S与投喂。', disease: '及早识别并预防常见虾鱼病害：白便、肝胰腺病、白斑、黑鳃、发光菌。Thủy Sản Tím 处理指南。', news: 'Thủy Sản Tím 最新动态：新产品、养殖季节、天气及虾鱼市场信息。' },
     page: '第',
   },
   nav: { home: '首页', products: '产品', diseases: '病害查询', blog: '养殖知识', about: '关于我们', contact: '联系我们', quote: '获取报价', cart: '购物车', search: '搜索产品…', menu: '菜单', lookup: '订单查询', dealer: '成为经销商' },

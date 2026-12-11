@@ -123,7 +123,7 @@ router.get('/products/:slug', async (req, res, next) => {
   const v0 = product.variantList[0];
   const metaDesc = `${product.title.split('—')[0].trim()} chính hãng: ${product.summaryText.replace(/…$/, '').replace(/\.?$/, '.')}${v0 ? ` ${v0.label}${product.minPrice ? ' – ' + res.locals.money(product.minPrice) : ''}.` : ''} Giao toàn quốc, kỹ thuật tư vấn miễn phí.`;
   const pSeo = SEO.product(row.slug, L);
-  seoKw(res, pSeo, `${product.title} | Thủy Sản Tím`, req.locale !== 'vi' ? product.summaryText.slice(0, 165) : metaDesc.length > 165 ? metaDesc.slice(0, 162).replace(/\s+\S*$/, '') + '…' : metaDesc, { image: `${res.locals.config.baseUrl}${product.imageSrc}`, type: 'product' });
+  seoKw(res, pSeo, `${product.title} | Thủy Sản Tím`, req.locale !== 'vi' ? `${product.title.split('—')[0].trim()}: ${product.summaryText.replace(/…$/, '')}`.slice(0, 165) : metaDesc.length > 165 ? metaDesc.slice(0, 162).replace(/\s+\S*$/, '') + '…' : metaDesc, { image: `${res.locals.config.baseUrl}${product.imageSrc}`, type: 'product' });
   const doseRules = parseDosage(H.tr(row.dosage, 'vi'), product.dosageText);
   const productBundles = await bundles.list(L, row.slug);
   res.render('pages/product', { page: 'products', product, doseRules, pSeo, bundles: productBundles, related: related.map((p) => M.localizeProduct(p, L)), diseases, guides: guides.map((p) => M.localizePost(p, L)) });
@@ -166,7 +166,10 @@ router.get('/blog', async (req, res) => {
   const t = res.locals.t;
   const base = topic ? `${t('seo.topicTitles.' + topic)} | Thủy Sản Tím` : t('seo.blogTitle');
   if (!topic && pageNo === 1) seoKw(res, SEO.page('blog', L), base, t('seo.blogDesc'));
-  else seo(res, pageNo > 1 ? base.replace(' | ', ` – ${t('seo.page')} ${pageNo} | `) : base, t('seo.blogDesc'));
+  else {
+    const desc = topic ? t('seo.topicDescs.' + topic) : t('seo.blogDesc');
+    seo(res, pageNo > 1 ? base.replace(' | ', ` – ${t('seo.page')} ${pageNo} | `) : base, pageNo > 1 ? `${t('seo.page')} ${pageNo}: ${desc}` : desc);
+  }
   res.render('pages/blog', { page: 'blog', items: rows.map((p) => M.localizePost(p, L)), topic, pageNo, pages: Math.max(1, Math.ceil(total / per)) });
 });
 
