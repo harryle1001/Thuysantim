@@ -1,0 +1,150 @@
+{
+ "_ghi_chu": "Bộ ảnh studio Shopee Tím 1200×1200. nen: q1 = túi bạc zip, q2 = bao bạc lớn, q3 = bục trống (chai dùng ảnh tách nền shopee/spt). Khung dán theo toạ độ nền 1024. BEN COPPER 500 không bán trên sàn.",
+ "khung": {
+  "q1": [
+   208,
+   390,
+   442,
+   768
+  ],
+  "q2": [
+   266,
+   414,
+   480,
+   760
+  ]
+ },
+ "ds": [
+  {
+   "slug": "clear-12h",
+   "ma": "S01",
+   "nen": "q1",
+   "decal": "tui",
+   "ten": "CLEAR 12H",
+   "phu": "Vi sinh xử lý đáy ao, làm sạch nhớt bạt",
+   "quy": "GÓI 227 G"
+  },
+  {
+   "slug": "nb-biobest",
+   "ma": "S02",
+   "nen": "q1",
+   "decal": "tui",
+   "ten": "NB BIOBEST",
+   "phu": "Lợi khuẩn 4 chủng trộn thức ăn, hỗ trợ tiêu hóa",
+   "quy": "GÓI 500 G"
+  },
+  {
+   "slug": "prozym",
+   "ma": "S03",
+   "nen": "q1",
+   "decal": "tui",
+   "ten": "PROZYM",
+   "phu": "Enzyme tiêu hóa, hỗ trợ hấp thu thức ăn",
+   "quy": "GÓI 500 G"
+  },
+  {
+   "slug": "mix-79",
+   "ma": "S04",
+   "nen": "q2",
+   "decal": "bao",
+   "ten": "MIX 79",
+   "phu": "Khoáng tạt ao, hỗ trợ lột xác và tạo vỏ",
+   "quy": "GÓI 5 KG"
+  },
+  {
+   "slug": "edta-99",
+   "ma": "S05",
+   "nen": "q2",
+   "decal": "bao",
+   "ten": "EDTA 99",
+   "phu": "Giải độc phèn, kim loại nặng, làm mềm nước",
+   "quy": "GÓI 3 KG"
+  },
+  {
+   "slug": "vita-c-tat-new",
+   "ma": "S06",
+   "nen": "q2",
+   "decal": "bao",
+   "ten": "VITA C TAT NEW",
+   "phu": "Vitamin C tạt ao, giảm stress cho tôm",
+   "quy": "GÓI 5 KG"
+  },
+  {
+   "slug": "biotic-99",
+   "ma": "S07",
+   "nen": "q3",
+   "ten": "BIOTIC 99",
+   "phu": "Lợi khuẩn dạng nước, hỗ trợ tiêu hóa",
+   "quy": "CHAI 1 LÍT"
+  },
+  {
+   "slug": "amin-care",
+   "ma": "S08",
+   "nen": "q3",
+   "ten": "AMIN CARE",
+   "phu": "Bổ sung đạm cá, acid amin thiết yếu",
+   "quy": "CHAI 1 LÍT"
+  },
+  {
+   "slug": "liver-max",
+   "ma": "S09",
+   "nen": "q3",
+   "ten": "LIVER - MAX",
+   "phu": "Bổ sung sorbitol, methionine, betaine, hỗ trợ chức năng gan tụy",
+   "quy": "CHAI 1 LÍT"
+  },
+  {
+   "slug": "vh-liver-pro",
+   "ma": "S10",
+   "nen": "q3",
+   "ten": "VH-LIVER PRO",
+   "phu": "Bổ sung sorbitol, methionine, betaine, hỗ trợ chức năng gan tụy",
+   "quy": "CHAI 1 LÍT"
+  },
+  {
+   "slug": "vh-canci-milk",
+   "ma": "S11",
+   "nen": "q3",
+   "ten": "VH-CANCI MILK",
+   "phu": "Bổ sung canxi, kali cho tôm",
+   "quy": "CHAI 1 LÍT"
+  },
+  {
+   "slug": "vh-yucca-c",
+   "ma": "S12",
+   "nen": "q3",
+   "ten": "VH-YUCCA C",
+   "phu": "Hấp thu khí độc NH3, cải thiện chất lượng nước",
+   "quy": "CHAI 1 LÍT"
+  },
+  {
+   "slug": "davi-cid-liquid",
+   "ma": "S13",
+   "nen": "q3",
+   "ten": "DAVI CID LIQUID",
+   "phu": "Acid hữu cơ, ổn định pH đường ruột tôm",
+   "quy": "CHAI 500 ML"
+  }
+ ],
+ "giam42": [],
+ "than": {
+  "q1": [
+   165,
+   268,
+   505,
+   800
+  ],
+  "q2": [
+   168,
+   212,
+   512,
+   832
+  ]
+ },
+ "combo42": [
+  "clear-12h",
+  "mix-79",
+  "vh-yucca-c",
+  "vh-liver-pro"
+ ]
+}
