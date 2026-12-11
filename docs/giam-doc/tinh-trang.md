@@ -2,6 +2,12 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-11 — báo cáo NGÀY
+- 1 commit 0e78671 "Tự lưu": chỉ sổ giám đốc → không có thay đổi web/code để soát.
+- CẦN SỬA (ngày thứ 9): middleware/index.js:72 commonLocals vẫn gán nguyên `settings` (có `mail` mật khẩu Gmail) vào mọi trang. Việc: bỏ khóa `mail` trước khi gán (1 dòng) — giao Anti/thi-cong.
+- Không có .env trong git. Web chạy 0,5 s (nhanh nhất tuần). 2 thay đổi chưa commit của chủ (.codex/, AGENTS.md — không đụng).
+- Chưa soát nghĩa 61 bài dịch EN/ZH — dời sang nhịp TUẦN (Thứ Hai 14/12).
+
 ## 2026-12-10 — báo cáo NGÀY
 - 18 commit: blog đủ 81 bài EN/ZH; SEO canonical + llms.txt; link MXH thật ở chân trang; ngưỡng H₂S theo QCVN 02-19; ảnh Shopee 19 SP (hotline 1900 252 667); nút nổi Messenger + Zalo trái, bỏ nút gọi; src/phi.js.
 - ĐÓNG lỗi "Thùng 20 chai": anh chốt 09/12 chai 1 L = 20 chai/thùng (THONG-TIN-DA-XAC-NHAN.md) → catalog đúng. SUPER CUT ALGA sửa 250 g → 227 g, thùng 6 gói 5 kg, thêm thùng 50 gói.
