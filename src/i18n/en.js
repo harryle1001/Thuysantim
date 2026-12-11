@@ -14,6 +14,7 @@ module.exports = {
     blogTitle: 'Shrimp Farming Guides from Aquaculture Experts | Thủy Sản Tím',
     blogDesc: 'Practical shrimp farming know-how: pond preparation, water colour, pH and alkalinity, toxic gases, feeding and disease prevention, from Thủy Sản Tím.',
     topicTitles: { technique: 'Shrimp & fish farming techniques', disease: 'Shrimp & fish disease prevention', news: 'Thủy Sản Tím news' },
+    topicDescs: { technique: 'Step-by-step shrimp and fish farming techniques: pond preparation, water colour, pH, alkalinity, toxic NH3, NO2, H2S and feeding.', disease: 'Spot and prevent common shrimp and fish diseases early: white faeces, hepatopancreas problems, white spot, black gill, luminous bacteria.', news: 'News from Thủy Sản Tím: new products, crop seasons, weather and shrimp and fish market updates for farmers.' },
     page: 'Page',
   },
   nav: { home: 'Home', products: 'Products', diseases: 'Disease Guide', blog: 'Insights', about: 'About', contact: 'Contact', quote: 'Get a Quote', cart: 'Cart', search: 'Search products…', menu: 'Menu', lookup: 'Track order', dealer: 'Become a dealer' },

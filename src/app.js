@@ -23,6 +23,14 @@ function createApp() {
   app.set('views', path.join(__dirname, '../views'));
   app.disable('x-powered-by');
 
+  /* ---------- Một tên miền chuẩn: www → không www (301), tránh trùng trang trên Google ---------- */
+  const canonHost = new URL(config.baseUrl).host;
+  app.use((req, res, next) => {
+    const host = String(req.headers.host || '');
+    if (host.startsWith('www.') && host.slice(4) === canonHost) return res.redirect(301, config.baseUrl + req.originalUrl);
+    next();
+  });
+
   /* ---------- Security headers ---------- */
   app.use((req, res, next) => {
     res.locals.nonce = crypto.randomBytes(16).toString('base64');

@@ -14,6 +14,7 @@ module.exports = {
     blogTitle: 'Kỹ thuật nuôi tôm thẻ, tôm sú: cẩm nang từ chuyên gia | Thủy Sản Tím',
     blogDesc: 'Kiến thức nuôi tôm từ A đến Z: chuẩn bị ao, gây màu nước, quản lý pH, kiềm, khí độc, cho ăn, phòng bệnh. Bài viết kỹ thuật từ Thủy Sản Tím.',
     topicTitles: { technique: 'Kỹ thuật nuôi tôm, cá', disease: 'Phòng và trị bệnh tôm, cá', news: 'Tin tức Thủy Sản Tím' },
+    topicDescs: { technique: 'Kỹ thuật nuôi tôm, cá theo từng giai đoạn: cải tạo ao, gây màu nước, quản lý pH, kiềm, khí độc NH3, NO2, H2S và cho ăn.', disease: 'Nhận biết sớm và phòng bệnh tôm, cá thường gặp: phân trắng, gan tụy, đốm trắng, đen mang, phát sáng. Hướng dẫn xử lý từ Thủy Sản Tím.', news: 'Tin tức mới từ Thủy Sản Tím: sản phẩm mới, mùa vụ, thời tiết và thị trường tôm, cá cho người nuôi.' },
     page: 'Trang',
   },
   nav: { home: 'Trang chủ', products: 'Sản phẩm', diseases: 'Tra cứu bệnh', blog: 'Kiến thức', about: 'Về chúng tôi', contact: 'Liên hệ', quote: 'Nhận báo giá', cart: 'Giỏ hàng', search: 'Tìm sản phẩm…', menu: 'Menu', lookup: 'Tra cứu đơn hàng', dealer: 'Trở thành đại lý' },
