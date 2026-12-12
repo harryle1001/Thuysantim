@@ -1007,7 +1007,7 @@ html.theme-anim, html.theme-anim *, html.theme-anim *::before, html.theme-anim *
 .fab__btn[data-tip]::after { content: attr(data-tip); position: absolute; right: calc(100% + 12px); top: 50%; transform: translate(8px, -50%); padding: 7px 12px; border-radius: 10px; background: var(--p-900); color: #fff; font-size: 13px; font-weight: 600; white-space: nowrap; box-shadow: var(--shadow); opacity: 0; pointer-events: none; transition: opacity .2s, transform .25s var(--ease); }
 @media (hover: hover) { .fab__btn[data-tip]:hover::after { opacity: 1; transform: translate(0, -50%); } }
 @media (max-width: 640px) { .fab { gap: 10px; } .fab__btn { width: 50px; height: 50px; } .fab__btn--top { width: 42px; height: 42px; } }
-@media (prefers-reduced-motion: reduce) { .fab__btn, .fab__btn svg, .fab__btn::before { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .fab__btn, .fab__btn::before { animation: none !important; } .fab__btn:not(.fab__btn--messenger) svg { animation: none !important; } }
 
 /* ==========================================================================
    Dark theme — "Midnight Ocean"
@@ -2286,4 +2286,12 @@ html[data-theme='dark'] .codtag { color: #34d399; }
 .zfab__tip b { color: #7fb2ff; }
 @media (hover: hover) { .zfab:hover .zfab__tip, .zfab:focus-visible .zfab__tip { opacity: 1; transform: none; } }
 @media (max-width: 960px) { .zfab { bottom: calc(64px + 14px + env(safe-area-inset-bottom, 0px)); } .zfab__ic { width: 52px; height: 52px; } }
-@media (prefers-reduced-motion: reduce) { .zfab__ic, .zfab__ic svg, .zfab__ic::before, .zfab__ic::after { animation: none !important; } }
+/* Số Zalo tự hiện 4.236s khi vào trang, sau đó hiện lại khi rê chuột */
+.zfab__tip { animation: zfabPeek 4.236s 1.618s var(--ease) both; }
+.zfab:hover .zfab__tip, .zfab:focus-visible .zfab__tip { animation: none; }
+@keyframes zfabPeek { 0% { opacity: 0; transform: translateX(-8px); } 10%, 85% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateX(-8px); } }
+@media (prefers-reduced-motion: reduce) {
+  .zfab__ic, .zfab__ic::before, .zfab__ic::after { animation: none !important; }
+  /* Giữ nhịp rung nhẹ của icon Zalo/Messenger cả khi máy tắt hiệu ứng (Windows "Animation effects" off) */
+  .zfab .zfab__ic svg, .fab .fab__btn--messenger svg { animation: fabNudge 4.236s ease-in-out 1s infinite !important; animation-duration: 4.236s !important; animation-iteration-count: infinite !important; }
+}
