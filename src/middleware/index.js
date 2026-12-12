@@ -69,9 +69,11 @@ function localeMiddleware(req, res, next) {
 async function commonLocals(req, res, next) {
   try {
     const [settings, cats] = await Promise.all([getSettings(), navCategories()]);
-    res.locals.settings = settings;
+    // Không đưa cấu hình gửi mail (có mật khẩu ứng dụng Gmail) ra view công khai.
+    const { mail, ...publicSettings } = settings || {};
+    res.locals.settings = publicSettings;
     const policies = require('../content/policies');
-    res.locals.legalInfo = policies.companyInfo(settings, config.baseUrl);
+    res.locals.legalInfo = policies.companyInfo(publicSettings, config.baseUrl);
     res.locals.policyLinks = policies.list(res.locals.locale || 'vi');
     res.locals.navCats = cats.map((c) => localizeCategory(c, res.locals.locale || 'vi'));
   } catch (e) {

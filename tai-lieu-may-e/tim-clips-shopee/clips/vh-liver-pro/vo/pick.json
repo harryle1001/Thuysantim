@@ -1,0 +1,32 @@
+{
+ "h1": {
+  "take": 1,
+  "match": 0.95,
+  "asr": "Trời nắng nóng, tôm ăn lửng bụng, cứ chiều bỏ dở, gan tụy tôm đang phải làm việc quá sức."
+ },
+ "p1": {
+  "take": 2,
+  "match": 0.741,
+  "asr": "VH -Liver Pero của thủy sản tím có sóc bi -tôn, mê -thi -ô -nin và bê -ta -inh, hỗ trợ chức năng gan tụy."
+ },
+ "p2": {
+  "take": 2,
+  "match": 0.923,
+  "asr": "Tôm tiêu hóa tốt, ăn lại đều cử, bà con yên tâm hơn."
+ },
+ "u1": {
+  "take": 1,
+  "match": 0.842,
+  "asr": "Trộn ăn hay tạc ao đều được. Tạc thì hòa với nước, tạc đều khắp ao lúc trời mát."
+ },
+ "u2": {
+  "take": 3,
+  "match": 0.533,
+  "asr": "Tạc ao định kỳ, 1 lít cho 1 .500 khối, 5 ngày 1 lần."
+ },
+ "u3": {
+  "take": 2,
+  "match": 0.733,
+  "asr": "Khi gan tôm yếu, 1 lít cho 1 ngàn khối, tạc liên tục 2 ngày."
+ }
+}

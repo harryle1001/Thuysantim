@@ -1,0 +1,32 @@
+{
+ "h1": {
+  "take": 1,
+  "match": 1,
+  "asr": "Tôm ăn hao mà không lên ký, phân lỏng, đứt khúc. Coi chừng đường ruột tôm đang yếu đó bà con."
+ },
+ "p1": {
+  "take": 2,
+  "match": 0.792,
+  "asr": "Bioti C99 của thủy sản tím là lợi khuẩn dạng nước, giúp tôm tiêu hóa và hấp thu thức ăn tốt."
+ },
+ "p2": {
+  "take": 1,
+  "match": 1,
+  "asr": "Đường ruột đầy, phân đẹp, giảm hệ số thức ăn, bà con đỡ tốn tiền cám."
+ },
+ "u1": {
+  "take": 3,
+  "match": 0.882,
+  "asr": "Hòa với nước sạch, trộn đều lên thức ăn, để yên 15 phút rồi cho ăn."
+ },
+ "u2": {
+  "take": 3,
+  "match": 0.667,
+  "asr": "Mỗi ngày trộn 3 mi ly cho 1 ký thức ăn, 3 đến 4 cử suốt vụ nuôi."
+ },
+ "u3": {
+  "take": 1,
+  "match": 0.625,
+  "asr": "Khi đường ruột tôm yếu tăng lên 5 -10mm liên tục 5 ngày."
+ }
+}

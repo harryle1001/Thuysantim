@@ -1,0 +1,32 @@
+{
+ "h1": {
+  "take": 2,
+  "match": 1,
+  "asr": "Nuôi tới tháng thứ hai, tôm ăn chậm lại, gan nhợt màu. Đừng để gan tụy làm việc quá sức."
+ },
+ "p1": {
+  "take": 3,
+  "match": 0.812,
+  "asr": "Lì vơ mát của thủy sản tiến, bổ sung sóc bi -tôn, mê -thi -ô -nin, bê -ta -inh hỗ trợ chức năng gan tụy, trộn ăn hay tạc ao đều được."
+ },
+ "p2": {
+  "take": 2,
+  "match": 1,
+  "asr": "Tôm tiêu hóa tốt, hấp thu nhanh, ăn khỏe trở lại, bà con yên tâm qua giữa vụ."
+ },
+ "u1": {
+  "take": 1,
+  "match": 0.826,
+  "asr": "Hòa với nước sạch, trộn đều vào thức ăn, để 15 phút rồi cho ăn. Tạc ao thì tạc lúc trời mát."
+ },
+ "u2": {
+  "take": 1,
+  "match": 0.471,
+  "asr": "Trộn ăn 10ml cho 1kg thức ăn 3 -4 cử suốt vụ nuôi."
+ },
+ "u3": {
+  "take": 3,
+  "match": 0.533,
+  "asr": "Tạc ao định kỳ, 1 lít cho 1 .500 khối, 5 ngày 1 lần."
+ }
+}

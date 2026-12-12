@@ -1,0 +1,32 @@
+{
+ "h1": {
+  "take": 1,
+  "match": 0.882,
+  "asr": "Tôm mềm vỏ, khó lột, lột xong lâu cứng, tôm đang thiếu cang xị đó bà con."
+ },
+ "p1": {
+  "take": 3,
+  "match": 0.667,
+  "asr": "VH canxi mưu của thủy sản tím, bổ sung canxi và ca ly vào thức ăn, hỗ trợ tôm lột xác và tạo vỏ."
+ },
+ "p2": {
+  "take": 3,
+  "match": 1,
+  "asr": "Tôm lột đều, vỏ mau cứng thịt chắc."
+ },
+ "u1": {
+  "take": 3,
+  "match": 1,
+  "asr": "Lắc kỹ chai, hòa với chút nước, trộn đều vào thức ăn, để ráo rồi cho ăn."
+ },
+ "u2": {
+  "take": 2,
+  "match": 0.667,
+  "asr": "Trộn 3 -5 mili cho một ký thức ăn, ba cử một ngày suốt vụ nuôi."
+ },
+ "u3": {
+  "take": 2,
+  "match": 1,
+  "asr": "Khi tôm mềm vỏ, khó lột, chậm cứng vỏ, trộn gấp đôi liều."
+ }
+}

@@ -1,0 +1,6 @@
+[
+ {"model":"ace","out":"D:/CLAUDE CODE/tim-ad-60s/nhac/healing-a.mp3","tags":"healing meditation background music, soft felt piano, warm ambient pads, gentle fingerpicked acoustic guitar, slow, peaceful, hopeful, calm countryside morning, cinematic, no vocals, no drums","lyrics":"[Instrumental]","seconds":64,"bpm":68,"key":"C major","lang":"en","seed":11},
+ {"model":"ace","out":"D:/CLAUDE CODE/tim-ad-60s/nhac/healing-b.mp3","tags":"healing calm relaxing instrumental, soft piano melody, light strings, airy pads, slow tempo, warm, uplifting, peaceful nature, documentary, no vocals","lyrics":"[Instrumental]","seconds":64,"bpm":72,"key":"D major","lang":"en","seed":27},
+ {"model":"stable","out":"D:/CLAUDE CODE/tim-ad-60s/nhac/ambience-pond.mp3","tags":"field recording, early morning countryside by a fish pond, gentle water lapping, birds chirping, distant paddlewheel aerator splashing, soft breeze in coconut trees, calm, no music","seconds":60,"seed":5},
+ {"model":"stable","out":"D:/CLAUDE CODE/tim-ad-60s/nhac/ambience-river.mp3","tags":"field recording, peaceful Mekong river ambience, small boat paddling, water ripples, birds, distant village sounds, no music, no speech","seconds":60,"seed":9}
+]

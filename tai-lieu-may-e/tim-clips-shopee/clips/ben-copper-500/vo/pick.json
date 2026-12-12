@@ -1,0 +1,32 @@
+{
+ "h1": {
+  "take": 2,
+  "match": 1,
+  "asr": "Nước ao xanh đậm, tảo phát dày quá, sáng sớm tôm dễ thiếu khí, bà con phải xử lý sớm."
+ },
+ "p1": {
+  "take": 1,
+  "match": 0.739,
+  "asr": "Bên cốp vờ 500 của thủy sản tím, chứa đồng súng phát, xử lý tạo trong ao, giữ màu nước ổn định."
+ },
+ "p2": {
+  "take": 1,
+  "match": 0.917,
+  "asr": "Nước đẹp tôm khỏe, bà con bớt lo tạo tàn bất ngờ."
+ },
+ "u1": {
+  "take": 2,
+  "match": 0.75,
+  "asr": "Tạc vào lúc 10 đến 11 giờ trưa, khi nắng gắt và không có mưa."
+ },
+ "u2": {
+  "take": 2,
+  "match": 0.6,
+  "asr": "Ao đang có tôm cá, dùng 500ml cho 2 .000 khối nước."
+ },
+ "u3": {
+  "take": 2,
+  "match": 0.647,
+  "asr": "Ao chưa thả nuôi, xử lý rong rêu, dùng 500ml cho 1 .000 khối."
+ }
+}

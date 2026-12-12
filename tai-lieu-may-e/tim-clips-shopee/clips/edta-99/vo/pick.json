@@ -1,0 +1,32 @@
+{
+ "h1": {
+  "take": 2,
+  "match": 1,
+  "asr": "Ao mới đào, đất phèn, nước đục, gây màu hoài không lên. Vấn đề nằm ở phèn và kim loại nặng."
+ },
+ "p1": {
+  "take": 2,
+  "match": 0.682,
+  "asr": "EDTA 99 của thủy sản tím, giải độc phèn kim loại nặng, làm mềm nước, ổn định phê hát."
+ },
+ "p2": {
+  "take": 3,
+  "match": 1,
+  "asr": "Nước dễ gây màu, oxy hòa tan tăng, tôm thả xuống khỏe re."
+ },
+ "u1": {
+  "take": 3,
+  "match": 0.929,
+  "asr": "Hòa với nước ao, tạc đều khắp ao, mở quạt nước cho tan đều."
+ },
+ "u2": {
+  "take": 2,
+  "match": 0.667,
+  "asr": "Trước khi thả giống, dùng 3 kg cho 1 .000 khối nước."
+ },
+ "u3": {
+  "take": 3,
+  "match": 0.933,
+  "asr": "Trong vụ nuôi, ba ký cho ba ngàn khối, tạc sáng sớm hoặc chiều mát."
+ }
+}

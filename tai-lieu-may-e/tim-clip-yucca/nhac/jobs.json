@@ -1,0 +1,4 @@
+[
+ {"model":"ace","out":"D:/CLAUDE CODE/tim-clip-yucca/nhac/thu-gian.mp3","tags":"relaxing nature instrumental, soft bamboo flute, gentle acoustic guitar, warm felt piano, light airy pads, slow, calm early morning countryside, peaceful, hopeful, no vocals, no drums","lyrics":"[Instrumental]","seconds":46,"bpm":66,"key":"G major","lang":"en","seed":61},
+ {"model":"stable","out":"D:/CLAUDE CODE/tim-clip-yucca/nhac/thien-nhien.mp3","tags":"field recording, dawn by a quiet countryside pond, soft water ripples, birds singing, crickets fading, light breeze through palm leaves, calm, no music, no speech","seconds":46,"seed":33}
+]

@@ -1,0 +1,32 @@
+{
+ "h1": {
+  "take": 1,
+  "match": 0.955,
+  "asr": "Thức ăn công nghiệp giá cao, mà tôm ăn vô tiêu không hết, thải ra đáy ao, uống tiền lắm bà con."
+ },
+ "p1": {
+  "take": 1,
+  "match": 0.692,
+  "asr": "Pero -Gym của thủy sản tím, men tiêu hóa Ami -Lay và Pero -TA giúp tôm phân giải và hấp thu thức ăn nhanh."
+ },
+ "p2": {
+  "take": 1,
+  "match": 1,
+  "asr": "Tôm hấp thu nhiều hơn, lớn nhanh, đáy ao đỡ dơ, bà con tiết kiệm cám."
+ },
+ "u1": {
+  "take": 1,
+  "match": 0.882,
+  "asr": "Hòa với nước sạch, trộn đều lên thức ăn, để yên 15 phút rồi cho ăn."
+ },
+ "u2": {
+  "take": 2,
+  "match": 0.647,
+  "asr": "Hằng ngày trộn 5 gam cho 1 ký thức ăn, 2 -3 cửa suốt vụ nuôi."
+ },
+ "u3": {
+  "take": 1,
+  "match": 0.8,
+  "asr": "Khi tôm phần lỏng, đứt khúc tăng lên 10 gram cho một ký thức ăn."
+ }
+}
