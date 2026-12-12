@@ -19,6 +19,23 @@
   };
   const X = TXT[locale] || TXT.vi;
 %>
+<!-- ============ BY CATEGORY (tabs) ============ -->
+<section class="shop-block" data-cat-tabs>
+  <div class="container">
+    <div class="shead">
+      <h2 class="shead__title"><%- icon('grid', '', 20) %> <%= t('store.byCat') %></h2>
+      <a class="shead__more" href="<%= url('/products') %>"><%= t('home.viewAll') %> <%- icon('chevron', '', 16) %></a>
+    </div>
+    <div class="shead__tabs" role="tablist" aria-label="<%= t('store.byCat') %>">
+      <button type="button" role="tab" aria-selected="true" data-cat-tab=""><%= t('store.all') %></button>
+      <% tabCats.forEach(function (c) { %><button type="button" role="tab" aria-selected="false" data-cat-tab="<%= c.slug %>"><%= c.title %></button><% }) %>
+    </div>
+    <div class="pgrid pgrid--5" data-cat-grid>
+      <% products.forEach(function (p, i) { %><div class="pgrid__cell" data-cat="<%= p.category_slug %>"><%- include('../partials/product-card', { p: p, season: true, eager: i < 2 ? true : false }) %></div><% }) %>
+    </div>
+  </div>
+</section>
+
 <!-- ============ BRAND STAGE: sunset video, logo, music · packaging gallery · brand film ============ -->
 <section class="stage" aria-label="<%= X.eyebrow %>">
   <div class="stage__media" aria-hidden="true">
@@ -42,28 +59,6 @@
   </div>
 </section>
 
-<section class="showcase-design" aria-label="<%= X.eyebrow %>">
-  <div class="container">
-    <div class="sd__grid">
-      <div class="sd__head">
-        <p class="eyebrow"><%= X.eyebrow %></p>
-        <h2 class="section__title"><%= X.film %></h2>
-        <p class="section__lead"><%= X.filmLead %></p>
-      </div>
-      <figure class="sd__film">
-        <video data-film controls preload="none" playsinline data-poster="/video/gioi-thieu-1280.webp" width="1280" height="720" aria-label="<%= X.film %>"><source src="/video/gioi-thieu-1280.mp4" type="video/mp4"></video>
-      </figure>
-    </div>
-    <div class="sd__rail" data-rail tabindex="0" aria-label="<%= X.eyebrow %>">
-      <% products.forEach(function (p) { if (!/^\/img\/products\//.test(p.imageSrc || '')) return; %>
-      <a class="sd__item" href="<%= url('/products/' + p.slug) %>" style="--c: <%= p.color %>">
-        <img src="<%= p.imageSrc %>" alt="<%= p.title %>" width="400" height="400" loading="lazy" decoding="async">
-        <span><%= p.title.split('—')[0].trim() %></span>
-      </a>
-      <% }) %>
-    </div>
-  </div>
-</section>
 
 <!-- ============ STORE HERO: category list (joined to the menu bar) · slider ============ -->
 <section class="shop-hero">
@@ -163,23 +158,6 @@
   </div>
 </section>
 
-<!-- ============ BY CATEGORY (tabs) ============ -->
-<section class="shop-block" data-cat-tabs>
-  <div class="container">
-    <div class="shead">
-      <h2 class="shead__title"><%- icon('grid', '', 20) %> <%= t('store.byCat') %></h2>
-      <a class="shead__more" href="<%= url('/products') %>"><%= t('home.viewAll') %> <%- icon('chevron', '', 16) %></a>
-    </div>
-    <div class="shead__tabs" role="tablist" aria-label="<%= t('store.byCat') %>">
-      <button type="button" role="tab" aria-selected="true" data-cat-tab=""><%= t('store.all') %></button>
-      <% tabCats.forEach(function (c) { %><button type="button" role="tab" aria-selected="false" data-cat-tab="<%= c.slug %>"><%= c.title %></button><% }) %>
-    </div>
-    <div class="pgrid pgrid--5" data-cat-grid>
-      <% products.forEach(function (p) { %><div class="pgrid__cell" data-cat="<%= p.category_slug %>"><%- include('../partials/product-card', { p }) %></div><% }) %>
-    </div>
-  </div>
-</section>
-
 <!-- ============ DISEASE BANNER ============ -->
 <section class="section section--tight">
   <div class="container">
@@ -268,6 +246,30 @@
         <div class="field field--dark field--full"><label for="cta-msg"><%= t('form.message') %> <small>(<%= t('form.optional') %>)</small></label><input id="cta-msg" name="message"></div>
         <button class="btn btn--accent btn--lg btn--block" type="submit"><%= t('home.ctaBtn') %> <%- icon('arrow', '', 18) %></button>
       </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BRAND FILM · packaging (end of page) ============ -->
+<section class="showcase-design" aria-label="<%= X.eyebrow %>">
+  <div class="container">
+    <div class="sd__grid">
+      <div class="sd__head">
+        <p class="eyebrow"><%= X.eyebrow %></p>
+        <h2 class="section__title"><%= X.film %></h2>
+        <p class="section__lead"><%= X.filmLead %></p>
+      </div>
+      <figure class="sd__film">
+        <video data-film controls preload="none" playsinline data-poster="/video/gioi-thieu-1280.webp" width="1280" height="720" aria-label="<%= X.film %>"><source src="/video/gioi-thieu-1280.mp4" type="video/mp4"></video>
+      </figure>
+    </div>
+    <div class="sd__rail" data-rail tabindex="0" aria-label="<%= X.eyebrow %>">
+      <% products.forEach(function (p) { if (!/^\/img\/products\//.test(p.imageSrc || '')) return; %>
+      <a class="sd__item" href="<%= url('/products/' + p.slug) %>" style="--c: <%= p.color %>">
+        <img src="<%= p.imageSrc %>" alt="<%= p.title %>" width="400" height="400" loading="lazy" decoding="async">
+        <span><%= p.title.split('—')[0].trim() %></span>
+      </a>
+      <% }) %>
     </div>
   </div>
 </section>
