@@ -55,7 +55,7 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ThuySanTim@2026';
   // 4. Validation + COD order in EN
   await p.goto(`${B}/en/products/vh-yucca-c`);
   await p.click('.pd__buy [data-add-to-cart]');
-  await p.waitForTimeout(500);
+  await p.locator('[data-cart-count]', { hasText: /^1$/ }).first().waitFor(); // chờ giỏ cập nhật thật, không đoán thời gian
   await p.goto(`${B}/en/checkout`);
   await p.fill('#o-name', 'John');
   await p.fill('#o-phone', 'abc');

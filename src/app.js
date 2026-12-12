@@ -202,6 +202,17 @@ function createApp() {
       cookie: { httpOnly: true, sameSite: 'lax', secure: config.isProd, maxAge: 30 * 24 * 3600 * 1000 },
     })
   );
+  // express-session gửi header 302 trước khi lưu xong session: trình duyệt đi theo chuyển hướng
+  // và đọc session cũ (mất giỏ hàng, thông báo, quyền xem đơn). Lưu session xong mới chuyển hướng.
+  app.use((req, res, next) => {
+    const redirect = res.redirect.bind(res);
+    res.redirect = (...args) => {
+      const s = req.session;
+      if (!s || !Object.keys(s).some((k) => k !== 'cookie')) return redirect(...args);
+      s.save((err) => (err ? next(err) : redirect(...args)));
+    };
+    next();
+  });
   app.use(express.urlencoded({ extended: true, limit: '2mb' }));
   app.use(express.json({ limit: '1mb' }));
 
