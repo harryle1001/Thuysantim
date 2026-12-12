@@ -43,6 +43,18 @@ const COPY = {
   'vh-liver-pro': ['GAN TỤY KHỎE MẠNH', ['Sorbitol, Methionine, Lysine', 'Phục hồi màu gan nhanh', 'Trộn thức ăn hằng ngày']],
   'vh-canci-milk': ['CANXI SỮA CHO TÔM', ['Bổ sung canxi, kali', 'Hỗ trợ lột xác, tạo vỏ', 'Trộn thức ăn tiện lợi']],
   'davi-cid-liquid': ['ACID HỮU CƠ', ['Hạ và ổn định pH đường ruột', 'Đường ruột, gan tụy khỏe', 'An toàn mọi giai đoạn nuôi']],
+  'ben-bkc': ['SÁT TRÙNG NGUỒN NƯỚC', ['Giảm vi khuẩn, nấm trong nước', 'Dùng khi chuẩn bị ao nuôi', 'Pha loãng, phun tạt đều ao']],
+  'vh-dio-99': ['SÁT TRÙNG NGUỒN NƯỚC', ['PVP Iodine 120 g/lít', 'Giảm vi khuẩn, nấm trong nước', 'Định kỳ 10 - 15 ngày/lần']],
+  'aqua-squick': ['SÁT TRÙNG · QUẢN LÝ TẢO', ['Sát trùng nguồn nước ao tôm', 'Khử mùi hôi đáy ao', 'Hỗ trợ quản lý mật độ tảo']],
+  'super-cut-alga': ['XỬ LÝ TẢO AO NUÔI', ['Kiểm soát tảo dày trong ao', 'Giữ màu nước ổn định', 'Dạng bột, tạt đều khắp ao']],
+  'rovazyme': ['VI SINH SẠCH ĐÁY AO', ['Phân hủy mùn bã, xác tảo tàn', 'Giảm khí độc NH3, H2S', 'Hỗ trợ cắt tảo Lablab']],
+};
+
+// Cách dùng viết lại theo chính sách sàn (bỏ từ cấm), thay cho huong_dan gốc
+const HD = {
+  'aqua-squick': ['Trước khi thả giống: Dùng 1 lít/2.000m³ nước, trước khi thả giống 3 - 5 ngày.', 'Trong quá trình nuôi: Dùng 1 lít/3.000 - 5.000m³ nước, định kỳ 7 - 10 ngày/lần.', 'Khi môi trường ao xấu: Dùng 1 lít/2.000m³ nước, dùng 2 ngày liên tục.', 'Hòa với nước ao một lượng vừa đủ rồi tạt đều khắp ao, mở máy quạt nước.', 'Không dùng khi trời ít nắng hoặc mưa.'],
+  'ben-copper-500': ['Ao đang nuôi tôm, cá: Dùng 500 ml/2.000m³ nước, lúc 10 - 11 giờ trưa khi nắng gắt, không mưa.', 'Ao trống (chưa thả tôm, cá) có rong rêu, rong nhớt: Dùng 500 ml/1.000m³ nước, lúc nắng gắt, không mưa.', 'Tùy tình trạng ao để tăng hoặc giảm liều cho thích hợp.'],
+  'super-cut-alga': ['Ao đang nuôi tôm, cá: Dùng 100 g/1.000m³ nước, lúc 10 - 11 giờ trưa khi nắng gắt, không mưa.', 'Ao trống (chưa thả tôm, cá) có rong rêu, rong nhớt: Dùng 200 g/1.000m³ nước, lúc nắng gắt, không mưa.', 'Hòa với nước rồi tạt đều khắp ao.'],
 };
 
 const CSS = `${FACES}
@@ -137,16 +149,38 @@ function muaThung(s) {
   </div>${foot()}</div>`;
 }
 
+// Ảnh "Cách dùng" (thay cho mô tả có hình trên sàn): các bước hướng dẫn + bảo quản, lấy nguyên văn từ nhan/san-pham.json.
+const CSS_HD = `
+.steps{position:absolute;left:42px;top:306px;width:700px;bottom:152px;border-radius:42px;background:#fff;padding:42px;
+  box-shadow:0 16px 42px rgba(40,20,60,.14);display:flex;flex-direction:column;gap:16px;justify-content:center}
+.st{display:flex;gap:16px;align-items:flex-start;font-weight:500;font-size:24px;line-height:1.42;color:#2b1d3a}
+.st b{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:22px}
+.bq{margin-top:10px;padding-top:16px;border-top:2px dashed rgba(74,4,78,.18);font-weight:600;font-size:22px;color:#5b4a68;line-height:1.42}`;
+function huongDan(s) {
+  const p = SP[s], c = p.mau, cx = 970, by = 1010;
+  const ph = (p.dang === 'goi' ? 420 : 500) * (s === 'davi-cid-liquid' ? 0.8 : 1);
+  const hd = (HD[s] || p.huong_dan).map((t) => t.replace(/\s+/g, ' ').replace(/\(\s*/g, '(').replace(/\s*\)/g, ')').replace(/(\S)\(/g, '$1 (').trim());
+  const fs = hd.join(' ').length > 420 ? 21 : 24;
+  return `<div class="cv">${top()}
+  <div class="h" style="color:${mix(c, '#000000', 0.15)}">CÁCH DÙNG</div>
+  <div class="sub">${ten(s)} · ${p.quy_cach_gia}</div>
+  <div class="steps">${hd.map((t, i) => `<div class="st" style="font-size:${fs}px"><b style="background:${mix(c, '#000000', 0.15)}">${i + 1}</b><span>${t}</span></div>`).join('')}
+    <div class="bq">Bảo quản: ${p.bao_quan}${p.canh_bao ? ' ' + p.canh_bao : ''}</div></div>
+  <div class="disc" style="width:420px;height:420px;left:${cx - 210}px;top:${by - 420}px;background:radial-gradient(circle,${mix(c, '#ffffff', 0.72)} 0%,${mix(c, '#ffffff', 0.86)} 61.8%,rgba(255,255,255,0) 72%)"></div>
+  ${floor(cx, by, 340)}${pimg(s, cx, by, ph)}${foot()}</div>`;
+}
+
 const filter = process.argv[2];
 const slugs = Object.keys(COPY).filter((s) => !filter || s.includes(filter));
 mkdirSync(OUT, { recursive: true });
-const browser = await chromium.launch();
+const browser = await chromium.launch({ args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] });
 const page = await browser.newPage({ viewport: { width: 1200, height: 1200 }, deviceScaleFactor: 1 });
 const tmp = path.join(HERE, '_anh-sp-tmp.html');
 for (const s of slugs) {
-  for (const [kind, fn] of [['cong-dung', congDung], ['mua-thung', muaThung]]) {
+  const KINDS = [['cong-dung', congDung], ['mua-thung', muaThung], ['huong-dan', huongDan]].filter(([k]) => !process.env.KIND || process.env.KIND.split(',').includes(k));
+  for (const [kind, fn] of KINDS) {
     if (kind === 'mua-thung' && SP[s].so_moi_thung <= 5) continue; // gói 5 kg không bán theo thùng (người dùng 03/12)
-    writeFileSync(tmp, `<!doctype html><html><head><meta charset="utf-8"><style>${CSS}</style></head><body>${fn(s)}</body></html>`);
+    writeFileSync(tmp, `<!doctype html><html><head><meta charset="utf-8"><style>${CSS}${CSS_HD}</style></head><body>${fn(s)}</body></html>`);
     await page.goto(pathToFileURL(tmp).href); await page.evaluate(() => document.fonts.ready); await page.waitForTimeout(162);
     await page.locator('.cv').screenshot({ path: path.join(OUT, `${s}-${kind}.jpg`), type: 'jpeg', quality: 90 });
     console.log(s, kind);
