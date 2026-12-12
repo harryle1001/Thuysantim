@@ -124,6 +124,56 @@
    "ten": "DAVI CID LIQUID",
    "phu": "Acid hữu cơ, ổn định pH đường ruột tôm",
    "quy": "CHAI 500 ML"
+  },
+  {
+   "slug": "ben-bkc",
+   "ma": "S14",
+   "nen": "q3",
+   "ten": "BEN BKC",
+   "phu": "Sát trùng nguồn nước ao nuôi",
+   "quy": "CHAI 1 LÍT"
+  },
+  {
+   "slug": "vh-dio-99",
+   "ma": "S15",
+   "nen": "q3",
+   "ten": "VH-DIO 99",
+   "phu": "Sát trùng nguồn nước ao nuôi",
+   "quy": "CHAI 1 LÍT"
+  },
+  {
+   "slug": "aqua-squick",
+   "ma": "S16",
+   "nen": "q3",
+   "ten": "AQUA SQUICK",
+   "phu": "Sát trùng nước, hỗ trợ quản lý tảo",
+   "quy": "CHAI 1 LÍT"
+  },
+  {
+   "slug": "ben-copper-500",
+   "ma": "S17",
+   "nen": "q3",
+   "ten": "BEN COPPER 500",
+   "phu": "Xử lý tảo, ổn định màu nước",
+   "quy": "CHAI 1 LÍT"
+  },
+  {
+   "slug": "super-cut-alga",
+   "ma": "S18",
+   "nen": "q1",
+   "ten": "SUPER CUT ALGA",
+   "phu": "Xử lý tảo, ổn định màu nước",
+   "quy": "GÓI 227 G",
+   "decal": "tui"
+  },
+  {
+   "slug": "rovazyme",
+   "ma": "S19",
+   "nen": "q1",
+   "ten": "ROVAZYME",
+   "phu": "Vi sinh phân hủy mùn bã hữu cơ",
+   "quy": "GÓI 227 G",
+   "decal": "tui"
   }
  ],
  "giam42": [],
