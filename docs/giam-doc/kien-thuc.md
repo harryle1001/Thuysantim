@@ -1,6 +1,8 @@
 # Sổ kiến thức — Thủy sản Tím
 
 ## Bài học
+- 2026-12-13: Nội dung theo mùa (Noel) bật bằng cờ viết cứng (season: true) sẽ ở lại quá hạn. Duyệt nội dung mùa vụ phải ghi kèm NGÀY GỠ (hoặc điều kiện theo ngày); đợt kế là Tết âm lịch.
+
 - 2026-12-12: Chuyển hướng www→gốc an toàn khi đích lấy từ config.baseUrl, không từ header Host. Soát mọi redirect: đích phải cố định hoặc đường dẫn nội bộ, không ghép từ dữ liệu khách gửi.
 
 - 2026-12-11: Lỗi bảo mật "chưa lộ" (settings.mail ở commonLocals) đã nhắc 9 ngày mà không ai sửa vì không gây hỏng ngay. Lỗi bảo mật dù nhỏ phải ghi kèm vị trí file:dòng + cách sửa 1 dòng để giao thẳng, không xếp chung với lỗi nội dung.

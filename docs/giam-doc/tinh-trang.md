@@ -2,6 +2,13 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-13 — báo cáo NGÀY
+- 8 commit: trang chủ danh mục lên đầu, phim xuống cuối, thẻ SP + ảnh đầu trang 19 SP dùng ảnh Giáng sinh (#20, #22); lưu tài liệu ổ E (tai-lieu-may-e, ~6,2k dòng + wav); 5 "Tự lưu" (ảnh/Excel BigSeller, .claude/settings.json).
+- ĐÓNG lỗi tồn 10 ngày: c4e672a src/middleware/index.js tách `mail` khỏi settings trước khi đưa ra view. Đã kiểm diff.
+- Soát: không .env/khóa trong git (tai-lieu-may-e, .claude/settings.json sạch). Nhãn thư viện "Giáng sinh" chỉ tiếng Việt (giống nhãn cũ).
+- Rủi ro: home.ejs:34 `season: true` viết cứng + ảnh 00-giang-sinh đứng đầu thư viện SP → sau 25/12 web vẫn ảnh Noel. Cần lịch gỡ 26/12 hoặc theo ngày.
+- Web chạy 3,1 s (chậm từ 0,6 s — theo dõi). 0 thay đổi chưa commit.
+
 ## 2026-12-12 — báo cáo NGÀY
 - 4 commit: 063a3d7 SEO (www → tên miền chuẩn 301; mô tả riêng chủ đề blog VI/EN/ZH; mô tả SP EN/ZH có tên SP); 3 "Tự lưu" = ảnh Shopee studio 13 SP + combo, script render, .codex/agents.
 - Soát: chuyển hướng 301 đích là config.baseUrl cố định → không bị lợi dụng chuyển hướng ngoài. 3 bản topicDescs cùng nghĩa, không hứa "trị" thêm. Không .env trong git.
@@ -60,7 +67,4 @@
 - Không có .env trong git (chỉ .env.example). Web chạy 0,9 s (thuysantim.com; sổ ghi .vn — cần thống nhất).
 - Nhãn đổi địa chỉ: phải khớp hồ sơ công bố, chưa kiểm được.
 - Phương án #1 online+CRM; hành động tuần: gọi lại 100% khách CRM.
-
-## 2026-11-30 — nhận việc
-- Giám đốc `giam-doc-tim` (Opus) + `nv-nghien-cuu` (Haiku). Báo cáo chung lúc 3:33.
-- Repo sạch, commit mới nhất 30f3418 (hotline 1900 252 667).
+
