@@ -1,0 +1,32 @@
+{
+ "h1": {
+  "take": 1,
+  "match": 1,
+  "asr": "Trời đang nắng đổ mưa, tôm mới lột xác, dễ bị sốc lắm bà con."
+ },
+ "p1": {
+  "take": 1,
+  "match": 0.542,
+  "asr": "Vita C tạc ngư của thủy sản tím, Vita Min C tạc thẳng xuống ao, chống sốc, giảm xị chét cho tôm."
+ },
+ "p2": {
+  "take": 2,
+  "match": 1,
+  "asr": "Tôm tăng sức đề kháng, mau lại sức sau lột, qua đợt đổi trời nhẹ nhàng."
+ },
+ "u1": {
+  "take": 1,
+  "match": 0.929,
+  "asr": "hòa với nước, tạc đều khắp ao vào lúc sáng sớm hoặc chiều mát."
+ },
+ "u2": {
+  "take": 2,
+  "match": 0.8,
+  "asr": "Khi thời tiết đổi hay tôm bị sốc, 5 ký cho 3 .000 khối nước."
+ },
+ "u3": {
+  "take": 3,
+  "match": 0.6,
+  "asr": "Trước khi thả tôm, 5 ký cho 2 .000 khối, tạc trước 30 phút."
+ }
+}

@@ -1,0 +1,137 @@
+[
+ {
+  "file": "overlay/png/hook0.png",
+  "start": 0.05,
+  "end": 3.822
+ },
+ {
+  "file": "overlay/png/hook1.png",
+  "start": 3.56,
+  "end": 6.71
+ },
+ {
+  "file": "overlay/png/product.png",
+  "start": 6.76,
+  "end": 9.282
+ },
+ {
+  "file": "overlay/png/ben0.png",
+  "start": 9.02,
+  "end": 11.582
+ },
+ {
+  "file": "overlay/png/ben1.png",
+  "start": 11.32,
+  "end": 14.676
+ },
+ {
+  "file": "overlay/png/help0.png",
+  "start": 14.676,
+  "end": 16.928
+ },
+ {
+  "file": "overlay/png/help1.png",
+  "start": 16.666,
+  "end": 18.168
+ },
+ {
+  "file": "overlay/png/help2.png",
+  "start": 17.906,
+  "end": 19.878
+ },
+ {
+  "file": "overlay/png/use0.png",
+  "start": 19.828,
+  "end": 22.47
+ },
+ {
+  "file": "overlay/png/use1.png",
+  "start": 22.208,
+  "end": 24.795
+ },
+ {
+  "file": "overlay/png/dose1.png",
+  "start": 24.745,
+  "end": 29.826
+ },
+ {
+  "file": "overlay/png/dose2.png",
+  "start": 29.776,
+  "end": 34.171
+ },
+ {
+  "file": "overlay/png/cta.png",
+  "start": 34.121,
+  "end": 40.46
+ },
+ {
+  "file": "overlay/png/sub_p1_2.png",
+  "start": 11.32,
+  "end": 14.564
+ },
+ {
+  "file": "overlay/png/sub_p2_0.png",
+  "start": 14.726,
+  "end": 15.806
+ },
+ {
+  "file": "overlay/png/sub_p2_1.png",
+  "start": 15.806,
+  "end": 16.666
+ },
+ {
+  "file": "overlay/png/sub_p2_2.png",
+  "start": 16.666,
+  "end": 17.906
+ },
+ {
+  "file": "overlay/png/sub_p2_3.png",
+  "start": 17.906,
+  "end": 19.766
+ },
+ {
+  "file": "overlay/png/sub_u1_0.png",
+  "start": 19.928,
+  "end": 20.788
+ },
+ {
+  "file": "overlay/png/sub_u1_1.png",
+  "start": 20.788,
+  "end": 22.208
+ },
+ {
+  "file": "overlay/png/sub_u1_2.png",
+  "start": 22.208,
+  "end": 24.683
+ },
+ {
+  "file": "overlay/png/sub_u2_0.png",
+  "start": 24.845,
+  "end": 26.965
+ },
+ {
+  "file": "overlay/png/sub_u2_1.png",
+  "start": 26.965,
+  "end": 28.345
+ },
+ {
+  "file": "overlay/png/sub_u2_2.png",
+  "start": 28.345,
+  "end": 29.714
+ },
+ {
+  "file": "overlay/png/sub_u3_0.png",
+  "start": 29.876,
+  "end": 30.896
+ },
+ {
+  "file": "overlay/png/sub_u3_1.png",
+  "start": 30.896,
+  "end": 31.576
+ },
+ {
+  "file": "overlay/png/sub_u3_2.png",
+  "start": 31.576,
+  "end": 34.159
+ }
+]

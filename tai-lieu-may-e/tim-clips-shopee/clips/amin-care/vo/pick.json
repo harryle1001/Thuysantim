@@ -1,0 +1,32 @@
+{
+ "h1": {
+  "take": 3,
+  "match": 0.957,
+  "asr": "Tôm ăn lai rai, bỏ cử, lớn chậm hoài. Có khi thức ăn đang thiếu đạm, thiếu mùi hấp dẫn đó bà con."
+ },
+ "p1": {
+  "take": 2,
+  "match": 0.741,
+  "asr": "Aminke của thủy sản tím là đạm cá, có đủ acid amin thiết yếu, mùi tanh thơm, tôm nghe là bắt mồi liền."
+ },
+ "p2": {
+  "take": 3,
+  "match": 0.824,
+  "asr": "Tôm hàm ăn, ăn hết cử, chống lớn, bà con đỡ hao thức ăn dư dưới đáy."
+ },
+ "u1": {
+  "take": 1,
+  "match": 1,
+  "asr": "Hòa với chút nước, trộn đều vào thức ăn để ráo rồi cho ăn."
+ },
+ "u2": {
+  "take": 3,
+  "match": 0.684,
+  "asr": "Mỗi ký thức ăn trộn 3 -5ml cho ăn ba cử một ngày suốt vụ nuôi."
+ },
+ "u3": {
+  "take": 1,
+  "match": 0.867,
+  "asr": "Khi tôm ăn yếu, chậm lớn, tăng gấp đôi liều, trong 3 đến 5 ngày."
+ }
+}

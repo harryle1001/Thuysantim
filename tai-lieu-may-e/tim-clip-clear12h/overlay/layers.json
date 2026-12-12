@@ -1,0 +1,134 @@
+[
+ {
+  "file": "overlay/png/hook.png",
+  "start": 0.1,
+  "end": 4.2,
+  "sub": false
+ },
+ {
+  "file": "overlay/png/prob0.png",
+  "start": 4.3,
+  "end": 5.922,
+  "sub": false
+ },
+ {
+  "file": "overlay/png/prob1.png",
+  "start": 5.66,
+  "end": 6.582,
+  "sub": false
+ },
+ {
+  "file": "overlay/png/prob2.png",
+  "start": 6.32,
+  "end": 8.042,
+  "sub": false
+ },
+ {
+  "file": "overlay/png/prob3.png",
+  "start": 7.78,
+  "end": 11.95,
+  "sub": false
+ },
+ {
+  "file": "overlay/png/product.png",
+  "start": 12,
+  "end": 15.45,
+  "sub": false
+ },
+ {
+  "file": "overlay/png/brew.png",
+  "start": 15.4,
+  "end": 20.25,
+  "sub": false
+ },
+ {
+  "file": "overlay/png/dose.png",
+  "start": 20.2,
+  "end": 25.3,
+  "sub": false
+ },
+ {
+  "file": "overlay/png/proof0.png",
+  "start": 25.25,
+  "end": 26.862,
+  "sub": false
+ },
+ {
+  "file": "overlay/png/proof1.png",
+  "start": 26.6,
+  "end": 30.35,
+  "sub": false
+ },
+ {
+  "file": "overlay/png/cta.png",
+  "start": 30.3,
+  "end": 36.4,
+  "sub": false
+ },
+ {
+  "file": "overlay/png/sub_p1_0.png",
+  "start": 4.3,
+  "end": 6.507,
+  "sub": true
+ },
+ {
+  "file": "overlay/png/sub_p1_1.png",
+  "start": 6.507,
+  "end": 8.199,
+  "sub": true
+ },
+ {
+  "file": "overlay/png/sub_p1_2.png",
+  "start": 8.199,
+  "end": 10.627,
+  "sub": true
+ },
+ {
+  "file": "overlay/png/sub_p1_3.png",
+  "start": 10.627,
+  "end": 11.86,
+  "sub": true
+ },
+ {
+  "file": "overlay/png/sub_s1_0.png",
+  "start": 12,
+  "end": 15.109,
+  "sub": true
+ },
+ {
+  "file": "overlay/png/sub_s1_1.png",
+  "start": 15.109,
+  "end": 18.302,
+  "sub": true
+ },
+ {
+  "file": "overlay/png/sub_s1_2.png",
+  "start": 18.302,
+  "end": 20.08,
+  "sub": true
+ },
+ {
+  "file": "overlay/png/sub_s2_0.png",
+  "start": 20.25,
+  "end": 23.064,
+  "sub": true
+ },
+ {
+  "file": "overlay/png/sub_s2_1.png",
+  "start": 23.064,
+  "end": 25.16,
+  "sub": true
+ },
+ {
+  "file": "overlay/png/sub_v1_0.png",
+  "start": 25.3,
+  "end": 27.464,
+  "sub": true
+ },
+ {
+  "file": "overlay/png/sub_v1_1.png",
+  "start": 27.464,
+  "end": 30.21,
+  "sub": true
+ }
+]

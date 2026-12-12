@@ -1,0 +1,551 @@
+{
+  "blocks": [
+    {
+      "id": "fx-open",
+      "kind": "scrim",
+      "label": "Nền mờ",
+      "t0": 0.4,
+      "t1": 8
+    },
+    {
+      "id": "open",
+      "kind": "title",
+      "label": "Tiêu đề mở đầu",
+      "size": 96,
+      "t0": 0.4,
+      "t1": 8,
+      "text": "Đồng hành\ncùng người nuôi",
+      "x": 540,
+      "y": 760
+    },
+    {
+      "id": "brand",
+      "kind": "brand",
+      "label": "Thẻ thương hiệu",
+      "size": 260,
+      "slogan": "Tinh hoa sinh học · Vững vàng mùa vụ",
+      "t0": 8.1,
+      "t1": 13.1,
+      "text": "THỦY SẢN TÍM",
+      "x": 540,
+      "y": 800
+    },
+    {
+      "id": "fx-01",
+      "kind": "top",
+      "label": "Nền mờ",
+      "t0": 13.2,
+      "t1": 20.1
+    },
+    {
+      "id": "n01",
+      "kind": "num",
+      "label": "Số 01",
+      "size": 110,
+      "t0": 13.2,
+      "t1": 20.1,
+      "text": "01",
+      "x": 540,
+      "y": 355
+    },
+    {
+      "id": "h01",
+      "kind": "title",
+      "label": "Tiêu đề 01",
+      "size": 68,
+      "t0": 13.2,
+      "t1": 20.1,
+      "text": "Sinh học chọn lọc",
+      "x": 540,
+      "y": 470
+    },
+    {
+      "id": "p01a",
+      "kind": "pill",
+      "label": "Ý 01-a",
+      "size": 42,
+      "t0": 15.71,
+      "t1": 20.1,
+      "text": "Nhà máy đạt chuẩn",
+      "x": 540,
+      "y": 760
+    },
+    {
+      "id": "p01b",
+      "kind": "pill",
+      "label": "Ý 01-b",
+      "size": 42,
+      "t0": 16.83,
+      "t1": 20.1,
+      "text": "Tôm cá khỏe từ gốc",
+      "x": 540,
+      "y": 880
+    },
+    {
+      "id": "fx-stage",
+      "kind": "stage",
+      "label": "Nền mờ",
+      "t0": 20.2,
+      "t1": 35
+    },
+    {
+      "id": "p-logo",
+      "kind": "logo",
+      "label": "Logo nhỏ",
+      "size": 110,
+      "t0": 20.2,
+      "t1": 35,
+      "x": 540,
+      "y": 255
+    },
+    {
+      "id": "p-chip",
+      "kind": "chip",
+      "label": "Nhãn bộ ba",
+      "size": 26,
+      "t0": 20.2,
+      "t1": 35,
+      "text": "BỘ BA SẢN PHẨM",
+      "x": 540,
+      "y": 365
+    },
+    {
+      "id": "p-title",
+      "kind": "plum",
+      "label": "Tiêu đề sản phẩm",
+      "size": 68,
+      "t0": 20.2,
+      "t1": 35,
+      "text": "Ba người bạn\ncủa ao nuôi",
+      "x": 540,
+      "y": 495
+    },
+    {
+      "hl": [
+        {
+          "i": -1,
+          "t": 20.2
+        },
+        {
+          "i": 0,
+          "t": 23.4
+        },
+        {
+          "i": 1,
+          "t": 27.2
+        },
+        {
+          "i": 2,
+          "t": 31.3
+        }
+      ],
+      "id": "p-row",
+      "items": [
+        {
+          "img": "clear",
+          "name": "CLEAR 12H",
+          "w": 268
+        },
+        {
+          "img": "mix",
+          "name": "MIX 79",
+          "w": 268
+        },
+        {
+          "img": "hepa",
+          "name": "HEPALIVER-FS",
+          "w": 196
+        }
+      ],
+      "kind": "prods",
+      "label": "3 sản phẩm",
+      "size": 100,
+      "t0": 20.2,
+      "t1": 35,
+      "x": 540,
+      "y": 905
+    },
+    {
+      "id": "p-cap1",
+      "kind": "caption",
+      "label": "Công dụng CLEAR 12H",
+      "size": 52,
+      "t0": 23.4,
+      "t1": 27.2,
+      "text": "Làm sạch đáy ao, sạch nhớt bạt",
+      "x": 540,
+      "y": 1330
+    },
+    {
+      "id": "p-cap2",
+      "kind": "caption",
+      "label": "Công dụng MIX 79",
+      "size": 52,
+      "t0": 27.2,
+      "t1": 31.3,
+      "text": "Giúp tôm lột xác, cứng vỏ",
+      "x": 540,
+      "y": 1330
+    },
+    {
+      "id": "p-cap3",
+      "kind": "caption",
+      "label": "Công dụng HEPALIVER-FS",
+      "size": 52,
+      "t0": 31.3,
+      "t1": 35,
+      "text": "Bồi bổ gan cho tôm",
+      "x": 540,
+      "y": 1330
+    },
+    {
+      "id": "fx-03",
+      "kind": "top",
+      "label": "Nền mờ",
+      "t0": 35,
+      "t1": 39.6
+    },
+    {
+      "id": "n03",
+      "kind": "num",
+      "label": "Số 03",
+      "size": 110,
+      "t0": 35,
+      "t1": 39.6,
+      "text": "03",
+      "x": 540,
+      "y": 355
+    },
+    {
+      "id": "h03",
+      "kind": "title",
+      "label": "Tiêu đề 03",
+      "size": 68,
+      "t0": 35,
+      "t1": 39.6,
+      "text": "Kỹ thuật viên tư vấn\nmiễn phí",
+      "x": 540,
+      "y": 515
+    },
+    {
+      "id": "bub1",
+      "kind": "bubme",
+      "label": "Tin nhắn bà con",
+      "size": 34,
+      "t0": 35.2,
+      "t1": 39.6,
+      "text": "Ảnh tôm + chỉ số nước ao",
+      "x": 640,
+      "y": 790
+    },
+    {
+      "id": "bub2",
+      "kind": "bubtim",
+      "label": "Tin nhắn kỹ thuật viên",
+      "size": 34,
+      "t0": 36.8,
+      "t1": 39.6,
+      "text": "Hướng dẫn xử lý đúng theo ao",
+      "x": 440,
+      "y": 945
+    },
+    {
+      "id": "fx-04",
+      "kind": "top",
+      "label": "Nền mờ",
+      "t0": 39.6,
+      "t1": 43
+    },
+    {
+      "id": "n04",
+      "kind": "num",
+      "label": "Số 04",
+      "size": 110,
+      "t0": 39.6,
+      "t1": 43,
+      "text": "04",
+      "x": 540,
+      "y": 355
+    },
+    {
+      "id": "h04",
+      "kind": "title",
+      "label": "Tiêu đề 04",
+      "size": 68,
+      "t0": 39.6,
+      "t1": 43,
+      "text": "Tính liều vừa đủ",
+      "x": 540,
+      "y": 470
+    },
+    {
+      "id": "p04",
+      "kind": "pill",
+      "label": "Ý 04",
+      "size": 42,
+      "t0": 40.2,
+      "t1": 43,
+      "text": "Không lãng phí",
+      "x": 540,
+      "y": 760
+    },
+    {
+      "id": "fx-05",
+      "kind": "top",
+      "label": "Nền mờ",
+      "t0": 43,
+      "t1": 46.6
+    },
+    {
+      "id": "n05",
+      "kind": "num",
+      "label": "Số 05",
+      "size": 110,
+      "t0": 43,
+      "t1": 46.6,
+      "text": "05",
+      "x": 540,
+      "y": 355
+    },
+    {
+      "id": "h05",
+      "kind": "title",
+      "label": "Tiêu đề 05",
+      "size": 68,
+      "t0": 43,
+      "t1": 46.6,
+      "text": "Giao tận ao",
+      "x": 540,
+      "y": 470
+    },
+    {
+      "id": "p05",
+      "kind": "pill",
+      "label": "Ý 05",
+      "size": 42,
+      "t0": 44.4,
+      "t1": 46.6,
+      "text": "Thu tiền khi nhận",
+      "x": 540,
+      "y": 760
+    },
+    {
+      "id": "fx-out",
+      "kind": "scrim",
+      "label": "Nền mờ",
+      "t0": 46.6,
+      "t1": 51.3
+    },
+    {
+      "id": "out",
+      "kind": "title",
+      "label": "Kết quả",
+      "size": 96,
+      "t0": 46.6,
+      "t1": 51.3,
+      "text": "Ao ổn định\nTôm lớn đều",
+      "x": 540,
+      "y": 800
+    },
+    {
+      "id": "fx-end",
+      "kind": "dim",
+      "label": "Nền mờ",
+      "t0": 51.4,
+      "t1": 60
+    },
+    {
+      "id": "end-brand",
+      "kind": "brand",
+      "label": "Thẻ kết",
+      "size": 250,
+      "slogan": "Tinh hoa sinh học · Vững vàng mùa vụ",
+      "t0": 51.4,
+      "t1": 60,
+      "text": "THỦY SẢN TÍM",
+      "x": 540,
+      "y": 800
+    },
+    {
+      "id": "end-pill",
+      "kind": "pillp",
+      "label": "Cam kết",
+      "size": 38,
+      "t0": 52.2,
+      "t1": 60,
+      "text": "Tư vấn miễn phí · Giao tận ao",
+      "x": 540,
+      "y": 1150
+    },
+    {
+      "id": "end-web",
+      "kind": "small",
+      "label": "Website",
+      "size": 34,
+      "t0": 52.2,
+      "t1": 60,
+      "text": "thuysantim.com",
+      "x": 540,
+      "y": 1250
+    },
+    {
+      "id": "sub-a1-0",
+      "kind": "sub",
+      "label": "Phụ đề a1.1",
+      "size": 42,
+      "t0": 1.8,
+      "t1": 4.54,
+      "text": "Mỗi vụ tôm, là mồ hôi, là công sức,",
+      "x": 540,
+      "y": 1340
+    },
+    {
+      "id": "sub-a1-1",
+      "kind": "sub",
+      "label": "Phụ đề a1.2",
+      "size": 42,
+      "t0": 4.54,
+      "t1": 7.01,
+      "text": "và cả vốn liếng của bà con.",
+      "x": 540,
+      "y": 1340
+    },
+    {
+      "id": "sub-a2-0",
+      "kind": "sub",
+      "label": "Phụ đề a2.1",
+      "size": 42,
+      "t0": 8.2,
+      "t1": 9.74,
+      "text": "*Thủy Sản Tím* ra đời,",
+      "x": 540,
+      "y": 1340
+    },
+    {
+      "id": "sub-a2-1",
+      "kind": "sub",
+      "label": "Phụ đề a2.2",
+      "size": 42,
+      "t0": 9.74,
+      "t1": 12.2,
+      "text": "để cùng bà con đi trọn mùa vụ.",
+      "x": 540,
+      "y": 1340
+    },
+    {
+      "id": "sub-b1-0",
+      "kind": "sub",
+      "label": "Phụ đề b1.1",
+      "size": 42,
+      "t0": 13.3,
+      "t1": 15.05,
+      "text": "Sản phẩm sinh học chọn lọc,",
+      "x": 540,
+      "y": 1340
+    },
+    {
+      "id": "sub-b1-1",
+      "kind": "sub",
+      "label": "Phụ đề b1.2",
+      "size": 42,
+      "t0": 15.05,
+      "t1": 17.06,
+      "text": "sản xuất tại nhà máy đạt chuẩn,",
+      "x": 540,
+      "y": 1340
+    },
+    {
+      "id": "sub-b1-2",
+      "kind": "sub",
+      "label": "Phụ đề b1.3",
+      "size": 42,
+      "t0": 17.06,
+      "t1": 18.96,
+      "text": "giúp tôm cá khỏe từ gốc.",
+      "x": 540,
+      "y": 1340
+    },
+    {
+      "id": "sub-b3-0",
+      "kind": "sub",
+      "label": "Phụ đề b3.1",
+      "size": 42,
+      "t0": 35.8,
+      "t1": 37.76,
+      "text": "Kỹ thuật viên tư vấn miễn phí,",
+      "x": 540,
+      "y": 1340
+    },
+    {
+      "id": "sub-b3-1",
+      "kind": "sub",
+      "label": "Phụ đề b3.2",
+      "size": 42,
+      "t0": 37.76,
+      "t1": 38.89,
+      "text": "cho từng ao.",
+      "x": 540,
+      "y": 1340
+    },
+    {
+      "id": "sub-b4-0",
+      "kind": "sub",
+      "label": "Phụ đề b4.1",
+      "size": 42,
+      "t0": 40,
+      "t1": 42.56,
+      "text": "Tính liều vừa đủ, không lãng phí.",
+      "x": 540,
+      "y": 1340
+    },
+    {
+      "id": "sub-b5-0",
+      "kind": "sub",
+      "label": "Phụ đề b5.1",
+      "size": 42,
+      "t0": 43.6,
+      "t1": 45.94,
+      "text": "Giao tận ao, thu tiền khi nhận.",
+      "x": 540,
+      "y": 1340
+    },
+    {
+      "id": "sub-c1-0",
+      "kind": "sub",
+      "label": "Phụ đề c1.1",
+      "size": 42,
+      "t0": 47,
+      "t1": 48.87,
+      "text": "Ao ổn định, tôm lớn đều,",
+      "x": 540,
+      "y": 1340
+    },
+    {
+      "id": "sub-c1-1",
+      "kind": "sub",
+      "label": "Phụ đề c1.2",
+      "size": 42,
+      "t0": 48.87,
+      "t1": 50.39,
+      "text": "bà con yên tâm.",
+      "x": 540,
+      "y": 1340
+    }
+  ],
+  "total": 60,
+  "version": 1,
+  "vo": {
+    "a1": 1.8,
+    "a2": 8.2,
+    "b1": 13.3,
+    "b3": 35.8,
+    "b4": 40,
+    "b5": 43.6,
+    "c1": 47,
+    "c2": 52,
+    "p0": 21,
+    "p1": 23.4,
+    "p2": 27.2,
+    "p3": 31.3
+  }
+}

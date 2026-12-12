@@ -1,0 +1,32 @@
+{
+ "h1": {
+  "take": 2,
+  "match": 0.895,
+  "asr": "Đẩy ao dơ, bạc nhớt, nước có mùi hôi, để lâu là khí độc sinh ra, tôm yếu dần."
+ },
+ "p1": {
+  "take": 2,
+  "match": 0.75,
+  "asr": "Kìa 12 hát của thủy sản tím, ba chủng vi sinh, phân hủy mùng bã, thức ăn thừa, sát tạo dưới đáy ao."
+ },
+ "p2": {
+  "take": 3,
+  "match": 0.929,
+  "asr": "Bạc hết nhớt, khí độc giảm, nước hết mùi, bà con yên tâm nuôi."
+ },
+ "u1": {
+  "take": 3,
+  "match": 0.524,
+  "asr": "ủ một gói với 3 kg đường và 50 lít nước, sụp khí 12 đến 24 giờ."
+ },
+ "u2": {
+  "take": 1,
+  "match": 0.353,
+  "asr": "Ao bạc, tạc 15 -20 lít cho 1 .000 khối, 3 ngày 1 lần."
+ },
+ "u3": {
+  "take": 3,
+  "match": 0.684,
+  "asr": "Ao đất 10 -15 lít, 5 ngày một lần. Tạc lúc có nắng, mở quạt liên tục."
+ }
+}

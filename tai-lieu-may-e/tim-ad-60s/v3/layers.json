@@ -1,0 +1,308 @@
+[
+ {
+  "file": "v3/png/fx-open.png",
+  "start": 0.4,
+  "end": 8,
+  "fx": true
+ },
+ {
+  "file": "v3/png/open.png",
+  "start": 0.4,
+  "end": 8,
+  "fx": false
+ },
+ {
+  "file": "v3/png/brand.png",
+  "start": 8.1,
+  "end": 13.1,
+  "fx": false
+ },
+ {
+  "file": "v3/png/fx-01.png",
+  "start": 13.2,
+  "end": 20.1,
+  "fx": true
+ },
+ {
+  "file": "v3/png/n01.png",
+  "start": 13.2,
+  "end": 20.1,
+  "fx": false
+ },
+ {
+  "file": "v3/png/h01.png",
+  "start": 13.2,
+  "end": 20.1,
+  "fx": false
+ },
+ {
+  "file": "v3/png/p01a.png",
+  "start": 15.71,
+  "end": 20.1,
+  "fx": false
+ },
+ {
+  "file": "v3/png/p01b.png",
+  "start": 16.83,
+  "end": 20.1,
+  "fx": false
+ },
+ {
+  "file": "v3/png/fx-stage.png",
+  "start": 20.2,
+  "end": 35,
+  "fx": true
+ },
+ {
+  "file": "v3/png/p-logo.png",
+  "start": 20.2,
+  "end": 35,
+  "fx": false
+ },
+ {
+  "file": "v3/png/p-chip.png",
+  "start": 20.2,
+  "end": 35,
+  "fx": false
+ },
+ {
+  "file": "v3/png/p-title.png",
+  "start": 20.2,
+  "end": 35,
+  "fx": false
+ },
+ {
+  "file": "v3/png/p-row-0.png",
+  "start": 20.2,
+  "end": 23.662,
+  "fx": false
+ },
+ {
+  "file": "v3/png/p-row-1.png",
+  "start": 23.4,
+  "end": 27.462,
+  "fx": false
+ },
+ {
+  "file": "v3/png/p-row-2.png",
+  "start": 27.2,
+  "end": 31.562,
+  "fx": false
+ },
+ {
+  "file": "v3/png/p-row-3.png",
+  "start": 31.3,
+  "end": 35,
+  "fx": false
+ },
+ {
+  "file": "v3/png/p-cap1.png",
+  "start": 23.4,
+  "end": 27.2,
+  "fx": false
+ },
+ {
+  "file": "v3/png/p-cap2.png",
+  "start": 27.2,
+  "end": 31.3,
+  "fx": false
+ },
+ {
+  "file": "v3/png/p-cap3.png",
+  "start": 31.3,
+  "end": 35,
+  "fx": false
+ },
+ {
+  "file": "v3/png/fx-03.png",
+  "start": 35,
+  "end": 39.6,
+  "fx": true
+ },
+ {
+  "file": "v3/png/n03.png",
+  "start": 35,
+  "end": 39.6,
+  "fx": false
+ },
+ {
+  "file": "v3/png/h03.png",
+  "start": 35,
+  "end": 39.6,
+  "fx": false
+ },
+ {
+  "file": "v3/png/bub1.png",
+  "start": 35.2,
+  "end": 39.6,
+  "fx": false
+ },
+ {
+  "file": "v3/png/bub2.png",
+  "start": 36.8,
+  "end": 39.6,
+  "fx": false
+ },
+ {
+  "file": "v3/png/fx-04.png",
+  "start": 39.6,
+  "end": 43,
+  "fx": true
+ },
+ {
+  "file": "v3/png/n04.png",
+  "start": 39.6,
+  "end": 43,
+  "fx": false
+ },
+ {
+  "file": "v3/png/h04.png",
+  "start": 39.6,
+  "end": 43,
+  "fx": false
+ },
+ {
+  "file": "v3/png/p04.png",
+  "start": 40.2,
+  "end": 43,
+  "fx": false
+ },
+ {
+  "file": "v3/png/fx-05.png",
+  "start": 43,
+  "end": 46.6,
+  "fx": true
+ },
+ {
+  "file": "v3/png/n05.png",
+  "start": 43,
+  "end": 46.6,
+  "fx": false
+ },
+ {
+  "file": "v3/png/h05.png",
+  "start": 43,
+  "end": 46.6,
+  "fx": false
+ },
+ {
+  "file": "v3/png/p05.png",
+  "start": 44.4,
+  "end": 46.6,
+  "fx": false
+ },
+ {
+  "file": "v3/png/fx-out.png",
+  "start": 46.6,
+  "end": 51.3,
+  "fx": true
+ },
+ {
+  "file": "v3/png/out.png",
+  "start": 46.6,
+  "end": 51.3,
+  "fx": false
+ },
+ {
+  "file": "v3/png/fx-end.png",
+  "start": 51.4,
+  "end": 60,
+  "fx": true
+ },
+ {
+  "file": "v3/png/end-brand.png",
+  "start": 51.4,
+  "end": 60,
+  "fx": false
+ },
+ {
+  "file": "v3/png/end-pill.png",
+  "start": 52.2,
+  "end": 60,
+  "fx": false
+ },
+ {
+  "file": "v3/png/end-web.png",
+  "start": 52.2,
+  "end": 60,
+  "fx": false
+ },
+ {
+  "file": "v3/png/sub-a1-0.png",
+  "start": 1.8,
+  "end": 4.54,
+  "fx": false
+ },
+ {
+  "file": "v3/png/sub-a1-1.png",
+  "start": 4.54,
+  "end": 7.01,
+  "fx": false
+ },
+ {
+  "file": "v3/png/sub-a2-0.png",
+  "start": 8.2,
+  "end": 9.74,
+  "fx": false
+ },
+ {
+  "file": "v3/png/sub-a2-1.png",
+  "start": 9.74,
+  "end": 12.2,
+  "fx": false
+ },
+ {
+  "file": "v3/png/sub-b1-0.png",
+  "start": 13.3,
+  "end": 15.05,
+  "fx": false
+ },
+ {
+  "file": "v3/png/sub-b1-1.png",
+  "start": 15.05,
+  "end": 17.06,
+  "fx": false
+ },
+ {
+  "file": "v3/png/sub-b1-2.png",
+  "start": 17.06,
+  "end": 18.96,
+  "fx": false
+ },
+ {
+  "file": "v3/png/sub-b3-0.png",
+  "start": 35.8,
+  "end": 37.76,
+  "fx": false
+ },
+ {
+  "file": "v3/png/sub-b3-1.png",
+  "start": 37.76,
+  "end": 38.89,
+  "fx": false
+ },
+ {
+  "file": "v3/png/sub-b4-0.png",
+  "start": 40,
+  "end": 42.56,
+  "fx": false
+ },
+ {
+  "file": "v3/png/sub-b5-0.png",
+  "start": 43.6,
+  "end": 45.94,
+  "fx": false
+ },
+ {
+  "file": "v3/png/sub-c1-0.png",
+  "start": 47,
+  "end": 48.87,
+  "fx": false
+ },
+ {
+  "file": "v3/png/sub-c1-1.png",
+  "start": 48.87,
+  "end": 50.39,
+  "fx": false
+ }
+]

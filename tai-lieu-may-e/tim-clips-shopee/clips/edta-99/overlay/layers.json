@@ -1,0 +1,147 @@
+[
+ {
+  "file": "overlay/png/hook0.png",
+  "start": 0.05,
+  "end": 4.022
+ },
+ {
+  "file": "overlay/png/hook1.png",
+  "start": 3.76,
+  "end": 6.688
+ },
+ {
+  "file": "overlay/png/product.png",
+  "start": 6.738,
+  "end": 9.26
+ },
+ {
+  "file": "overlay/png/ben0.png",
+  "start": 8.998,
+  "end": 10.3
+ },
+ {
+  "file": "overlay/png/ben1.png",
+  "start": 10.038,
+  "end": 11.16
+ },
+ {
+  "file": "overlay/png/ben2.png",
+  "start": 10.898,
+  "end": 13.645
+ },
+ {
+  "file": "overlay/png/help0.png",
+  "start": 13.645,
+  "end": 14.937
+ },
+ {
+  "file": "overlay/png/help1.png",
+  "start": 14.675,
+  "end": 16.357
+ },
+ {
+  "file": "overlay/png/help2.png",
+  "start": 16.095,
+  "end": 18.247
+ },
+ {
+  "file": "overlay/png/use0.png",
+  "start": 18.197,
+  "end": 20.619
+ },
+ {
+  "file": "overlay/png/use1.png",
+  "start": 20.357,
+  "end": 22.422
+ },
+ {
+  "file": "overlay/png/dose1.png",
+  "start": 22.372,
+  "end": 25.9
+ },
+ {
+  "file": "overlay/png/dose2.png",
+  "start": 25.85,
+  "end": 30.551
+ },
+ {
+  "file": "overlay/png/cta.png",
+  "start": 30.501,
+  "end": 36.84
+ },
+ {
+  "file": "overlay/png/sub_p1_1.png",
+  "start": 8.938,
+  "end": 10.038
+ },
+ {
+  "file": "overlay/png/sub_p1_2.png",
+  "start": 10.038,
+  "end": 10.898
+ },
+ {
+  "file": "overlay/png/sub_p1_3.png",
+  "start": 10.898,
+  "end": 11.938
+ },
+ {
+  "file": "overlay/png/sub_p1_4.png",
+  "start": 11.938,
+  "end": 13.533
+ },
+ {
+  "file": "overlay/png/sub_p2_0.png",
+  "start": 13.695,
+  "end": 14.675
+ },
+ {
+  "file": "overlay/png/sub_p2_1.png",
+  "start": 14.675,
+  "end": 16.095
+ },
+ {
+  "file": "overlay/png/sub_p2_2.png",
+  "start": 16.095,
+  "end": 18.135
+ },
+ {
+  "file": "overlay/png/sub_u1_0.png",
+  "start": 18.297,
+  "end": 18.977
+ },
+ {
+  "file": "overlay/png/sub_u1_1.png",
+  "start": 18.977,
+  "end": 20.357
+ },
+ {
+  "file": "overlay/png/sub_u1_2.png",
+  "start": 20.357,
+  "end": 22.31
+ },
+ {
+  "file": "overlay/png/sub_u2_0.png",
+  "start": 22.472,
+  "end": 23.252
+ },
+ {
+  "file": "overlay/png/sub_u2_1.png",
+  "start": 23.252,
+  "end": 25.788
+ },
+ {
+  "file": "overlay/png/sub_u3_0.png",
+  "start": 25.95,
+  "end": 26.59
+ },
+ {
+  "file": "overlay/png/sub_u3_1.png",
+  "start": 26.59,
+  "end": 28.31
+ },
+ {
+  "file": "overlay/png/sub_u3_2.png",
+  "start": 28.31,
+  "end": 30.539
+ }
+]

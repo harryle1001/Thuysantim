@@ -1,0 +1,157 @@
+[
+ {
+  "file": "overlay/png/hook0.png",
+  "start": 0.05,
+  "end": 4.182
+ },
+ {
+  "file": "overlay/png/hook1.png",
+  "start": 3.92,
+  "end": 6.222
+ },
+ {
+  "file": "overlay/png/product.png",
+  "start": 6.272,
+  "end": 8.794
+ },
+ {
+  "file": "overlay/png/ben0.png",
+  "start": 8.532,
+  "end": 9.794
+ },
+ {
+  "file": "overlay/png/ben1.png",
+  "start": 9.532,
+  "end": 12.074
+ },
+ {
+  "file": "overlay/png/ben2.png",
+  "start": 11.812,
+  "end": 13.717
+ },
+ {
+  "file": "overlay/png/help0.png",
+  "start": 13.717,
+  "end": 14.729
+ },
+ {
+  "file": "overlay/png/help1.png",
+  "start": 14.467,
+  "end": 15.789
+ },
+ {
+  "file": "overlay/png/help2.png",
+  "start": 15.527,
+  "end": 18.24
+ },
+ {
+  "file": "overlay/png/use0.png",
+  "start": 18.19,
+  "end": 21.332
+ },
+ {
+  "file": "overlay/png/use1.png",
+  "start": 21.07,
+  "end": 24.218
+ },
+ {
+  "file": "overlay/png/dose1.png",
+  "start": 24.168,
+  "end": 28.991
+ },
+ {
+  "file": "overlay/png/dose2.png",
+  "start": 28.941,
+  "end": 34.715
+ },
+ {
+  "file": "overlay/png/cta.png",
+  "start": 34.665,
+  "end": 41.01
+ },
+ {
+  "file": "overlay/png/sub_p1_2.png",
+  "start": 9.532,
+  "end": 10.892
+ },
+ {
+  "file": "overlay/png/sub_p1_3.png",
+  "start": 10.892,
+  "end": 11.812
+ },
+ {
+  "file": "overlay/png/sub_p1_4.png",
+  "start": 11.812,
+  "end": 13.605
+ },
+ {
+  "file": "overlay/png/sub_p2_0.png",
+  "start": 13.767,
+  "end": 14.467
+ },
+ {
+  "file": "overlay/png/sub_p2_1.png",
+  "start": 14.467,
+  "end": 15.527
+ },
+ {
+  "file": "overlay/png/sub_p2_2.png",
+  "start": 15.527,
+  "end": 16.367
+ },
+ {
+  "file": "overlay/png/sub_p2_3.png",
+  "start": 16.367,
+  "end": 18.128
+ },
+ {
+  "file": "overlay/png/sub_u1_0.png",
+  "start": 18.29,
+  "end": 21.07
+ },
+ {
+  "file": "overlay/png/sub_u1_1.png",
+  "start": 21.07,
+  "end": 24.106
+ },
+ {
+  "file": "overlay/png/sub_u2_0.png",
+  "start": 24.268,
+  "end": 24.591
+ },
+ {
+  "file": "overlay/png/sub_u2_1.png",
+  "start": 24.591,
+  "end": 27.228
+ },
+ {
+  "file": "overlay/png/sub_u2_2.png",
+  "start": 27.228,
+  "end": 28.879
+ },
+ {
+  "file": "overlay/png/sub_u3_0.png",
+  "start": 29.041,
+  "end": 29.341
+ },
+ {
+  "file": "overlay/png/sub_u3_1.png",
+  "start": 29.341,
+  "end": 30.701
+ },
+ {
+  "file": "overlay/png/sub_u3_2.png",
+  "start": 30.701,
+  "end": 31.981
+ },
+ {
+  "file": "overlay/png/sub_u3_3.png",
+  "start": 31.981,
+  "end": 33.341
+ },
+ {
+  "file": "overlay/png/sub_u3_4.png",
+  "start": 33.341,
+  "end": 34.703
+ }
+]

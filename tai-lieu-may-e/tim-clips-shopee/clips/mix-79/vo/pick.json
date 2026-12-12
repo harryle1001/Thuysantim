@@ -1,0 +1,32 @@
+{
+ "h1": {
+  "take": 3,
+  "match": 1,
+  "asr": "Tôm lột rồi mà vỏ mềm lâu, cứng vỏ chậm. Nước ao đang thiếu khoáng đó, bà con."
+ },
+ "p1": {
+  "take": 3,
+  "match": 0.741,
+  "asr": "Mích 79 của thủy sản tím, khoáng tạc ao có canxi, phốt pho, ma dê, giúp tôm lột xác và tạo vỏ nhanh hơn."
+ },
+ "p2": {
+  "take": 1,
+  "match": 1,
+  "asr": "Tôm lột đúng chu kỳ, vỏ cứng dày, thịt săn chắc, bán được giá hơn."
+ },
+ "u1": {
+  "take": 2,
+  "match": 0.846,
+  "asr": "Hòa với nước, tạc đều khắp ao, nên tạc vào lúc chiều tối."
+ },
+ "u2": {
+  "take": 2,
+  "match": 0.643,
+  "asr": "Dùng định kỳ, 5 ký cho 3 .000 khối nước, 2 ngày 1 lần."
+ },
+ "u3": {
+  "take": 1,
+  "match": 0.625,
+  "asr": "Khi cần tăng kiềm, 5 kg cho 1 .500 khối, dùng liên tục 2 ngày."
+ }
+}
