@@ -174,7 +174,7 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ThuySanTim@2026';
   const m = await mctx.newPage();
   m.on('pageerror', (e) => errs.push(`pageerror ${e.message}`));
   await m.goto(`${B}/vi/products/nb-biobest`);
-  ok((await m.$$('.pd__thumbs [data-thumb]')).length === 6, 'product gallery has 6 images (main + 5 shopee)');
+  ok((await m.$$('.pd__thumbs [data-thumb]')).length === 7, 'product gallery has 7 images (Giáng sinh + main + 5 shopee)');
   await m.click('.pd__thumbs [data-thumb] >> nth=4');
   ok((await m.getAttribute('[data-gallery-main]', 'src')).includes('/shopee/12-nb-biobest/web/'), 'thumb switches main image');
   ok(await m.isVisible('.mbar__call'), 'mobile call bar visible');

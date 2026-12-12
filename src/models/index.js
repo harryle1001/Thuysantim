@@ -70,7 +70,7 @@ function spSet(image) {
 }
 
 /** Bộ 5 ảnh public/shopee/<NN-slug>/ (bản WebP 800px + 160px trong web/, ảnh gốc 1200px để phóng to). */
-const GALLERY_LABELS = { cover: 'Ảnh sản phẩm', 'mockup-bao': 'Bao bì', 'mockup-bo': 'Trọn bộ quy cách', 'nhan-mat-truoc': 'Nhãn mặt trước', 'nhan-mat-sau': 'Nhãn mặt sau', 'nhan-huong-dan-su-dung': 'Hướng dẫn sử dụng', 'nhan-cong-dung-thanh-phan': 'Công dụng – thành phần', 'nhan-toan-bo': 'Toàn bộ nhãn' };
+const GALLERY_LABELS = { 'giang-sinh': 'Giáng sinh', cover: 'Ảnh sản phẩm', 'mockup-bao': 'Bao bì', 'mockup-bo': 'Trọn bộ quy cách', 'nhan-mat-truoc': 'Nhãn mặt trước', 'nhan-mat-sau': 'Nhãn mặt sau', 'nhan-huong-dan-su-dung': 'Hướng dẫn sử dụng', 'nhan-cong-dung-thanh-phan': 'Công dụng – thành phần', 'nhan-toan-bo': 'Toàn bộ nhãn' };
 let galleryIndex = null;
 function shopGallery(slug) {
   if (!galleryIndex) {
@@ -80,7 +80,7 @@ function shopGallery(slug) {
       for (const d of fs.readdirSync(dir)) {
         const m = /^\d{2}-([a-z0-9-]+)$/.exec(d);
         if (!m || !fs.existsSync(`${dir}/${d}/web`)) continue;
-        const items = fs.readdirSync(`${dir}/${d}`).filter((f) => /^0[1-5]-[a-z0-9-]+\.jpg$/.test(f)).sort()
+        const items = fs.readdirSync(`${dir}/${d}`).filter((f) => /^0[0-5]-[a-z0-9-]+\.jpg$/.test(f)).sort()
           .filter((f) => fs.existsSync(`${dir}/${d}/web/${f.replace('.jpg', '-800.webp')}`))
           .map((f) => {
             const b = f.replace('.jpg', ''); const key = b.slice(3);

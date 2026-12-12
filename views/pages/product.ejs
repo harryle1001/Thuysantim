@@ -2,9 +2,11 @@
   const company = settings.company || {};
   const first = product.variantList[0] || { label: '', price: 0 };
   const shortTitle = product.title.split('—')[0].trim();
-  const images = [{ src: product.imageSrc, thumb: product.imageSrc, full: product.imageSrc, label: '' }]
+  const sg = product.shopGallery || [];
+  const images = sg.filter(function (g) { return /\/00-/.test(g.src); })
+    .concat([{ src: product.imageSrc, thumb: product.imageSrc, full: product.imageSrc, label: '' }])
     .concat((product.galleryList || []).map(function (g) { return { src: g, thumb: g, full: g, label: '' }; }))
-    .concat(product.shopGallery || []);
+    .concat(sg.filter(function (g) { return !/\/00-/.test(g.src); }));
   let jsonld = {
     '@context': 'https://schema.org', '@type': 'Product', name: product.title, sku: product.sku, image: config.baseUrl + product.imageSrc,
     url: config.baseUrl + url('/products/' + product.slug),
