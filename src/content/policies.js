@@ -32,6 +32,7 @@ function companyInfo(settings, baseUrl) {
     email: c.email || '',
     hours: vi(c.hours),
     zalo: c.zalo || '',
+    zaloDisplay: String(c.zalo || '').replace(/^(\d{4})(\d{3})(\d{3})$/, '$1 $2 $3'),
     taxCode: c.taxCode || LEGAL_DEFAULTS.taxCode,
     licenseDate: c.licenseDate || LEGAL_DEFAULTS.licenseDate,
     licenseIssuer: c.licenseIssuer || LEGAL_DEFAULTS.licenseIssuer,
@@ -53,7 +54,7 @@ const META = [
 
 /* ---------------- Bodies ---------------- */
 
-const contactBlock = (co, link) => `- **Hotline:** ${co.hotline}${co.phone && co.phone !== co.hotline ? ` – **Điện thoại:** ${co.phone}` : ''}
+const contactBlock = (co, link) => `- **Hotline:** ${co.hotline}${co.phone && co.phone !== co.hotline ? ` – **Điện thoại:** ${co.phone}` : ''}${co.zalo ? ` – **Zalo:** ${co.zaloDisplay}` : ''}
 - **Email:** ${co.email}
 - **Địa chỉ:** ${co.address}
 - **Thời gian làm việc:** ${co.hours}
@@ -96,7 +97,7 @@ Bấm **Đặt hàng**. Website hiển thị **mã đơn hàng** và tóm tắt 
 Bạn theo dõi tình trạng đơn bất cứ lúc nào tại [Tra cứu đơn hàng](${link('/order-lookup')}) bằng mã đơn và số điện thoại đặt hàng.
 
 ## Cách 2: Đặt hàng qua điện thoại, Zalo, Messenger
-Gọi **${co.hotline}**${co.phone ? ` hoặc nhắn Zalo **${co.phone}**` : ''}, cho biết tên sản phẩm, quy cách, số lượng, địa chỉ nhận hàng. Nhân viên lên đơn, báo tổng tiền và gửi mã đơn để bạn tra cứu.
+Gọi **${co.hotline}**${co.zalo ? ` hoặc nhắn Zalo **${co.zaloDisplay}**` : ''}, cho biết tên sản phẩm, quy cách, số lượng, địa chỉ nhận hàng. Nhân viên lên đơn, báo tổng tiền và gửi mã đơn để bạn tra cứu.
 
 ## Cách 3: Khách hàng đại lý và đơn số lượng lớn
 Đại lý, trang trại và đơn hàng số lượng lớn được hưởng giá và chính sách riêng theo hợp đồng. Vui lòng gửi yêu cầu tại [Nhận báo giá](${link('/quote')}) hoặc [Trở thành đại lý](${link('/contact?kind=dealer')}).
@@ -294,8 +295,8 @@ Trước khi gửi yêu cầu, vui lòng kiểm tra:
 
 ## Bước 2: Gửi yêu cầu đổi trả
 Liên hệ qua một trong các kênh:
-- Gọi hotline **${co.hotline}**;${co.phone ? `
-- Nhắn Zalo **${co.phone}**;` : ''}
+- Gọi hotline **${co.hotline}**;${co.zalo ? `
+- Nhắn Zalo **${co.zaloDisplay}**;` : ''}
 - Gửi email đến **${co.email}** với tiêu đề: *Đổi trả – [Mã đơn hàng]*;
 - Gửi biểu mẫu tại trang [Liên hệ](${link('/contact')}).
 
@@ -388,7 +389,7 @@ Các bên nhận dữ liệu phải bảo mật và chỉ sử dụng dữ liệ
 - **Tên đơn vị:** ${co.legal}
 - **Mã số doanh nghiệp:** ${co.taxCode ? `${co.taxCode}${co.licenseDate ? `, cấp ngày ${co.licenseDate}` : ''}${co.licenseIssuer ? ` tại ${co.licenseIssuer}` : ''}` : '(đang cập nhật)'}
 - **Địa chỉ:** ${co.address}
-- **Điện thoại:** ${co.hotline}${co.phone ? ` – ${co.phone}` : ''}
+- **Điện thoại:** ${co.hotline}${co.phone && co.phone !== co.hotline ? ` – ${co.phone}` : ''}${co.zalo ? ` – **Zalo:** ${co.zaloDisplay}` : ''}
 - **Email:** ${co.email}
 
 ## 7. Quyền của bạn đối với dữ liệu cá nhân
