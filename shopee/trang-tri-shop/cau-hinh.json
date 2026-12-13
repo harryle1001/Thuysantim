@@ -1,0 +1,25 @@
+{
+  "Shopee": {
+    "co": [[1200, 480], [1200, 600]],
+    "banner": [
+      {"ten": "1-VuTetAnTam", "tieu": "Vụ Tết an tâm", "phu": "Giải pháp theo giai đoạn cho ao bạt: khoáng, vi sinh, vitamin", "chips": ["Giao tận ao", "Chat với shop để tính liều"], "sp": ["mix-79", "rovazyme", "vh-yucca-c"]},
+      {"ten": "2-FlashSale-MuaKem", "tieu": "Flash sale giảm 15%", "phu": "Mua kèm VITA C TAT NEW, MIX 79 giảm 20%", "chips": ["Mua kèm −20%", "Combo 2–3 sản phẩm"], "ngay": "SALE <b>15.12</b> · <b>25.12</b> · <b>1.1</b>", "sp": ["vita-c-tat-new", "mix-79", "vh-canci-milk"]},
+      {"ten": "3-MuaThung", "tieu": "Mua thùng cho cả vụ", "phu": "Mua đủ thùng giảm đến 30% so với mua lẻ", "chips": ["Thùng −30%", "Tích hàng trước Tết"], "sp": ["clear-12h", "nb-biobest", "vh-liver-pro"]}
+    ]
+  },
+  "TikTokShop": {
+    "co": [[1200, 600]],
+    "banner": [
+      {"ten": "1-VuTetAnTam", "tieu": "Vụ Tết an tâm", "phu": "Giải pháp theo giai đoạn cho ao bạt: khoáng, vi sinh, vitamin", "chips": ["Giao tận ao", "Bấm giỏ hàng nhận giá ưu đãi"], "sp": ["mix-79", "rovazyme", "vh-yucca-c"]},
+      {"ten": "2-FlashDeal", "tieu": "Flash deal giảm 15%", "phu": "Khoáng, vitamin giúp tôm ổn định khi trời lạnh", "chips": ["Flash deal −15%", "Voucher của shop"], "ngay": "SALE <b>15.12</b> · <b>25.12</b> · <b>1.1</b>", "sp": ["vita-c-tat-new", "mix-79", "vh-canci-milk"]},
+      {"ten": "3-MuaThung", "tieu": "Mua thùng cho cả vụ", "phu": "Mua thùng giảm đến 30% so với mua lẻ", "chips": ["Thùng −30%", "Tích hàng trước Tết"], "sp": ["clear-12h", "nb-biobest", "vh-liver-pro"]}
+    ]
+  },
+  "Lazada": {
+    "co": [[1200, 600]],
+    "banner": [
+      {"ten": "1-VuTetAnTam", "tieu": "Vụ Tết an tâm", "phu": "Giải pháp theo giai đoạn cho ao bạt: khoáng, vi sinh, vitamin", "chips": ["Giao tận ao", "Chat với shop để tính liều"], "sp": ["mix-79", "rovazyme", "vh-yucca-c"]},
+      {"ten": "3-MuaThung", "tieu": "Mua thùng cho cả vụ", "phu": "Tin [MUA THÙNG] giá tiết kiệm đến 30% so với mua lẻ", "chips": ["Thùng −30%", "Tích hàng trước Tết"], "sp": ["clear-12h", "nb-biobest", "vh-canci-milk"]}
+    ]
+  }
+}
