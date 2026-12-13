@@ -2,6 +2,12 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-14 — báo cáo TUẦN
+- 8 commit: #23 Zalo 0325 527 045 (thanh trên, chân trang, liên hệ, chính sách; dùng c.zalo thay c.phone — đúng); 88c1e2e ảnh studio không nhãn giảm giá; 6 "Tự lưu" = Shopee (bìa/banner shop, ghép ảnh thùng), .codex/hooks.json.
+- Soát: không .env/khóa trong git (hooks.json sạch). Chính sách chỉ tiếng Việt.
+- Tồn: home.ejs:34 `season: true` viết cứng → ảnh Noel sau 25/12. Cần gỡ trước 26/12.
+- Web 1,0 s (tốt lên từ 3,1 s). Xếp lại 3 phương án: Web+Zalo+CRM / Shopee / combo vụ Tết.
+
 ## 2026-12-13 — báo cáo NGÀY
 - 8 commit: trang chủ danh mục lên đầu, phim xuống cuối, thẻ SP + ảnh đầu trang 19 SP dùng ảnh Giáng sinh (#20, #22); lưu tài liệu ổ E (tai-lieu-may-e, ~6,2k dòng + wav); 5 "Tự lưu" (ảnh/Excel BigSeller, .claude/settings.json).
 - ĐÓNG lỗi tồn 10 ngày: c4e672a src/middleware/index.js tách `mail` khỏi settings trước khi đưa ra view. Đã kiểm diff.
@@ -60,11 +66,4 @@
 - Tháng 11 không chấm được: chưa có mục tiêu đặt trước, chưa có số đơn.
 - Tin: XK tôm 9T/2026 3,7 tỷ USD +11% (VOV 22/10); giá tôm nguyên liệu giảm 10–25% (giả thuyết).
 - Thêm phương án #3 đại lý cao cấp chọn lọc.
-
-## 2026-11-30 — báo cáo TUẦN
-- 5 commit: CRM, VietQR HDBank, 12 bài SEO, địa chỉ NPP Tân Kỳ Tân Quý, Search Console.
-- CRM nằm sau requireAdmin + CSRF: ổn. Rủi ro nhỏ: file CSV chưa chặn công thức (=, +, -, @).
-- Không có .env trong git (chỉ .env.example). Web chạy 0,9 s (thuysantim.com; sổ ghi .vn — cần thống nhất).
-- Nhãn đổi địa chỉ: phải khớp hồ sơ công bố, chưa kiểm được.
-- Phương án #1 online+CRM; hành động tuần: gọi lại 100% khách CRM.
 

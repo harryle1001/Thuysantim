@@ -20,7 +20,15 @@ Gốc so sánh = số thật tháng 12/2026 (anh gửi). Mục tiêu là giả t
 - Làm xong (nền tảng): CRM, VietQR HDBank, 12 bài SEO, Search Console, hotline 1900 252 667.
 - Thiếu: bảng giá vốn, số đơn thật, chọn SP combo, thống nhất tên miền .vn/.com.
 
-## Phương án doanh thu (xếp hạng 2026-12-01)
+## Phương án doanh thu (xếp hạng lại 2026-12-14)
+| # | Phương án | Ai trả | Ước tính/tháng (giả định) | Rủi ro | Bước đầu tuần này |
+|---|---|---|---|---|---|
+| 1 | Web + Zalo 0325 527 045 + CRM gọi lại | Nhà nuôi ao CNC | giả thuyết 10–15 đơn × 1,5 tr = 15–22 tr | chưa có số đơn gốc | gọi lại 100% khách CRM tồn, hỏi ngày thả vụ Tết |
+| 2 | Gian hàng Shopee chính hãng (ảnh studio, bìa shop đang làm 13/12) | Nhà nuôi nhỏ/vừa, mua lẻ | giả thuyết 20 đơn × 0,6 tr = 12 tr; phí sàn chưa tra | giá sàn ép biên; lệch giá với web/đại lý | lên 5 SP chủ lực, giá = giá web, ghi lượt xem/đơn 7 ngày |
+| 3 | Combo vụ nghịch/Tết (môi trường + vi sinh, có công bố) | Nhà nuôi, đại lý | giả thuyết +5–8 tr nếu 1/3 đơn mua combo | hứa công dụng quá TCCS; tồn kho sau Tết | anh chọn 3 SP có công bố; ghi ngày gỡ combo |
+- Hạ: đại lý cao cấp (chờ phân khúc Noben); NPP nước ngoài HOÃN (Indonesia đòi đăng ký nhà XK từ 3/2026 — áp cho thủy sản thực phẩm, chế phẩm cần tra KKP).
+
+## Phương án doanh thu (bản cũ 2026-12-01)
 | # | Phương án | Ai trả | Giá/biên | Chi phí | Ước tính/tháng (giả định) | Rủi ro | Bước đầu tuần này | Trạng thái |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Bán online + CRM gọi lại | Nhà nuôi CNC | giả thuyết biên 35–45% | giao hàng, giờ gọi | giả thuyết 10–15 đơn × 1,5 tr = 15–22 tr | ít người mua online; bỏ giỏ | gọi lại 100% khách CRM, ghi ngày thả giống | ƯU TIÊN |

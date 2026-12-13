@@ -1,6 +1,7 @@
 # Sổ kiến thức — Thủy sản Tím
 
 ## Bài học
+- 2026-12-14: Tuần này công sức dồn vào Shopee (bìa shop, ảnh thùng, ảnh studio) mà sổ chiến lược chưa có Shopee → chiến lược phải theo việc thật đang làm; mỗi kênh mới cần giá thống nhất với web để không phá giá đại lý.
 - 2026-12-13: Nội dung theo mùa (Noel) bật bằng cờ viết cứng (season: true) sẽ ở lại quá hạn. Duyệt nội dung mùa vụ phải ghi kèm NGÀY GỠ (hoặc điều kiện theo ngày); đợt kế là Tết âm lịch.
 
 - 2026-12-12: Chuyển hướng www→gốc an toàn khi đích lấy từ config.baseUrl, không từ header Host. Soát mọi redirect: đích phải cố định hoặc đường dẫn nội bộ, không ghép từ dữ liệu khách gửi.
@@ -24,6 +25,7 @@
 - 2026-12-03: Quy cách thùng có 2 nguồn (nhan/san-pham.json cho nhãn/Shopee, src/db/catalog-tim.json cho web). Sửa một nơi (16 chai/thùng, 03/12) mà quên nơi kia → web vẫn bán "Thùng 20 chai 12 tr". Mỗi lần đổi quy cách/giá phải grep cả hai file.
 
 ## Thị trường
+- 2026-12-14: XK tôm T11/2026 ~395,4 tr USD, chỉ +0,5%; 11T ~4,61 tỷ USD, +8% (vietnam.vn, kinhtemoitruong.vn, ngày đăng chưa rõ). VASEP dự báo tôm 2027 4,4 tỷ USD, đề xuất lịch thả theo nhu cầu XK (fili.vn, 22/11/2026). Giá tôm nguyên liệu, giá lẻ đối thủ: web không có → khảo sát tay.
 - 2026-12-01: XK tôm 9T/2026 3,7 tỷ USD, +11%; VASEP dự báo cả năm 5,1–5,2 tỷ USD (VOV, 22/10/2026). Mâu thuẫn số 10T ~4,21 tỷ bên dưới → dùng số VOV.
 - 2026-12-01: Thông tư 16/2026/TT-BNNMT (9/3/2026) quản lý giống, thức ăn, sản phẩm xử lý môi trường — chưa đọc nội dung. Dự thảo 10/2026 miễn công bố hợp quy cho thuốc thú y đã có GCN lưu hành (chưa kiểm chứng).
 - 2026-12-01: Giá tôm thẻ nguyên liệu miền Tây giảm 10–25% so với đầu năm (Tuổi Trẻ, 11/6/2026, giả thuyết).
