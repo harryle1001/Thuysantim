@@ -32,7 +32,7 @@ body{width:${W}px;height:${W}px;position:relative;overflow:hidden;font-family:BV
 .chat{position:absolute;right:68px;bottom:68px;font-size:16px;font-weight:700;letter-spacing:.16em;color:var(--tim)}
 </style><img class=bg src="${pathToFileURL(path.resolve(canh))}">
 <div class=col><div class=br>THỦY SẢN TÍM</div><div class=ten id=ten>${o.ten}</div><div class=phu>${o.phu}</div><div class=quy>${o.quy}</div></div>
-<div class=badge><b>GIẢM</b><i>${o.giam}%</i></div><div class=chat>CHAT VỚI SHOP ĐỂ ĐƯỢC TƯ VẤN</div>`;
+${o.giam ? `<div class=badge><b>GIẢM</b><i>${o.giam}%</i></div>` : ""}<div class=chat>CHAT VỚI SHOP ĐỂ ĐƯỢC TƯ VẤN</div>`;
 const tmp = path.resolve(ra + '.html');
 writeFileSync(tmp, html);
 const b = await chromium.launch({ args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist', '--allow-file-access-from-files'] });
