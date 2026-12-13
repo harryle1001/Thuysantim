@@ -49,7 +49,9 @@ def lam(ma):
     im = Image.open(os.path.join(SPT, ma + '.png')).convert('RGBA'); im = im.crop(im.getbbox())
     goi = im.width / im.height > 0.9          # gói (bao) hay chai
     # cụm 3 SP: giữa to & đứng trước, hai bên nhỏ hơn φ^-0.5 và lùi sau
-    hc = int(W * (0.43 if goi else 0.47)); hs = int(hc * 0.86)
+    hc = int(W * (0.43 if goi else 0.47))
+    if not goi: hc = min(hc, int(W * 0.20 * im.height / im.width))   # chai bè ngang thì thu nhỏ
+    hs = int(hc * 0.86)
     day_c = int(W * 0.835); day_s = int(W * 0.80)
     def rs(h): return im.resize((int(im.width * h / im.height), h), Image.LANCZOS)
     mid, side = rs(hc), rs(hs)
@@ -73,7 +75,7 @@ def lam(ma):
     y += int(hp * 1.3)
     s2 = f'{ten} · {qc}'; f2 = F(30); d.text(((W - d.textlength(s2, font=f2)) / 2, y), s2, font=f2, fill=(245, 236, 255))
     # huy hiệu tròn số lượng (góc phải trên cụm)
-    r = 82; cx, cy = W - 150, 410
+    r = 82; cx, cy = W - 140, 330
     d.ellipse([cx - r - 6, cy - r - 6, cx + r + 6, cy + r + 6], fill=(255, 255, 255))
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(92, 30, 150))
     fn = F(66); tw = d.textlength(str(sl), font=fn); d.text((cx - tw / 2, cy - 52), str(sl), font=fn, fill=(255, 255, 255))
