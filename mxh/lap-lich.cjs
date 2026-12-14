@@ -1,0 +1,23 @@
+const fs=require('fs');const S=require('E:/CLAUDE CODE/tim-clips-shopee/scripts.json');
+const by=Object.fromEntries((Array.isArray(S)?S:Object.values(S)).map(s=>[s.slug,s]));
+const fix=t=>(t||'').replace(/\{([^|}]+)\|[^}]+\}/g,'$1').replace(/<br>/g,' ');
+const X='E:/CLAUDE CODE/tim-clips-shopee/XUAT/';
+const files=fs.readdirSync(X).filter(f=>f.endsWith('.mp4')&&!/_san|_shopee/.test(f));
+const cam=['ben-bkc','vh-glubenco-pro','vh-dio-99','ben-copper-500','super-cut-alga'];
+const slugOf=f=>f.replace('ThuySanTim_','').replace(/_\d+s.*$/,'').toLowerCase();
+const clips=files.map(f=>({f,slug:slugOf(f)})).filter(c=>!cam.includes(c.slug)&&by[c.slug]);
+const tags='#thuysantim #nuoitom #aonuoi #tomthechantrang #nguoinuoitom';
+const cap=s=>`${fix(s.seg.h1)}\n\n${fix(s.seg.p1)} ${fix(s.seg.p2)}\n\n📞 Hotline 1900 252 667 · 🌐 thuysantim.vn\n${tags}`;
+const tip=s=>`💡 CÁCH DÙNG ${s.name} (${s.pack.toLowerCase()})\n\n• ${fix(s.seg.u1)}\n• ${fix(s.seg.u2)}\n• ${fix(s.seg.u3)}\n\nCần tư vấn theo ao của bà con, nhắn tin trang hoặc gọi 1900 252 667.\n${tags}`;
+const days=['T2 15/12','T3 16/12','T4 17/12','T5 18/12','T6 19/12','T7 20/12','CN 21/12'];
+const tt=clips.slice(0,14); const fbClip=[0,1,2,3,4,5,6].map(i=>tt[(i+9)%14]);
+const tipSp=Object.values(by).filter(s=>!cam.includes(s.slug)&&!fbClip.some(c=>c.slug===s.slug)).slice(0,7);
+let md=`# Lịch đăng tuần 1 — TIM AQUA (FB) + @thuysantim (TikTok)\n\nTất cả hẹn giờ bằng công cụ chính thức (Meta Business Suite, TikTok Studio). Anh duyệt từng dòng; dòng nào gạch thì bỏ.\nKhông đăng 5 hoá chất (BKC, Glubenco, DIO 99, Copper 500, Super Cut Alga).\n\n`;
+const rows=[];
+days.forEach((d,i)=>{
+  const t1=tipSp[i], c1=fbClip[i], k1=tt[i*2], k2=tt[i*2+1];
+  md+=`## ${d}\n\n**FB 11:00 · bài mẹo + ảnh ${t1.name}**\n\n${tip(t1)}\n\n**FB 19:00 · clip ${by[c1.slug].name}** (\`${c1.f}\`)\n\n${cap(by[c1.slug])}\n\n**TikTok 12:00 · clip ${by[k1.slug].name}** (\`${k1.f}\`)\n\n${cap(by[k1.slug])}\n\n**TikTok 20:00 · clip ${by[k2.slug].name}** (\`${k2.f}\`)\n\n${cap(by[k2.slug])}\n\n---\n\n`;
+  rows.push({ngay:d,fb11:{sp:t1.slug,text:tip(t1)},fb19:{clip:X+c1.f,text:cap(by[c1.slug])},tt12:{clip:X+k1.f,text:cap(by[k1.slug])},tt20:{clip:X+k2.f,text:cap(by[k2.slug])}});
+});
+fs.writeFileSync('tuan-1/LICH-TUAN-1.md',md);fs.writeFileSync('tuan-1/lich.json',JSON.stringify(rows,null,1));
+console.log('tt clips',tt.length,'tips',tipSp.map(s=>s.slug).join(','));
