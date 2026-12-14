@@ -9,4 +9,11 @@
 - Không có .env trong git (chỉ .env.example). Web chạy 0,9 s (thuysantim.com; sổ ghi .vn — cần thống nhất).
 - Nhãn đổi địa chỉ: phải khớp hồ sơ công bố, chưa kiểm được.
 - Phương án #1 online+CRM; hành động tuần: gọi lại 100% khách CRM.
+
+## 2026-12-01 — báo cáo THÁNG
+- 0 commit mới; 2 thay đổi chưa commit của chủ (không đụng). Web chạy 1,2 s.
+- Viết lại định hướng 12 tháng + 3 mục tiêu Q1/2027 trong chien-luoc.md.
+- Tháng 11 không chấm được: chưa có mục tiêu đặt trước, chưa có số đơn.
+- Tin: XK tôm 9T/2026 3,7 tỷ USD +11% (VOV 22/10); giá tôm nguyên liệu giảm 10–25% (giả thuyết).
+- Thêm phương án #3 đại lý cao cấp chọn lọc.
 

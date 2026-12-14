@@ -2,6 +2,13 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-15 — báo cáo NGÀY
+- 4 commit "Tự lưu" 14/12: 12 ảnh thùng Shopee (flow-in/out); lịch MXH FB+TikTok tuần 1 (mxh/lap-lich.cjs, LICH-TUAN-1.md), lịch tháng (lich-thang.json), lich-fb-anh.json.
+- Soát: không .env/khóa/token trong git; script lịch đã loại 5 hoá chất; caption lấy từ scripts.json, không thấy chữ "trị/khỏi/100%". Chỉ tiếng Việt.
+- CẦN SỬA: LICH-TUAN-1 ghi "T2 15/12 … CN 21/12" nhưng 15/12/2026 là Thứ Ba → nhãn thứ lệch 1 ngày (đúng: T3 15/12 … T2 21/12).
+- Tồn: home.ejs:34 `season: true` → ảnh Noel sau 25/12; hạn gỡ 26/12 (còn 11 ngày).
+- Web chạy 2,2 s (chậm lại từ 1,0 s). 0 thay đổi chưa commit.
+
 ## 2026-12-14 — báo cáo TUẦN
 - 8 commit: #23 Zalo 0325 527 045 (thanh trên, chân trang, liên hệ, chính sách; dùng c.zalo thay c.phone — đúng); 88c1e2e ảnh studio không nhãn giảm giá; 6 "Tự lưu" = Shopee (bìa/banner shop, ghép ảnh thùng), .codex/hooks.json.
 - Soát: không .env/khóa trong git (hooks.json sạch). Chính sách chỉ tiếng Việt.
@@ -59,11 +66,4 @@
 - Rủi ro: commonLocals vẫn đưa cả `settings.mail` (mật khẩu) vào mọi trang; hiện không view nào in ra → chưa lộ, nhưng nên lọc như trang lỗi.
 - Mật khẩu lưu thô trong DB: ai đọc được DB/backup là có quyền gửi mail.
 - Web chạy 1,1 s. 8 thay đổi chưa commit của chủ (không đụng).
-
-## 2026-12-01 — báo cáo THÁNG
-- 0 commit mới; 2 thay đổi chưa commit của chủ (không đụng). Web chạy 1,2 s.
-- Viết lại định hướng 12 tháng + 3 mục tiêu Q1/2027 trong chien-luoc.md.
-- Tháng 11 không chấm được: chưa có mục tiêu đặt trước, chưa có số đơn.
-- Tin: XK tôm 9T/2026 3,7 tỷ USD +11% (VOV 22/10); giá tôm nguyên liệu giảm 10–25% (giả thuyết).
-- Thêm phương án #3 đại lý cao cấp chọn lọc.
 
