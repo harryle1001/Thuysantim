@@ -16,4 +16,11 @@
 - Tháng 11 không chấm được: chưa có mục tiêu đặt trước, chưa có số đơn.
 - Tin: XK tôm 9T/2026 3,7 tỷ USD +11% (VOV 22/10); giá tôm nguyên liệu giảm 10–25% (giả thuyết).
 - Thêm phương án #3 đại lý cao cấp chọn lọc.
+
+## 2026-12-02 — báo cáo NGÀY
+- 1 commit 7d61581: email đơn hàng/form liên hệ luôn về thuysantim@gmail.com; cài Gmail + mật khẩu ứng dụng trong Quản trị, nút gửi thử.
+- Soát: form sau CSRF, ô mật khẩu không hiện lại (để trống = giữ), email khách đã escapeHtml. Không có .env trong git.
+- Rủi ro: commonLocals vẫn đưa cả `settings.mail` (mật khẩu) vào mọi trang; hiện không view nào in ra → chưa lộ, nhưng nên lọc như trang lỗi.
+- Mật khẩu lưu thô trong DB: ai đọc được DB/backup là có quyền gửi mail.
+- Web chạy 1,1 s. 8 thay đổi chưa commit của chủ (không đụng).
 

@@ -2,6 +2,13 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-16 — báo cáo NGÀY
+- 11 commit 15/12: file xác thực Zalo public/zalo_verifier…html (chỉ thẻ meta, vô hại); bộ logo LOGO-TIM (SVG/PNG/PDF); banner Shopee/TikTok/Lazada; caption2.cjs + lich-thang-v2.json (web .com); Zalo OA 10 bài + đợt 2 59 bài (19/12 → 17/01).
+- Soát: không .env/token/secret trong git (mxh, public, LOGO-TIM sạch). tao.cjs có bộ lọc từ cấm + loại hoá chất → caption không "trị/thuốc". Chỉ tiếng Việt.
+- CẦN SỬA nhẹ: dot2/tao.cjs đọc zalo-sp.json từ scratchpad tạm ngoài repo → không chạy lại được; vài ảnh bài trùng nhau (bai101=107=133).
+- Tồn: home.ejs:34 `season: true` → gỡ ảnh Noel hạn 26/12 (còn 10 ngày). LICH-TUAN-1 lệch nhãn thứ (15/12).
+- Web thuysantim.com chạy 2,1 s. 0 thay đổi chưa commit.
+
 ## 2026-12-15 — báo cáo NGÀY
 - 4 commit "Tự lưu" 14/12: 12 ảnh thùng Shopee (flow-in/out); lịch MXH FB+TikTok tuần 1 (mxh/lap-lich.cjs, LICH-TUAN-1.md), lịch tháng (lich-thang.json), lich-fb-anh.json.
 - Soát: không .env/khóa/token trong git; script lịch đã loại 5 hoá chất; caption lấy từ scripts.json, không thấy chữ "trị/khỏi/100%". Chỉ tiếng Việt.
@@ -59,11 +66,4 @@
 - Bộ giải pháp: giá = tổng giá lẻ từ DB, thêm giỏ qua POST có CSRF chung — ổn. EN/ZH "reduces stress" rộng hơn VI "giảm sốc khi thời tiết thay đổi" (nhỏ).
 - Nhãn ảnh thư viện chỉ có tiếng Việt (hiện cả ở trang EN/ZH). seo.js có danh sách từ cấm quảng cáo chữa bệnh — tốt.
 - Không có .env, gia-noi-bo.json trong git. Web chạy 1,9 s (chậm hơn 1,1 s hôm qua).
-
-## 2026-12-02 — báo cáo NGÀY
-- 1 commit 7d61581: email đơn hàng/form liên hệ luôn về thuysantim@gmail.com; cài Gmail + mật khẩu ứng dụng trong Quản trị, nút gửi thử.
-- Soát: form sau CSRF, ô mật khẩu không hiện lại (để trống = giữ), email khách đã escapeHtml. Không có .env trong git.
-- Rủi ro: commonLocals vẫn đưa cả `settings.mail` (mật khẩu) vào mọi trang; hiện không view nào in ra → chưa lộ, nhưng nên lọc như trang lỗi.
-- Mật khẩu lưu thô trong DB: ai đọc được DB/backup là có quyền gửi mail.
-- Web chạy 1,1 s. 8 thay đổi chưa commit của chủ (không đụng).
 
