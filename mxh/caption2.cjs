@@ -37,7 +37,7 @@ L.forEach((e, i) => {
     '✅ Công dụng:', ...fi.cd.map(x => '• ' + x), '',
     '📋 Cách dùng:', ...fi.hd.map(x => '• ' + x), '',
     '🛒 Mua online:', 'Shopee: ' + fi.shopee, 'TikTok Shop: https://www.tiktok.com/@thuysantim', '',
-    '🌐 Website: thuysantim.vn', '📞 Hotline: 1900 252 667', '💬 Zalo: 0325 527 045', '',
+    '🌐 Website: thuysantim.com', '📞 Hotline: 1900 252 667', '💬 Zalo: 0325 527 045', '',
     f.tags].join('\n');
   const t = tach(e.tt.text), ti = info(e.tt.ten);
   const tt = [t.body, '',
