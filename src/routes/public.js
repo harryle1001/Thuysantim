@@ -231,7 +231,8 @@ router.get('/policies/:slug', (req, res, next) => {
     link: (p) => res.locals.url(p),
   });
   const article = analyzeArticle(md, { render: res.locals.md });
-  seo(res, `${current.title} | Thủy Sản Tím`, current.lead);
+  const tail = { vi: ' Thủy Sản Tím, hotline 1900 252 667.', en: ' Thuy San Tim, hotline 1900 252 667.', zh: ' Thuy San Tim，热线 1900 252 667。' }[L] || '';
+  seo(res, `${current.title} | Thủy Sản Tím`, (current.lead + tail).slice(0, 160));
   res.render('pages/policy', { page: 'policies', policy: current, policies: all, article, effective: policies.EFFECTIVE });
 });
 

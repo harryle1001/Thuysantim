@@ -18,7 +18,7 @@ const pages = {
   'xu-ly-khi-doc-day-ao': {
     vi: {
       title: 'Xử lý khí độc NH₃, H₂S & đáy ao nuôi tôm | Thủy Sản Tím',
-      description: 'Tôm nổi đầu, đáy ao bùn đen, nước hôi? Bộ 3 VH-YUCCA C, CLEAR 12H, ROVAZYME hấp thu khí độc, phân hủy mùn bã đáy ao. Kỹ thuật viên tư vấn liều miễn phí, giao tận ao.',
+      description: 'Tôm nổi đầu, đáy ao bùn đen, nước hôi? Bộ 3 VH-YUCCA C, CLEAR 12H, ROVAZYME hấp thu khí độc, phân hủy mùn bã đáy ao. Tư vấn liều miễn phí.',
       campaign: 'Khí độc & đáy ao',
       theme: 'hoang-hon',
       hero: {
@@ -92,7 +92,7 @@ const pages = {
   'gan-khoe-ruot-day-vo-cung': {
     vi: {
       title: 'Bổ gan, men tiêu hóa, khoáng cho tôm: gan khỏe, ruột đầy | Thủy Sản Tím',
-      description: 'Gan tụy nhạt màu, phân lỏng, tôm mềm vỏ? Bộ 3 LIVER - MAX, BIOTIC 99, MIX 79 bồi bổ gan, bổ sung lợi khuẩn, khoáng tạt ao. Kỹ thuật viên tư vấn liều miễn phí, giao tận ao.',
+      description: 'Gan tụy nhạt màu, phân lỏng, tôm mềm vỏ? Bộ 3 LIVER - MAX, BIOTIC 99, MIX 79 bồi bổ gan, bổ sung lợi khuẩn, khoáng tạt ao. Tư vấn liều miễn phí.',
       campaign: 'Gan ruột & vỏ',
       theme: 'hoang-hon',
       hero: {
