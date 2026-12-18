@@ -17,8 +17,21 @@ const router = express.Router({ mergeParams: true });
 
 const formLimiter = rateLimit({ windowMs: 15 * 60 * 1000, limit: 20, standardHeaders: 'draft-7', legacyHeaders: false });
 
+// Thẻ <title> tối đa ~65 ký tự (Google cắt phần dư): bỏ đuôi thương hiệu, rồi cắt ở dấu ':' '?' '–' gần nhất, cuối cùng cắt theo từ. H1 trên trang giữ nguyên.
+const TITLE_MAX = 65;
+const shortTitle = (t) => {
+  t = String(t || '').trim();
+  if (t.length <= TITLE_MAX) return t;
+  const brand = ' | Thủy Sản Tím';
+  if (t.endsWith(brand)) { t = t.slice(0, -brand.length); if (t.length <= TITLE_MAX) return t; }
+  const cut = [...t.slice(0, TITLE_MAX + 1).matchAll(/[:?：]|\s[–—-]\s/g)].map((m) => m.index + (m[0] === '?' ? 1 : 0)).filter((i) => i >= 34).pop();
+  if (cut) return t.slice(0, cut).trim();
+  const soft = [...t.slice(0, TITLE_MAX + 1).matchAll(/,\s|\s\(/g)].map((m) => m.index).filter((i) => i >= 34).pop();
+  if (soft) return t.slice(0, soft).trim();
+  return t.slice(0, TITLE_MAX + 1).replace(/\s+\S*$/, '').replace(/[,;(–—-]\s*$/, '').trim();
+};
 const seo = (res, title, description, extra = {}) => {
-  res.locals.seo = { title, description, ...extra };
+  res.locals.seo = { title: shortTitle(title), description, ...extra };
 };
 // Bản tiếng Việt dùng tiêu đề/mô tả đã tối ưu từ khóa (src/content/seo.js) khi có.
 const seoKw = (res, kw, title, description, extra = {}) => (kw ? seo(res, kw.t, kw.d, { keywords: [kw.kw].concat(kw.kw2 || []), ...extra }) : seo(res, title, description, extra));
@@ -146,7 +159,7 @@ router.get('/diseases/:slug', async (req, res, next) => {
   const extraSlugs = Object.keys(SEO.products).filter((s) => (SEO.products[s].diseases || []).includes(row.slug));
   const [prods0, all, extra] = await Promise.all([M.products.byIds(disease.productIdList), M.diseases.all(), Promise.all(extraSlugs.map((s) => M.products.bySlug(s)))]);
   const prods = prods0.concat(extra.filter((p) => p && !prods0.some((q) => q.id === p.id)));
-  const dTitle = { vi: `${disease.title}: dấu hiệu, nguyên nhân và cách phòng trị`, en: `${disease.title}: signs, causes and prevention`, zh: `${disease.title}：症状、病因与防治` }[L];
+  const dTitle = [{ vi: `${disease.title}: dấu hiệu, nguyên nhân, cách phòng`, en: `${disease.title}: signs, causes and prevention`, zh: `${disease.title}：症状、病因与防治` }[L], { vi: `${disease.title}: dấu hiệu và cách phòng`, en: `${disease.title}: signs and prevention`, zh: `${disease.title}：症状与防治` }[L]].find((x) => x.length <= TITLE_MAX) || disease.title;
   seoKw(res, SEO.disease(row.slug, L), `${dTitle} | Thủy Sản Tím`, `${disease.pathogenText}. ${disease.symptomsText}`.replace(/\s+/g, ' ').slice(0, 165));
   res.render('pages/disease', {
     page: 'diseases',
