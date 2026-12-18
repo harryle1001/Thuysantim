@@ -2,6 +2,16 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-19 — báo cáo NGÀY
+- 8 commit mới: SEO team 5 vai; bỏ “trị” khỏi tiêu đề bệnh VI; rút title; mô tả SEO; ảnh Noel tự tắt sau 25/12; lịch tuần tính thứ từ Date; nguồn Zalo chuyển vào repo.
+- Soát: title bệnh VI/EN không còn hứa “trị”; bộ lọc nội dung Zalo có cổng từ cấm; lịch tuần sửa đúng ngày; không thấy thay đổi thanh toán, giỏ hàng hay form khách trong các commit này.
+- CẦN SỬA: `src/routes/public.js:166` bản ZH vẫn dùng “防治” (phòng và trị), rộng nghĩa hơn VI “cách phòng”; cần đổi sang nghĩa chỉ phòng hoặc xác nhận lại hồ sơ trước khi sửa.
+- CẦN SỬA: `mxh/zalo-oa-bai/zalo-sp.json` có 5 mục `ok: true` nhưng vẫn có `hits` từ cấm; không được dùng làm nội dung đăng cho tới khi bộ lọc chặn/đánh dấu nhất quán.
+- Rủi ro hồ sơ: nguồn Zalo chứa các câu như “cấp cứu”, “chống sốc”, “tăng đề kháng”; cần đối chiếu TCCS trước khi đăng, không tự kết luận đạt.
+- SEO team mới chỉ là cấu hình agent, chưa có số đo Search Console/audit; chưa đánh giá hiệu quả doanh thu.
+- Web thuysantim.com chạy 0,4 s theo kiểm tra có sẵn; working tree trước khi ghi sổ không có thay đổi của chủ.
+- Hôm nay: giữ bản EN/ZH theo nghĩa VI; chặn các bản ghi `hits`; giao người phụ trách đối chiếu TCCS trước lịch Zalo tiếp theo.
+
 ## 2026-12-16 — báo cáo NGÀY
 - 11 commit 15/12: file xác thực Zalo public/zalo_verifier…html (chỉ thẻ meta, vô hại); bộ logo LOGO-TIM (SVG/PNG/PDF); banner Shopee/TikTok/Lazada; caption2.cjs + lich-thang-v2.json (web .com); Zalo OA 10 bài + đợt 2 59 bài (19/12 → 17/01).
 - Soát: không .env/token/secret trong git (mxh, public, LOGO-TIM sạch). tao.cjs có bộ lọc từ cấm + loại hoá chất → caption không "trị/thuốc". Chỉ tiếng Việt.
@@ -59,11 +69,4 @@
 - Soát dịch 19 sp: liều, số đăng ký, TCCS giữ nguyên; công dụng nhìn chung cùng nghĩa. Nhỏ: EN bỏ "Giúp" ở BEN BKC, VH-DIO 99 ("Reduces…").
 - CẦN SỬA (còn từ 03/12): catalog-tim.json vẫn 10 biến thể "Thùng 20 chai" (chủ chốt 16) → nay hiện thêm "Case of 20 bottles"/"每箱20瓶".
 - Không có .env trong git. Web chạy 2,0 s (chậm dần: 0,9 → 1,9 → 2,0).
-
-## 2026-12-03 — báo cáo NGÀY
-- 20 commit: web-4 (thư viện 6 ảnh, 3 bộ giải pháp, nhãn COD, thanh Gọi/Zalo mobile), SEO tiếng Việt, kiểm định 60 bài + 5 bệnh, sửa e2e CI.
-- CẦN SỬA: chủ xác nhận 16 chai/thùng (san-pham.json) nhưng web catalog-tim.json còn 10 biến thể "Thùng 20 chai" (vd BEN BKC 12 tr) → sai số lượng/giá khi khách mua thùng. DB thật chưa kiểm.
-- Bộ giải pháp: giá = tổng giá lẻ từ DB, thêm giỏ qua POST có CSRF chung — ổn. EN/ZH "reduces stress" rộng hơn VI "giảm sốc khi thời tiết thay đổi" (nhỏ).
-- Nhãn ảnh thư viện chỉ có tiếng Việt (hiện cả ở trang EN/ZH). seo.js có danh sách từ cấm quảng cáo chữa bệnh — tốt.
-- Không có .env, gia-noi-bo.json trong git. Web chạy 1,9 s (chậm hơn 1,1 s hôm qua).
 
