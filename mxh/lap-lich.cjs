@@ -9,7 +9,7 @@ const clips=files.map(f=>({f,slug:slugOf(f)})).filter(c=>!cam.includes(c.slug)&&
 const tags='#thuysantim #nuoitom #aonuoi #tomthechantrang #nguoinuoitom';
 const cap=s=>`${fix(s.seg.h1)}\n\n${fix(s.seg.p1)} ${fix(s.seg.p2)}\n\n📞 Hotline 1900 252 667 · 🌐 thuysantim.vn\n${tags}`;
 const tip=s=>`💡 CÁCH DÙNG ${s.name} (${s.pack.toLowerCase()})\n\n• ${fix(s.seg.u1)}\n• ${fix(s.seg.u2)}\n• ${fix(s.seg.u3)}\n\nCần tư vấn theo ao của bà con, nhắn tin trang hoặc gọi 1900 252 667.\n${tags}`;
-const days=['T2 15/12','T3 16/12','T4 17/12','T5 18/12','T6 19/12','T7 20/12','CN 21/12'];
+const days=Array.from({length:7},(_,i)=>{const t=new Date(2026,11,15+i);return (['CN','T2','T3','T4','T5','T6','T7'][t.getDay()])+' '+String(t.getDate()).padStart(2,'0')+'/'+String(t.getMonth()+1).padStart(2,'0');});
 const tt=clips.slice(0,14); const fbClip=[0,1,2,3,4,5,6].map(i=>tt[(i+9)%14]);
 const tipSp=Object.values(by).filter(s=>!cam.includes(s.slug)&&!fbClip.some(c=>c.slug===s.slug)).slice(0,7);
 let md=`# Lịch đăng tuần 1 — TIM AQUA (FB) + @thuysantim (TikTok)\n\nTất cả hẹn giờ bằng công cụ chính thức (Meta Business Suite, TikTok Studio). Anh duyệt từng dòng; dòng nào gạch thì bỏ.\nKhông đăng 5 hoá chất (BKC, Glubenco, DIO 99, Copper 500, Super Cut Alga).\n\n`;

@@ -1,6 +1,6 @@
 <article class="pcard" style="--c: <%= p.color %>">
   <a class="pcard__media" href="<%= url('/products/' + p.slug) %>" tabindex="-1" aria-hidden="true">
-<% const xmas = (typeof season !== 'undefined' && season && p.shopGallery && p.shopGallery[0] && /giang-sinh/.test(p.shopGallery[0].src)) ? p.shopGallery[0].src : ''; %>
+<% const _xm = new Date(); const _xmasOn = _xm.getMonth() === 10 || (_xm.getMonth() === 11 && _xm.getDate() <= 25); const xmas = (typeof season !== 'undefined' && season && _xmasOn && p.shopGallery && p.shopGallery[0] && /giang-sinh/.test(p.shopGallery[0].src)) ? p.shopGallery[0].src : ''; %>
     <% if (xmas) { %><img src="<%= xmas %>" srcset="<%= xmas.replace('-800.webp', '-400.webp') %> 400w, <%= xmas %> 800w" sizes="(min-width: 1100px) 280px, (min-width: 700px) 30vw, 46vw" alt="<%= p.title %>" <%- (typeof eager !== 'undefined' && eager) ? (eager === 'high' ? 'fetchpriority="high"' : '') : 'loading="lazy" decoding="async"' %> width="600" height="600"><% } else { %>
     <img src="<%= p.imageSrc %>"<% if (p.imageSet) { %> srcset="<%= p.imageSet %>" sizes="(min-width: 1100px) 280px, (min-width: 700px) 30vw, 46vw"<% } %> alt="<%= p.title %>" <%- (typeof eager !== 'undefined' && eager) ? (eager === 'high' ? 'fetchpriority="high"' : '') : 'loading="lazy" decoding="async"' %> width="600" height="600"><% } %>
     <% if (p.badge) { %><span class="pill pill--<%= p.badge %>"><%= t('product.badges.' + p.badge) %></span><% } %>

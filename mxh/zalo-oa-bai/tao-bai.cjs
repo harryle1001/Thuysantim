@@ -1,6 +1,6 @@
-// Tạo 9 bài OA Tím (bai02..bai10) từ zalo-sp.json: ảnh bìa 16:9 + nội dung
+﻿// Tạo 9 bài OA Tím (bai02..bai10) từ zalo-sp.json: ảnh bìa 16:9 + nội dung
 const fs=require('fs'); const {execFileSync}=require('child_process');
-const d=require('E:/apps-data/temp/claude/s/671176524030/scratchpad/zalo-sp.json');
+const d=require('./zalo-sp.json');
 const ds=[['clear-12h','Đáy ao sạch, nước ổn định với CLEAR 12H'],['mix-79','Tôm lột xác đều, vỏ cứng với khoáng MIX 79'],['vita-c-tat-new','Thời tiết thất thường? Có VITA C TAT NEW giúp tôm giảm stress'],
 ['nb-biobest','Đường ruột tôm cá khỏe với lợi khuẩn NB BIOBEST'],['vh-yucca-c','Giảm khí độc NH3 trong ao với VH-YUCCA C'],['amin-care','Tôm cá ham ăn, mau lớn với AMIN CARE'],
 ['vh-liver-pro','Gan tụy tôm khỏe, màu gan đẹp với VH-LIVER PRO'],['edta-99','Làm mềm nước, giải độc phèn với EDTA 99'],['vh-canci-milk','Bổ sung canxi, kali giúp tôm cứng vỏ với VH-CANCI MILK']];

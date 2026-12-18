@@ -1,5 +1,5 @@
-const fs=require('fs'); const {execFileSync}=require('child_process');
-const d=require('E:/apps-data/temp/claude/s/671176524030/scratchpad/zalo-sp.json');
+﻿const fs=require('fs'); const {execFileSync}=require('child_process');
+const d=require('../zalo-sp.json');
 const S='E:/CLAUDE CODE/Thuysantim/shopee/xuat/shopee/5-anh-san-pham/sp-', T='E:/CLAUDE CODE/Thuysantim/BANNER-TIM/5-Anh-si-mua-thung/';
 const cam=/thuốc|\btrị\b|kháng sinh|diệt|phòng bệnh|cắt tảo|tảo độc|phục hồi/i;
 const CTA=['📞 Nhắn OA hoặc gọi 1900 252 667 để kỹ thuật viên tư vấn theo ao.','🎁 Mã TIM15 giảm 15% đơn từ 100.000đ.'];

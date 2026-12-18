@@ -3,7 +3,7 @@
 Tất cả hẹn giờ bằng công cụ chính thức (Meta Business Suite, TikTok Studio). Anh duyệt từng dòng; dòng nào gạch thì bỏ.
 Không đăng 5 hoá chất (BKC, Glubenco, DIO 99, Copper 500, Super Cut Alga).
 
-## T2 15/12
+## T3 15/12
 
 **FB 11:00 · bài mẹo + ảnh BIOTIC 99**
 
@@ -45,7 +45,7 @@ AQUA SQUICK của Thủy Sản Tím, chứa Glutaraldehyde 15%, giúp sát trùn
 
 ---
 
-## T3 16/12
+## T4 16/12
 
 **FB 11:00 · bài mẹo + ảnh CLEAR 12H**
 
@@ -87,7 +87,7 @@ CLEAR 12H của Thủy Sản Tím, ba chủng vi sinh, phân hủy mùn bã, th�
 
 ---
 
-## T4 17/12
+## T5 17/12
 
 **FB 11:00 · bài mẹo + ảnh DAVI CID LIQUID**
 
@@ -129,7 +129,7 @@ EDTA 99 của Thủy Sản Tím, giải độc phèn, kim loại nặng, làm m�
 
 ---
 
-## T5 18/12
+## T6 18/12
 
 **FB 11:00 · bài mẹo + ảnh EDTA 99**
 
@@ -171,7 +171,7 @@ MIX 79 của Thủy Sản Tím, khoáng tạt ao có can xi, phốt pho, ma giê
 
 ---
 
-## T6 19/12
+## T7 19/12
 
 **FB 11:00 · bài mẹo + ảnh LIVER - MAX**
 
@@ -213,7 +213,7 @@ PROZYM của Thủy Sản Tím, men tiêu hóa a mi lây và prô tê ây, giúp
 
 ---
 
-## T7 20/12
+## CN 20/12
 
 **FB 11:00 · bài mẹo + ảnh MIX 79**
 
@@ -255,7 +255,7 @@ VH-CANCI MILK của Thủy Sản Tím, bổ sung can xi và ka li vào thức ă
 
 ---
 
-## CN 21/12
+## T2 21/12
 
 **FB 11:00 · bài mẹo + ảnh NB BIOBEST**
 
