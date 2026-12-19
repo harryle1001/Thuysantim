@@ -1,6 +1,7 @@
 # Sổ kiến thức — Thủy sản Tím
 
 ## Bài học
+- 2026-12-20: Commit chỉ đổi sổ giám đốc không phải là bằng chứng web đã an toàn; vẫn phải ghi rõ phạm vi soát (thanh toán, giỏ hàng, form, dữ liệu khách, khóa bí mật) và giữ các lỗi nội dung/TCCS tồn ở đầu báo cáo.
 - 2026-12-19: Khi bỏ một từ nhạy cảm khỏi bản Việt, phải soát lại EN/ZH cùng trường dữ liệu: tiêu đề bệnh VI đã bỏ “trị” nhưng ZH vẫn dùng 防治 (phòng và trị). Cổng kiểm tra cần so sánh nghĩa đa ngôn ngữ, không chỉ tìm từ cấm tiếng Việt.
 - 2026-12-14: Tuần này công sức dồn vào Shopee (bìa shop, ảnh thùng, ảnh studio) mà sổ chiến lược chưa có Shopee → chiến lược phải theo việc thật đang làm; mỗi kênh mới cần giá thống nhất với web để không phá giá đại lý.
 - 2026-12-13: Nội dung theo mùa (Noel) bật bằng cờ viết cứng (season: true) sẽ ở lại quá hạn. Duyệt nội dung mùa vụ phải ghi kèm NGÀY GỠ (hoặc điều kiện theo ngày); đợt kế là Tết âm lịch.

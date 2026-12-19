@@ -2,6 +2,15 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-20 — báo cáo NGÀY
+- 1 commit mới `7b9728d` chỉ cập nhật sổ giám đốc (`kien-thuc.md`, `tinh-trang-cu.md`, `tinh-trang.md`); không có code/nội dung web mới để soát.
+- Web thuysantim.com/vi vẫn chạy; kiểm tra có sẵn ghi 1,9 s. Working tree trước khi ghi sổ: 0 thay đổi của chủ, không đụng.
+- Không phát hiện thay đổi mới về thanh toán, giỏ hàng, form khách, dữ liệu lộ ra trang hoặc khóa bí mật trong commit này.
+- CẦN SỬA còn tồn: `src/routes/public.js:166` bản ZH dùng “防治”, rộng nghĩa hơn VI “cách phòng”; cần xác nhận hồ sơ trước khi sửa.
+- CẦN SỬA còn tồn: `mxh/zalo-oa-bai/zalo-sp.json` có mục `ok: true` nhưng vẫn có `hits` từ cấm; chưa được dùng để đăng.
+- Rủi ro: nội dung Zalo có “cấp cứu”, “chống sốc”, “tăng đề kháng”; phải đối chiếu TCCS, không tự kết luận đạt.
+- Hôm nay: giữ EN/ZH cùng nghĩa VI; giao đối chiếu TCCS và sửa cổng `ok`/`hits` trước lịch Zalo tiếp theo.
+
 ## 2026-12-19 — báo cáo NGÀY
 - 8 commit mới: SEO team 5 vai; bỏ “trị” khỏi tiêu đề bệnh VI; rút title; mô tả SEO; ảnh Noel tự tắt sau 25/12; lịch tuần tính thứ từ Date; nguồn Zalo chuyển vào repo.
 - Soát: title bệnh VI/EN không còn hứa “trị”; bộ lọc nội dung Zalo có cổng từ cấm; lịch tuần sửa đúng ngày; không thấy thay đổi thanh toán, giỏ hàng hay form khách trong các commit này.
@@ -63,10 +72,4 @@
 - CẦN SỬA (tồn ngày thứ 3): catalog-tim.json còn 10 biến thể "Thùng 20 chai" (chủ chốt 16), hiện ở cả VI/EN/ZH → sai số lượng/giá khi khách mua thùng.
 - Còn tồn: commonLocals đưa settings.mail ra mọi trang (chưa lộ); EN bỏ "Giúp" ở BEN BKC, VH-DIO 99.
 - Không có .env trong git. Web chạy 1,4 s (nhanh lại từ 2,0 s). 0 thay đổi chưa commit.
-
-## 2026-12-04 — báo cáo NGÀY
-- 5 commit: dịch EN/ZH 19 sản phẩm (catalog-tim-i18n.json) + 13 bệnh tiếng Trung; Zalo 0325527045; tên "Thuy San Tim Company Limited"; quy cách dịch theo ngôn ngữ; 4 ảnh bìa + mở rộng 2 bài.
-- Soát dịch 19 sp: liều, số đăng ký, TCCS giữ nguyên; công dụng nhìn chung cùng nghĩa. Nhỏ: EN bỏ "Giúp" ở BEN BKC, VH-DIO 99 ("Reduces…").
-- CẦN SỬA (còn từ 03/12): catalog-tim.json vẫn 10 biến thể "Thùng 20 chai" (chủ chốt 16) → nay hiện thêm "Case of 20 bottles"/"每箱20瓶".
-- Không có .env trong git. Web chạy 2,0 s (chậm dần: 0,9 → 1,9 → 2,0).
 

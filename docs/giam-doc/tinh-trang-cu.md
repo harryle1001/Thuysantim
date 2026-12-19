@@ -30,4 +30,10 @@
 - Bộ giải pháp: giá = tổng giá lẻ từ DB, thêm giỏ qua POST có CSRF chung — ổn. EN/ZH "reduces stress" rộng hơn VI "giảm sốc khi thời tiết thay đổi" (nhỏ).
 - Nhãn ảnh thư viện chỉ có tiếng Việt (hiện cả ở trang EN/ZH). seo.js có danh sách từ cấm quảng cáo chữa bệnh — tốt.
 - Không có .env, gia-noi-bo.json trong git. Web chạy 1,9 s (chậm hơn 1,1 s hôm qua).
+
+## 2026-12-04 — báo cáo NGÀY
+- 5 commit: dịch EN/ZH 19 sản phẩm (catalog-tim-i18n.json) + 13 bệnh tiếng Trung; Zalo 0325527045; tên "Thuy San Tim Company Limited"; quy cách dịch theo ngôn ngữ; 4 ảnh bìa + mở rộng 2 bài.
+- Soát dịch 19 sp: liều, số đăng ký, TCCS giữ nguyên; công dụng nhìn chung cùng nghĩa. Nhỏ: EN bỏ "Giúp" ở BEN BKC, VH-DIO 99 ("Reduces…").
+- CẦN SỬA (còn từ 03/12): catalog-tim.json vẫn 10 biến thể "Thùng 20 chai" (chủ chốt 16) → nay hiện thêm "Case of 20 bottles"/"每箱20瓶".
+- Không có .env trong git. Web chạy 2,0 s (chậm dần: 0,9 → 1,9 → 2,0).
 
