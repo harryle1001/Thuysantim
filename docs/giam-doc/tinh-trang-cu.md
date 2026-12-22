@@ -36,4 +36,10 @@
 - Soát dịch 19 sp: liều, số đăng ký, TCCS giữ nguyên; công dụng nhìn chung cùng nghĩa. Nhỏ: EN bỏ "Giúp" ở BEN BKC, VH-DIO 99 ("Reduces…").
 - CẦN SỬA (còn từ 03/12): catalog-tim.json vẫn 10 biến thể "Thùng 20 chai" (chủ chốt 16) → nay hiện thêm "Case of 20 bottles"/"每箱20瓶".
 - Không có .env trong git. Web chạy 2,0 s (chậm dần: 0,9 → 1,9 → 2,0).
+
+## 2026-12-05 — báo cáo NGÀY
+- 1 commit 3e3e1e5 "Tự lưu": chỉ sổ giám đốc (kien-thuc, tinh-trang) → không có thay đổi web/code để soát.
+- CẦN SỬA (tồn ngày thứ 3): catalog-tim.json còn 10 biến thể "Thùng 20 chai" (chủ chốt 16), hiện ở cả VI/EN/ZH → sai số lượng/giá khi khách mua thùng.
+- Còn tồn: commonLocals đưa settings.mail ra mọi trang (chưa lộ); EN bỏ "Giúp" ở BEN BKC, VH-DIO 99.
+- Không có .env trong git. Web chạy 1,4 s (nhanh lại từ 2,0 s). 0 thay đổi chưa commit.
 

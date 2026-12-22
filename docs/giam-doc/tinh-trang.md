@@ -2,6 +2,15 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-22 — báo cáo NGÀY
+- 1 commit mới `2531627` chỉ cập nhật sổ giám đốc (`kien-thuc.md`, `tinh-trang-cu.md`, `tinh-trang.md`); không có code/nội dung web mới để soát.
+- Web `thuysantim.com/vi` vẫn chạy; kiểm tra có sẵn ghi 2,3 s. Working tree trước khi ghi sổ: 0 thay đổi của chủ, không đụng.
+- Phạm vi commit: không phát hiện thay đổi về thanh toán, giỏ hàng, form khách, dữ liệu lộ ra trang hoặc khóa bí mật; đây không phải bằng chứng các phần đó đã đạt toàn web.
+- CẦN SỬA còn tồn: `src/routes/public.js:166` bản ZH dùng “防治”, rộng nghĩa hơn VI “cách phòng”; cần xác nhận hồ sơ trước khi sửa.
+- CẦN SỬA còn tồn: `mxh/zalo-oa-bai/zalo-sp.json` có mục `ok: true` nhưng vẫn có `hits` từ cấm; chưa được dùng để đăng.
+- Rủi ro: nội dung Zalo có “cấp cứu”, “chống sốc”, “tăng đề kháng”; phải đối chiếu TCCS, không tự kết luận đạt.
+- Hôm nay nên giao đối chiếu TCCS và sửa cổng `ok`/`hits`; giữ EN/ZH cùng nghĩa VI trước khi đăng.
+
 ## 2026-12-20 — báo cáo NGÀY
 - 1 commit mới `7b9728d` chỉ cập nhật sổ giám đốc (`kien-thuc.md`, `tinh-trang-cu.md`, `tinh-trang.md`); không có code/nội dung web mới để soát.
 - Web thuysantim.com/vi vẫn chạy; kiểm tra có sẵn ghi 1,9 s. Working tree trước khi ghi sổ: 0 thay đổi của chủ, không đụng.
@@ -66,10 +75,4 @@
 - Còn tồn (ngày thứ 8): commonLocals vẫn đưa cả `settings` (có `mail` mật khẩu Gmail) ra mọi trang, chưa lọc. Chưa lộ vì không view nào in.
 - Không có .env trong git (chỉ .env.example). Web chạy 1,2 s. 0 thay đổi chưa commit.
 - Chưa soát nghĩa 61 bài dịch mới (881 dòng post-i18n) — để nhịp TUẦN lấy mẫu.
-
-## 2026-12-05 — báo cáo NGÀY
-- 1 commit 3e3e1e5 "Tự lưu": chỉ sổ giám đốc (kien-thuc, tinh-trang) → không có thay đổi web/code để soát.
-- CẦN SỬA (tồn ngày thứ 3): catalog-tim.json còn 10 biến thể "Thùng 20 chai" (chủ chốt 16), hiện ở cả VI/EN/ZH → sai số lượng/giá khi khách mua thùng.
-- Còn tồn: commonLocals đưa settings.mail ra mọi trang (chưa lộ); EN bỏ "Giúp" ở BEN BKC, VH-DIO 99.
-- Không có .env trong git. Web chạy 1,4 s (nhanh lại từ 2,0 s). 0 thay đổi chưa commit.
 
