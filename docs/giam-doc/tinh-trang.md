@@ -2,6 +2,15 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-24 — báo cáo NGÀY
+- 1 commit mới `0eb3a5e` chỉ cập nhật sổ giám đốc (`kien-thuc.md`, `tinh-trang-cu.md`, `tinh-trang.md`); không có code/nội dung web mới để soát.
+- Web `thuysantim.com/vi` vẫn chạy; kiểm tra có sẵn ghi 1,4 s. Working tree trước khi ghi sổ: 0 thay đổi của chủ, không đụng.
+- Phạm vi commit không phát hiện thay đổi về thanh toán, giỏ hàng, form khách, dữ liệu lộ ra trang hoặc khóa bí mật; đây không phải bằng chứng các phần đó đạt toàn web.
+- CẦN SỬA còn tồn: `src/routes/public.js:166` bản ZH dùng “防治”, rộng nghĩa hơn VI “cách phòng”; cần xác nhận hồ sơ trước khi sửa.
+- CẦN SỬA còn tồn: `mxh/zalo-oa-bai/zalo-sp.json` có mục `ok: true` nhưng vẫn có `hits` từ cấm; chưa được dùng để đăng.
+- Rủi ro: nội dung Zalo có “cấp cứu”, “chống sốc”, “tăng đề kháng”; phải đối chiếu TCCS, không tự kết luận đạt.
+- Hôm nay: giao đối chiếu TCCS và sửa cổng `ok`/`hits`; giữ EN/ZH cùng nghĩa VI trước khi đăng.
+
 ## 2026-12-22 — báo cáo NGÀY
 - 1 commit mới `2531627` chỉ cập nhật sổ giám đốc (`kien-thuc.md`, `tinh-trang-cu.md`, `tinh-trang.md`); không có code/nội dung web mới để soát.
 - Web `thuysantim.com/vi` vẫn chạy; kiểm tra có sẵn ghi 2,3 s. Working tree trước khi ghi sổ: 0 thay đổi của chủ, không đụng.
@@ -68,11 +77,4 @@
 - CẦN SỬA (ngày thứ 9): middleware/index.js:72 commonLocals vẫn gán nguyên `settings` (có `mail` mật khẩu Gmail) vào mọi trang. Việc: bỏ khóa `mail` trước khi gán (1 dòng) — giao Anti/thi-cong.
 - Không có .env trong git. Web chạy 0,5 s (nhanh nhất tuần). 2 thay đổi chưa commit của chủ (.codex/, AGENTS.md — không đụng).
 - Chưa soát nghĩa 61 bài dịch EN/ZH — dời sang nhịp TUẦN (Thứ Hai 14/12).
-
-## 2026-12-10 — báo cáo NGÀY
-- 18 commit: blog đủ 81 bài EN/ZH; SEO canonical + llms.txt; link MXH thật ở chân trang; ngưỡng H₂S theo QCVN 02-19; ảnh Shopee 19 SP (hotline 1900 252 667); nút nổi Messenger + Zalo trái, bỏ nút gọi; src/phi.js.
-- ĐÓNG lỗi "Thùng 20 chai": anh chốt 09/12 chai 1 L = 20 chai/thùng (THONG-TIN-DA-XAC-NHAN.md) → catalog đúng. SUPER CUT ALGA sửa 250 g → 227 g, thùng 6 gói 5 kg, thêm thùng 50 gói.
-- Còn tồn (ngày thứ 8): commonLocals vẫn đưa cả `settings` (có `mail` mật khẩu Gmail) ra mọi trang, chưa lọc. Chưa lộ vì không view nào in.
-- Không có .env trong git (chỉ .env.example). Web chạy 1,2 s. 0 thay đổi chưa commit.
-- Chưa soát nghĩa 61 bài dịch mới (881 dòng post-i18n) — để nhịp TUẦN lấy mẫu.
 

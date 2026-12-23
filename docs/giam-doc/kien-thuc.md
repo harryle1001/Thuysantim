@@ -1,6 +1,7 @@
 # Sổ kiến thức — Thủy sản Tím
 
 ## Bài học
+- 2026-12-24: Commit tự lưu chỉ đổi sổ giám đốc thì phải ghi rõ phạm vi “không đổi trong commit”, không suy ra toàn web an toàn; các lỗi TCCS và cổng `ok`/`hits` vẫn phải giữ ở đầu báo cáo.
 - 2026-12-22: Commit tự lưu chỉ đổi sổ giám đốc không chứng minh toàn web an toàn; phải tách rõ “không đổi trong commit” khỏi “đã soát toàn web”, đồng thời giữ lỗi TCCS và cổng `ok`/`hits` ở đầu báo cáo.
 - 2026-12-20: Commit chỉ đổi sổ giám đốc không phải là bằng chứng web đã an toàn; vẫn phải ghi rõ phạm vi soát (thanh toán, giỏ hàng, form, dữ liệu khách, khóa bí mật) và giữ các lỗi nội dung/TCCS tồn ở đầu báo cáo.
 - 2026-12-19: Khi bỏ một từ nhạy cảm khỏi bản Việt, phải soát lại EN/ZH cùng trường dữ liệu: tiêu đề bệnh VI đã bỏ “trị” nhưng ZH vẫn dùng 防治 (phòng và trị). Cổng kiểm tra cần so sánh nghĩa đa ngôn ngữ, không chỉ tìm từ cấm tiếng Việt.
