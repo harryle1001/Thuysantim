@@ -2,6 +2,14 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-26 — báo cáo NGÀY
+- 3 commit mới: `0538bdb` nhãn BEN COPPER 500 + SUPER CUT ALGA đổi Cu 1.000 → 500 ppm (`nhan/san-pham.json`); `2a600e4` trang nháp `mxh/nhom-fb/` (24 nhóm FB, 8 bài, nội quy nhóm riêng); `6976444` chỉ sổ giám đốc.
+- CẦN SỬA (nặng): nhãn 500 ppm ≠ TCCS (commit tự ghi "min 1.000 ppm") ≠ web VI/EN/ZH (`src/db/catalog-tim*.json`, `src/content/seo.js:129,140,144` vẫn 1.000 ppm). Không in nhãn khi TCCS chưa sửa/công bố lại.
+- Bài FB: dùng "hỗ trợ", không link/giá, có cảnh báo nhóm cấm quảng cáo; rủi ro nhỏ: EDTA "giảm kim loại nặng", VITA C "giảm stress" cần khớp TCCS. Chưa đăng.
+- Web `thuysantim.com/vi` chạy 1,9 s. Không thấy thay đổi thanh toán/giỏ hàng/form/khóa bí mật trong các commit này.
+- Còn tồn: ZH “防治” ở `src/routes/public.js:166`; cổng `ok`/`hits` trong `zalo-sp.json`.
+- Hôm nay: anh chốt 1 con số Cu (500 hay 1.000) rồi đồng bộ TCCS → nhãn → web 3 ngữ; soát 8 bài FB theo TCCS trước khi đăng.
+
 ## 2026-12-24 — báo cáo NGÀY
 - 1 commit mới `0eb3a5e` chỉ cập nhật sổ giám đốc (`kien-thuc.md`, `tinh-trang-cu.md`, `tinh-trang.md`); không có code/nội dung web mới để soát.
 - Web `thuysantim.com/vi` vẫn chạy; kiểm tra có sẵn ghi 1,4 s. Working tree trước khi ghi sổ: 0 thay đổi của chủ, không đụng.
@@ -71,10 +79,4 @@
 - Soát: chuyển hướng 301 đích là config.baseUrl cố định → không bị lợi dụng chuyển hướng ngoài. 3 bản topicDescs cùng nghĩa, không hứa "trị" thêm. Không .env trong git.
 - CẦN SỬA (ngày thứ 10): src/middleware/index.js:72 `res.locals.settings = settings` vẫn kèm `mail` (mật khẩu Gmail). Sửa: gán bản sao bỏ khóa `mail` — giao Anti/thi-cong.
 - Web chạy 0,6 s. 0 thay đổi chưa commit.
-
-## 2026-12-11 — báo cáo NGÀY
-- 1 commit 0e78671 "Tự lưu": chỉ sổ giám đốc → không có thay đổi web/code để soát.
-- CẦN SỬA (ngày thứ 9): middleware/index.js:72 commonLocals vẫn gán nguyên `settings` (có `mail` mật khẩu Gmail) vào mọi trang. Việc: bỏ khóa `mail` trước khi gán (1 dòng) — giao Anti/thi-cong.
-- Không có .env trong git. Web chạy 0,5 s (nhanh nhất tuần). 2 thay đổi chưa commit của chủ (.codex/, AGENTS.md — không đụng).
-- Chưa soát nghĩa 61 bài dịch EN/ZH — dời sang nhịp TUẦN (Thứ Hai 14/12).
 

@@ -49,4 +49,10 @@
 - Còn tồn (ngày thứ 8): commonLocals vẫn đưa cả `settings` (có `mail` mật khẩu Gmail) ra mọi trang, chưa lọc. Chưa lộ vì không view nào in.
 - Không có .env trong git (chỉ .env.example). Web chạy 1,2 s. 0 thay đổi chưa commit.
 - Chưa soát nghĩa 61 bài dịch mới (881 dòng post-i18n) — để nhịp TUẦN lấy mẫu.
-
+
+## 2026-12-11 — báo cáo NGÀY
+- 1 commit 0e78671 "Tự lưu": chỉ sổ giám đốc → không có thay đổi web/code để soát.
+- CẦN SỬA (ngày thứ 9): middleware/index.js:72 commonLocals vẫn gán nguyên `settings` (có `mail` mật khẩu Gmail) vào mọi trang. Việc: bỏ khóa `mail` trước khi gán (1 dòng) — giao Anti/thi-cong.
+- Không có .env trong git. Web chạy 0,5 s (nhanh nhất tuần). 2 thay đổi chưa commit của chủ (.codex/, AGENTS.md — không đụng).
+- Chưa soát nghĩa 61 bài dịch EN/ZH — dời sang nhịp TUẦN (Thứ Hai 14/12).
+

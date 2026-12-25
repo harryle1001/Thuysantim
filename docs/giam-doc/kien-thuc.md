@@ -41,3 +41,4 @@
 - Giá XK tôm chân trắng sang Mỹ 12,8–14,1 USD/kg (VASEP, Q3, chưa mở được trang gốc).
 - Mỹ đã chốt thuế chống bán phá giá tôm VN (VietnamNews; sơ bộ tới 35,29%) → nhà nuôi bị ép giá, nhạy chi phí thuốc.
 - Quy mô thị trường probiotics thủy sản: nguồn mâu thuẫn (1,35 vs 12,98 tỷ USD) — không dùng.
+- 2026-12-26: Đổi hàm lượng trên nhãn phải đi theo thứ tự TCCS/công bố → nhãn → web 3 ngữ; sửa nhãn trước (BEN COPPER 500 về 500 ppm, TCCS + web vẫn 1.000) tạo 3 con số lệch nhau — rủi ro ghi nhãn sai hồ sơ khi hậu kiểm.
